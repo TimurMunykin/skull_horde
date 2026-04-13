@@ -505,7 +505,7 @@ lang.text_data = {
 	},
 	cutscene_dungeon1 = {
 		de = "Ich sprenge meine Fesseln und breche durch die Granitplatte, die auf ewig mein Gefängnis sein sollte.",
-		en = "I break free of my chains and burst through the granite slab intended to contain me for all eternity.",
+		en = "Я разрываю свои цепи и проламываю гранитную плиту, что должна была удерживать меня целую вечность.",
 		es = "Rompo mis cadenas y emerjo a través de la losa de granito que se suponía que debía retenerme para el resto de la eternidad.",
 		fr = "Je me libère de mes chaînes et brise la dalle de granit destinée à me contenir pour l’éternité.",
 		ja = "私は鎖を断ち切り、 永遠に自分を封じ込めるはずだった花崗岩の墓石を抜け出した。 ",
@@ -516,7 +516,7 @@ lang.text_data = {
 	},
 	cutscene_dungeon2 = {
 		de = "Mit einer Horde aus Knochen unter meinem Befehl schlage ich mich durch die fleischigen Abscheulichkeiten, die mein Grab bewachen. Zeit für meine Rache.",
-		en = "With a horde of bone at my disposal, I carve through the fleshly abominations that guard my tomb. It is time to seek revenge.",
+		en = "Повелевая костяной ордой, я прорубаюсь сквозь мясные мерзости, что стерегут мою гробницу. Настал час мести.",
 		es = "Con una horda de huesos a mi disposición, atravieso las carnosas abominaciones que protegen mi tumba. Es la hora de buscar venganza.",
 		fr = "À la tête d’une horde d’ossements, je taille en pièces les abominations de chair qui gardent mon tombeau. Le temps est venu de me venger.",
 		ja = "骨の軍勢を従え、 私の墓を守っている肉塊どもを切り刻んでやるのだ。 復讐の時が来た。 ",
@@ -527,7 +527,7 @@ lang.text_data = {
 	},
 	cutscene_sewer1 = {
 		de = "Es überrascht kaum, dass das schmutzige Fleisch seinen Weg in die Kanalisation gefunden hat, wo es in Ruhe gären und sich teilen kann. Wir machen uns daran, die übelriechenden Kloaken zu säubern.",
-		en = "It stands to reason that filthy flesh would seek its way into the sewers, where it can fester and divide in peace. We set about cleansing the malodorous cesspools.",
+		en = "Нет ничего удивительного в том, что гнусная плоть укрылась в сточных каналах, где может без помех гноиться и множиться. Мы приступаем к очищению зловонных клоак.",
 		es = "Tiene sentido que la asquerosa carne busque adentrarse por las alcantarillas, donde puede pudrirse y reproducirse tranquilamente. Nuestra misión era limpiar las malolientes cloacas.",
 		fr = "Il est logique que la chair immonde cherche à se réfugier dans les égouts, où elle peut suppurer et se diviser à son aise... Nous avons entrepris de nettoyer ces cloaques malodorants.",
 		ja = "汚らわしい肉塊が下水道に入り込み、 静かに腐敗し分裂していくのは理にかなっている。 そこで、 悪臭漂う汚物だめの清掃に乗り出した。 ",
@@ -538,7 +538,7 @@ lang.text_data = {
 	},
 	cutscene_sewer2 = {
 		de = "Mit grimmiger Entschlossenheit waten wir durch den fauligen Schlamm, aber wir finden meinen Leib nicht in der Verwesung.",
-		en = "We wade through putrid muck with grim determination, yet fail to find my body among the decay.",
+		en = "С мрачной решимостью мы бредём сквозь гнилостную жижу, но так и не находим моего тела среди этого тления.",
 		es = "Avanzamos entre mugre pestilente con determinación, pero no logramos encontrar mi cuerpo entre tanta putrefacción.",
 		fr = "Nous pataugeons dans la boue putride avec une détermination sinistre, mais ne parvenons pas à trouver mon corps parmi la décomposition environnante.",
 		ja = "断固たる決意で不快な泥の中を進むが、 私の肉体はなかなか見つからない。 ",
@@ -549,7 +549,7 @@ lang.text_data = {
 	},
 	cutscene_cemetery1 = {
 		de = "Wir kehren zurück zu den geweihten Stätten, an denen feiger Verrat meinen bevorstehenden Aufstieg vereitelte.",
-		en = "We return to the hallowed grounds where craven treachery thwarted my imminent ascension.",
+		en = "Мы возвращаемся на священные земли, где трусливое предательство сорвало моё близкое вознесение.",
 		es = "Regresamos a los terrenos sagrados donde la traición más cobarde truncó mi inminente ascenso.",
 		fr = "Nous retournons sur les terres sacrées où une lâche trahison a contrecarré mon ascension imminente.",
 		ja = "我らは聖なる地に戻った。 腑抜けの裏切り者が、 私の昇華を阻んだ場所だ。 ",
@@ -560,7 +560,7 @@ lang.text_data = {
 	},
 	cutscene_cemetery2 = {
 		de = "Meine Befürchtungen fallen auf allzu fruchtbaren Boden, denn Horden der auferstandenen Toten setzen uns zu.",
-		en = "I fear my suspicions will soon be realised, as we are set upon by hordes of the risen dead.",
+		en = "Боюсь, мои подозрения вот-вот подтвердятся: на нас обрушиваются орды восставших мертвецов.",
 		es = "Sospecho que mis temores pronto se harán realidad, pues nos topamos con hordas de muertos revividos.",
 		fr = "Je crains que mes soupçons ne se confirment bientôt, car nous voilà attaqués par des hordes de morts-vivants.",
 		ja = "嫌な予感が当たりそうだ。 蘇った死者の群れが、 我らに襲いかかってくる。 ",
@@ -571,7 +571,7 @@ lang.text_data = {
 	},
 	cutscene_cemetery3 = {
 		de = "Ich knirsche rasend mit den Zähnen, als wir den Ort erreichen, an dem mir MEIN Aufstieg verhießen war, MEIN Weg zur unbegrenzten Herrschaft!",
-		en = "I grind my teeth in fury as we reach the site of what was to be MY ascension, MY rise to unbridled mastery!",
+		en = "Я скрежещу зубами от ярости, когда мы ступаем на место, где должно было свершиться МОЁ вознесение, МОЙ путь к безудержному могуществу!",
 		es = "Rechino los dientes con furia cuando llegamos al lugar del que debía ser mi ascenso, mi elevación al dominio desenfrenado.",
 		fr = "Je grince des dents de rage alors que nous arrivons sur le site de ce qui aurait dû être MON ascension, MON accès à une maîtrise sans entraves !",
 		ja = "私が昇華し、 際限なき力を手にするはずだった場に辿り着いた。 怒りで歯を食いしばる！ ",
@@ -582,7 +582,7 @@ lang.text_data = {
 	},
 	cutscene_cemetery4 = {
 		de = "Es ist offensichtlich, dass mein Leib das Ritual in meiner Abwesenheit vollendet hat. Er wird unfassbare Macht erlangt haben … Doch das genügt nicht, um mich aufzuhalten.",
-		en = "It is clear that my body performed the ritual in my absence. It will have gained unfathomable power... But that will not be enough to stop me.",
+		en = "Ясно как день: в моё отсутствие тело завершило ритуал. Оно обрело непостижимую силу... Но и этого не хватит, чтобы меня остановить.",
 		es = "Está claro que mi cuerpo ha realizado el ritual en mi ausencia. Habrá obtenido un poder inimaginable..., pero no será suficiente para detenerme.",
 		fr = "Il ne fait aucun doute que mon corps a accompli le rituel en mon absence. Ce faisant, il aura vraisemblablement acquis une puissance insondable… Mais cela ne suffira pas à m’arrêter !",
 		ja = "私の居ぬ間に、 我が肉体が儀式を遂行したことは一目瞭然だ。 計り知れない力を得たことだろう……だが、 それでも私は止められない。 ",
@@ -593,7 +593,7 @@ lang.text_data = {
 	},
 	cutscene_arena1 = {
 		de = "Wir betreten die Arena, die gellenden Rufe und das Geheul der fleischigen Biester übertönt fast meine Befehle. Sie haben sich versammelt, um unserem Untergang beizuwohnen.",
-		en = "We enter the Arena, my commands nearly drowned by the screeching jeers and howls of the fleshly fiends gathered to spectate our demise.",
+		en = "Мы входим на арену, и мои приказы едва не тонут в визге насмешек и вое плотских тварей, собравшихся поглазеть на нашу гибель.",
 		es = "Entramos en la arena y mis órdenes apenas se oyen entre el rugido ensordecedor de los abucheos y los aullidos de los enemigos carnosos reunidos para contemplar nuestra caída.",
 		fr = "Nous entrons dans l’Arène, mes ordres presque noyés par les huées stridentes et les hurlements des abominations de chair venues assister à notre débâcle.",
 		ja = "闘技場に足を踏み入れた。 私の指示は、 我らの破滅を見物せんと集った肉付きのよい魔物どもの金切り声と嘲笑にかき消されそうだ。 ",
@@ -604,7 +604,7 @@ lang.text_data = {
 	},
 	cutscene_arena2 = {
 		de = "Wir wissen nur zu gut, dass es sich um eine Falle handelt.",
-		en = "We know full well it is a trap.",
+		en = "Мы слишком хорошо знаем: это ловушка.",
 		es = "Sabemos perfectamente que es una trampa.",
 		fr = "Nous savons pertinemment que c’est un piège.",
 		ja = "言うまでもない。 罠だ。 ",
@@ -615,7 +615,7 @@ lang.text_data = {
 	},
 	cutscene_arena3 = {
 		de = "Es bereitet mir großes Vergnügen, dem Publikum beim Verstummen zuzuhören, während wir Champion um Champion niederstrecken. Wir nähern uns unserem endgültigen Ziel.",
-		en = "I take great pleasure in hearing the audience grow hushed as we dispatch champion after champion. We are getting close to our ultimate target.",
+		en = "Мне доставляет великое удовольствие слышать, как толпа смолкает, когда мы низвергаем одного чемпиона за другим. Мы близки к нашей высшей цели.",
 		es = "Me satisface oír cómo los gritos del público van acallándose a medida que acabamos con campeón tras campeón. Nos estamos acercando al objetivo definitivo.",
 		fr = "J’éprouve un immense plaisir à entendre les clameurs de la foule diminuer à mesure que nous abattons champion après champion. Nous approchons de notre cible finale.",
 		ja = "覇者を葬り去るたびに、 観客が静まり返っていくのは何とも愉快だ。 我らは着実に、 最終目標へと近付いている。 ",
@@ -626,7 +626,7 @@ lang.text_data = {
 	},
 	cutscene_arena4 = {
 		de = "Sie wissen es. Und sie fürchten uns.",
-		en = "They know it. And they fear us.",
+		en = "Они знают это. И они боятся нас.",
 		es = "Lo saben. Y nos temen.",
 		fr = "Ils le savent. Et ils nous craignent.",
 		ja = "奴らもそれを知り、 我らを恐れている。 ",
@@ -637,7 +637,7 @@ lang.text_data = {
 	},
 	cutscene_cathedral1 = {
 		de = "Wir betreten die Kathedrale des Fleisches, um uns unserer größten Herausforderung zu stellen.",
-		en = "We enter the Cathedral of Flesh to face our greatest challenge yet.",
+		en = "Мы вступаем в Собор Плоти, чтобы встретить величайшее из наших испытаний.",
 		es = "Entramos en la Catedral de Carne para enfrentarnos a nuestro mayor desafío.",
 		fr = "Nous entrons dans la Cathédrale de Chair pour y relever notre plus grand défi à ce jour.",
 		ja = "最大の試練に立ち向かうべく、 我らは肉の大聖堂へと足を踏み入れた。 ",
@@ -648,7 +648,7 @@ lang.text_data = {
 	},
 	cutscene_cathedral2 = {
 		de = "Eine Monstrosität fällt nach der anderen, wir besiegen die Abscheulichkeiten, die mein Leib in seinem widerwärtigen Streben hervorgebracht hat.",
-		en = "One monstrosity after another, we defeat the abominations conjured by my body in pursuit of its odious ends.",
+		en = "Чудовище за чудовищем, мы сокрушаем мерзости, которые моё тело породило ради своих гнусных замыслов.",
 		es = "Monstruosidad tras monstruosidad, derrotamos a las abominaciones conjuradas por mi cuerpo para obtener su odioso fin.",
 		fr = "L’une après l’autre, nous venons à bout de ces abominations que mon corps a fait naître pour servir ses fins odieuses.",
 		ja = "次から次へと現れる化け物を倒していく。 不愉快な目的を果たそうとする我が肉体が呼び出した者たちを。 ",
@@ -659,7 +659,7 @@ lang.text_data = {
 	},
 	cutscene_cathedral3 = {
 		de = "Wir erreichen endlich das innere Heiligtum, in dem mein verabscheuenswerter Kadaver ausharrt.",
-		en = "We finally reach the inner sanctum, where my loathsome carcass awaits us.",
+		en = "Наконец мы достигаем внутреннего святилища, где нас поджидает моя отвратительная туша.",
 		es = "Por fin llegamos al santuario interior, donde mi despreciable carcasa nos espera.",
 		fr = "Nous arrivons enfin au saint des saints, où ma carcasse répugnante nous attend.",
 		ja = "ついに聖所へと辿り着くと、 我が忌まわしき肉体が待ち構えていた。 ",
@@ -670,7 +670,7 @@ lang.text_data = {
 	},
 	cutscene_cathedral4 = {
 		de = "Unser Disput braust auf, mit viel Klang und Wut.",
-		en = "We quarrell with great noise and fury.",
+		en = "Мы схватываемся, и воздух сотрясают ярость и грохот.",
 		es = "Nos enfrentamos con gran furia.",
 		fr = "Nous combattons avec force bruit et fureur...",
 		ja = "我らは怒り狂い、 ぶつかり合う。 ",
@@ -681,7 +681,7 @@ lang.text_data = {
 	},
 	cutscene_cathedral5 = {
 		de = "Mein Triumph ist unausweichlich. Die Ordnung wurde sodann wiederhergestellt.",
-		en = "My triumph is inevitable. Order is restored at last.",
+		en = "Мой триумф неизбежен. Наконец-то порядок восстановлен.",
 		es = "Mi triunfo es inevitable. Por fin he restaurado el orden.",
 		fr = "Mais mon triomphe est inéluctable. L’ordre est enfin rétabli.",
 		ja = "我が勝利は必然だ。 とうとう秩序が回復した。 ",
@@ -692,7 +692,7 @@ lang.text_data = {
 	},
 	cutscene_cathedral6 = {
 		de = "Ich reiße meinen Leib aus seinem fleischigen Gefängnis und vollende endlich meinen Aufstieg.",
-		en = "I tear my body from the shackles of its fleshly prison, finally completing my ascension.",
+		en = "Я вырываю своё тело из оков его мясной темницы, и моё вознесение наконец завершается.",
 		es = "Libero mi cuerpo de los grilletes de su prisión de carne y completo, por fin, mi ascenso.",
 		fr = "Je libère mon corps des chaînes de sa prison charnelle, achevant enfin mon ascension.",
 		ja = "私は肉体の牢獄という枷から解き放たれ、 ようやく昇華を成し遂げたのだ。 ",
@@ -703,7 +703,7 @@ lang.text_data = {
 	},
 	cutscene_cathedral7 = {
 		de = "Nichts kann den Gezeiten der Knochen widerstehen.",
-		en = "Nothing can resist the tide of bone. ",
+		en = "Ничто не устоит перед приливом костей.",
 		es = "Nada puede resistirse a la marea de huesos.",
 		fr = "Rien ne peut résister à cette marée d’ossements.",
 		ja = "骨の奔流に抗えるものなどない。 ",
@@ -714,7 +714,7 @@ lang.text_data = {
 	},
 	cutscene_cathedral8 = {
 		de = "Meiner unaufhaltsamen Skelett-Legion.",
-		en = "My unstoppable skeletal legion. ",
+		en = "Перед моей неудержимой скелетной легией.",
 		es = "Mi legión de esqueletos imparable.",
 		fr = "Mon invincible légion squelettique...",
 		ja = "我がガイコツ軍団、 「Skull Horde」は……",
@@ -725,7 +725,7 @@ lang.text_data = {
 	},
 	cutscene_cathedral9 = {
 		de = "MEINER SKELETTHORDE!!!",
-		en = "MY SKULL HORDE!!!",
+		en = "МОЕЙ ОРДОЙ ЧЕРЕПОВ!!!",
 		es = "¡Mi horda de calaveras!",
 		fr = "MA HORDE DE CRÂNES !",
 		ja = "決して止まらない！ ！",
