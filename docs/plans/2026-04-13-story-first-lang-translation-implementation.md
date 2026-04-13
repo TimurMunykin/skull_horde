@@ -49,7 +49,24 @@ Maintain final-act intensity and stable key terminology.
 
 Normalize repeated phrases like ascension, flesh, bone, body, betrayal, and order.
 
-### Task 4: Rebuild Exact Language Module
+### Task 4: Translate Remaining Non-Story Blocks
+
+**Files:**
+- Modify: `/mnt/2ff8307b-9b5b-4fa5-8217-119c66b5f2ae/repo/skull_horde/work/utilities.lang.lang.decompiled.lua`
+
+**Step 1: Translate tutorial and onboarding text**
+
+Translate tutorial, explanation, and onboarding strings in the same pass.
+
+**Step 2: Translate UI and settings text that still remains in English**
+
+Translate the remaining menu, settings, run state, and system-facing strings.
+
+**Step 3: Translate descriptive gameplay text**
+
+Translate item, effect, character, achievement, and related descriptive strings.
+
+### Task 5: Rebuild Exact Language Module
 
 **Files:**
 - Modify: `/mnt/2ff8307b-9b5b-4fa5-8217-119c66b5f2ae/repo/skull_horde/font_build/utilities/lang/lang.lua`
@@ -59,7 +76,7 @@ Normalize repeated phrases like ascension, flesh, bone, body, betrayal, and orde
 
 **Step 2: Rebuild with exact `bob-c648578.jar`**
 
-### Task 5: Rebuild And Deploy Archives
+### Task 6: Rebuild And Deploy Archives
 
 **Files:**
 - Modify: `/mnt/2ff8307b-9b5b-4fa5-8217-119c66b5f2ae/repo/skull_horde/work/replacements/archive-replacements.json`
@@ -71,13 +88,13 @@ Normalize repeated phrases like ascension, flesh, bone, body, betrayal, and orde
 
 **Step 3: Copy the rebuilt archive files into the Steam install**
 
-### Task 6: User Verification
+### Task 7: User Verification
 
 **Files:**
 - No repository file changes required
 
 **Step 1: Ask the user to launch through Steam**
 
-**Step 2: Have the user verify translated cutscenes in-game**
+**Step 2: Have the user verify the full translation pass in-game**
 
 **Step 3: Capture any awkward lines for a polish pass**

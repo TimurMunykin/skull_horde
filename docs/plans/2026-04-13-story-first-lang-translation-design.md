@@ -42,17 +42,18 @@ Translate these groups in order:
 
 ## Workflow
 
-For each story group:
+For the full translation pass:
 
-1. Edit the `en` strings in `work/utilities.lang.lang.decompiled.lua`
-2. Rebuild exact `lang.luac` with the known-good Defold `bob.jar`
-3. Rebuild and deploy archive files to the Steam install
-4. Have the user verify in-game through Steam
+1. Edit the `en` strings in `work/utilities.lang.lang.decompiled.lua` block by block
+2. Do not rebuild after each block
+3. Rebuild exact `lang.luac` with the known-good Defold `bob.jar` once at the end
+4. Rebuild and deploy archive files to the Steam install once at the end
+5. Have the user verify in-game through Steam once the large pass is complete
 
 ## Risks
 
 - Some scenes may need line-length adjustment for subtitle readability.
-- A single-pass literary translation may require later terminology cleanup for consistency.
+- A large single-pass translation may require later terminology cleanup for consistency.
 - Context in isolated subtitle lines can still be ambiguous without in-game verification.
 
 ## Acceptance Criteria
