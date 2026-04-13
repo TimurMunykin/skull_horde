@@ -12,8 +12,12 @@ work/*.bytecode.bin
 work/*.bytecode32.bin
 work/*.bytecode64.bin
 work/*.script.lua
+work/utilities__fonts__*.fontc
+work/windows-minimal-sources/
+work/windows-rebuild-sources/
 work/cfr/
 tools/jdk-*/
+tools/downloads/
 tools/*.tar.gz
 tools/*.zip
 tools/*.jar
