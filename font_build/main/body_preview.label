@@ -1,0 +1,7 @@
+size {
+  x: 800
+  y: 120
+}
+text: "СБРОСИТЬ СОХРАНЕНИЕ"
+font: "/fonts/body_ru.font"
+material: "/builtins/fonts/label-df.material"

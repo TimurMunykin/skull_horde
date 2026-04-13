@@ -1,0 +1,6 @@
+local lang = require("utilities.lang.lang")
+local settings = require("utilities.settings.settings")
+
+function init(self)
+  lang.set_language(settings.values.language)
+end

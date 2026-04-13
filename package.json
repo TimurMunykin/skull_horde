@@ -1,0 +1,12 @@
+{
+  "name": "skull-horde-tools",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "lz4js": "^0.2.0",
+    "protobufjs": "^8.0.1"
+  }
+}

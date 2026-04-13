@@ -1,0 +1,13 @@
+syntax = "proto2";
+
+package dmLuaDDF;
+
+import "script/lua_source_ddf.proto";
+
+message LuaModule {
+  required LuaSource source = 1;
+  repeated string modules = 2;
+  repeated string resources = 3;
+  optional bytes properties = 4;
+  repeated string property_resources = 5;
+}

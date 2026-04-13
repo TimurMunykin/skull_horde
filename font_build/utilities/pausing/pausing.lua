@@ -1,0 +1,3 @@
+local pausing = {}
+
+return pausing

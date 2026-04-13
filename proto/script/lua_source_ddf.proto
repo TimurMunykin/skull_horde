@@ -1,0 +1,12 @@
+syntax = "proto2";
+
+package dmLuaDDF;
+
+message LuaSource {
+  optional bytes script = 1;
+  required string filename = 2;
+  optional bytes bytecode = 3;
+  optional bytes bytecode_64 = 4;
+  optional bytes delta = 5;
+  optional bytes bytecode_32 = 6;
+}

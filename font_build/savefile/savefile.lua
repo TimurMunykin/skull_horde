@@ -1,0 +1,3 @@
+local savefile = {}
+
+return savefile

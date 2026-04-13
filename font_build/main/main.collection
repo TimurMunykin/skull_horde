@@ -1,0 +1,6 @@
+name: "font_build"
+
+instances {
+  id: "font_preview"
+  prototype: "/main/main.go"
+}

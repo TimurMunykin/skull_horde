@@ -1,0 +1,7 @@
+size {
+  x: 800
+  y: 160
+}
+text: "РУССКИЙ"
+font: "/fonts/heading_ru.font"
+material: "/builtins/fonts/label-df.material"

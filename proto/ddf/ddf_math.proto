@@ -1,0 +1,52 @@
+syntax = "proto2";
+
+package dmMath;
+
+message Point3 {
+  optional float x = 1 [default = 0.0];
+  optional float y = 2 [default = 0.0];
+  optional float z = 3 [default = 0.0];
+  optional float d = 4 [default = 0.0];
+}
+
+message Vector3 {
+  optional float x = 1 [default = 0.0];
+  optional float y = 2 [default = 0.0];
+  optional float z = 3 [default = 0.0];
+  optional float d = 4 [default = 0.0];
+}
+
+message Vector3One {
+  optional float x = 1 [default = 1.0];
+  optional float y = 2 [default = 1.0];
+  optional float z = 3 [default = 1.0];
+  optional float d = 4 [default = 1.0];
+}
+
+message Vector4 {
+  optional float x = 1 [default = 0.0];
+  optional float y = 2 [default = 0.0];
+  optional float z = 3 [default = 0.0];
+  optional float w = 4 [default = 0.0];
+}
+
+message Vector4One {
+  optional float x = 1 [default = 1.0];
+  optional float y = 2 [default = 1.0];
+  optional float z = 3 [default = 1.0];
+  optional float w = 4 [default = 1.0];
+}
+
+message Vector4WOne {
+  optional float x = 1 [default = 0.0];
+  optional float y = 2 [default = 0.0];
+  optional float z = 3 [default = 0.0];
+  optional float w = 4 [default = 1.0];
+}
+
+message Quat {
+  optional float x = 1 [default = 0.0];
+  optional float y = 2 [default = 0.0];
+  optional float z = 3 [default = 0.0];
+  optional float w = 4 [default = 1.0];
+}

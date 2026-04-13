@@ -1,0 +1,9 @@
+{
+  "/utilities/fonts/body.fontc": "/mnt/2ff8307b-9b5b-4fa5-8217-119c66b5f2ae/repo/skull_horde/work/patched-body-c648.fontc",
+  "/_generated_Stoke-Regular_48719c63ab6e0cd1.glyph_bankc": "/mnt/2ff8307b-9b5b-4fa5-8217-119c66b5f2ae/repo/skull_horde/font_build/build-c648/_generated_NotoSans-Regular_cbde6246ea5995e4.glyph_bankc",
+  "/utilities/lang/lang.luac": "/mnt/2ff8307b-9b5b-4fa5-8217-119c66b5f2ae/repo/skull_horde/font_build/build-c648-mods-v4/utilities/lang/lang.luac",
+  "/utilities/settings/settings.luac": "/mnt/2ff8307b-9b5b-4fa5-8217-119c66b5f2ae/repo/skull_horde/font_build/build-c648-mods-v3/utilities/settings/settings.luac",
+  "/settings/settings.guic": "/mnt/2ff8307b-9b5b-4fa5-8217-119c66b5f2ae/repo/skull_horde/work/patched-settings.guic",
+  "/main_menu/reset_save/reset_save.guic": "/mnt/2ff8307b-9b5b-4fa5-8217-119c66b5f2ae/repo/skull_horde/work/patched-reset_save.guic",
+  "/main_menu/pick_language/pick_language.guic": "/mnt/2ff8307b-9b5b-4fa5-8217-119c66b5f2ae/repo/skull_horde/work/patched-pick_language.guic"
+}

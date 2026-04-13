@@ -1,0 +1,13 @@
+[project]
+title = Skull Horde Font Build
+
+[bootstrap]
+main_collection = /main/main.collectionc
+
+[display]
+width = 1280
+height = 720
+
+[input]
+game_binding = /input/game.input_bindingc
+gamepads = /input/game.gamepadsc
