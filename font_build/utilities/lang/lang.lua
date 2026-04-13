@@ -384,7 +384,7 @@ end
 lang.text_data = {
 	cutscene_trailer1 = {
 		de = "In der Nacht meines Aufstiegs ...",
-		en = "On the night of my ascension...",
+		en = "В ночь моего вознесения...",
 		es = "En la noche de mi ascensión...",
 		fr = "La nuit de mon ascension...",
 		ja = "昇華の夜、 私は……",
@@ -395,7 +395,7 @@ lang.text_data = {
 	},
 	cutscene_trailer2 = {
 		de = "Wurde ich von meinem eigenen Fleisch verraten ...",
-		en = "I was betrayed by my own flesh...",
+		en = "меня предала собственная плоть...",
 		es = "Mi propia carne me traicionó...",
 		fr = "Je fus trahi par ma propre chair...",
 		ja = "己の肉体に裏切られた……",
@@ -406,7 +406,7 @@ lang.text_data = {
 	},
 	cutscene_trailer3 = {
 		de = "… Meinem eigenen Leib.",
-		en = "...my own body.",
+		en = "...моё собственное тело.",
 		es = "Mi propio cuerpo...",
 		fr = "... Mon propre corps.",
 		ja = "……己の体に。 ",
@@ -417,7 +417,7 @@ lang.text_data = {
 	},
 	cutscene_trailer4 = {
 		de = "In der Erde begraben, um eine Ewigkeit im Hass zu verrotten.",
-		en = "Buried underground to spend an eternity festering with enmity.",
+		en = "Погребённый под землёй, я был обречён целую вечность гнить, переполненный злобой.",
 		es = "Me enterró para que pasara la eternidad pudriéndome con odio.",
 		fr = "Enterré pour l’éternité, mon esprit consumé par la haine...",
 		ja = "土の下で、 永遠に憎悪を募らせることになった。 ",
@@ -428,7 +428,7 @@ lang.text_data = {
 	},
 	cutscene_trailer5 = {
 		de = "Während mein abscheuliches Fleisch plant, ewig zu leben.",
-		en = "While my abominable flesh plots to live forever.",
+		en = "Пока моя омерзительная плоть замышляет жить вечно.",
 		es = "Mientras mi abominable carne planea vivir eternamente.",
 		fr = "Tandis que ma chair abominable trame des plans pour vivre éternellement.",
 		ja = "忌まわしき肉体は永遠の生を得ようとしている。 ",
@@ -439,7 +439,7 @@ lang.text_data = {
 	},
 	cutscene_trailer6 = {
 		de = "Das darf nicht sein!",
-		en = "This can not stand!",
+		en = "Этому не бывать!",
 		es = "¡No puedo permitirlo!",
 		fr = "C’est inadmissible !",
 		ja = "負けてなるものか！ ",
@@ -450,7 +450,7 @@ lang.text_data = {
 	},
 	cutscene_trailer7 = {
 		de = "Ich werde eine Armee aufstellen und die natürliche Ordnung wiederherstellen.",
-		en = "I will raise an army and restore natural order.",
+		en = "Я подниму армию и восстановлю естественный порядок вещей.",
 		es = "Crearé un ejército para restaurar el orden natural.",
 		fr = "Je vais lever une armée et rétablir l’ordre naturel !",
 		ja = "兵を挙げ、 自然の秩序を取り戻してみせよう。 ",
@@ -461,7 +461,7 @@ lang.text_data = {
 	},
 	cutscene_trailer8 = {
 		de = "Fleisch vergeht!",
-		en = "Flesh is temporary!",
+		en = "Плоть преходяща!",
 		es = "¡La carne es efímera!",
 		fr = "La chair est temporaire !",
 		ja = "肉体は仮初！ ",
@@ -472,7 +472,7 @@ lang.text_data = {
 	},
 	cutscene_trailer9 = {
 		de = "Knochen sind ewig!",
-		en = "Bone is forever!",
+		en = "Кости вечны!",
 		es = "¡El hueso perdura!",
 		fr = "Les ossements sont éternels !",
 		ja = "骨は永遠なり！ ",
