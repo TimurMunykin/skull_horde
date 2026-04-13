@@ -1,6 +1,9 @@
 font_build/build-*/
+font_build/build/
 work/patched-archive-*/
+work/patched-archive/
 backups/
+node_modules/
 *.png
 *.zip
 work/*.bin
