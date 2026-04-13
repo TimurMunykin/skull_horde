@@ -1,0 +1,16 @@
+font_build/build-*/
+work/patched-archive-*/
+backups/
+*.png
+*.zip
+work/*.bin
+work/*.class
+work/*.bytecode.bin
+work/*.bytecode32.bin
+work/*.bytecode64.bin
+work/*.script.lua
+work/cfr/
+tools/jdk-*/
+tools/*.tar.gz
+tools/*.zip
+tools/*.jar
