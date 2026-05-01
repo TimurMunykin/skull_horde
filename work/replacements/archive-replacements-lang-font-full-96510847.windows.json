@@ -1,0 +1,9 @@
+{
+  "/utilities/lang/lang.luac": "../../font_build/build-96510847-refresh-windows/utilities/lang/lang.luac",
+  "/utilities/fonts/body.fontc": "../patched-body-c648.fontc",
+  "/utilities/fonts/heading.fontc": "../patched-heading-vultron-c648.fontc",
+  "/utilities/fonts/nonen_heading.fontc": "../patched-heading-bebas-c648.fontc",
+  "/_generated_Stoke-Regular_48719c63ab6e0cd1.glyph_bankc": "../../font_build/build-96510847-refresh-windows/_generated_NotoSans-Regular_cbde6246ea5995e4.glyph_bankc",
+  "/_generated_Vultron regular_bc4b54df60878967.glyph_bankc": "../../font_build/build-96510847-refresh-windows/_generated_DejaVuSerif_6cc4f6feb7df3a2e.glyph_bankc",
+  "/_generated_BebasNeue-Regular_5d8b93294e984a35.glyph_bankc": "../../font_build/build-96510847-refresh-windows/_generated_DejaVuSerif_6cc4f6feb7df3a2e.glyph_bankc"
+}
