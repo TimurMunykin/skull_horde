@@ -42,7 +42,7 @@ local lang = {
 
 function lang.txt(text_id, replace_params)
 	if not lang.text_data[text_id] then
-		print("Lang: error, text does not exist", text_id)
+		print("lang text missing", text_id)
 
 		return text_id
 	end
@@ -421,7 +421,7 @@ lang.text_data = {
 		es = "Me enterró para que pasara la eternidad pudriéndome con odio.",
 		fr = "Enterré pour l’éternité, mon esprit consumé par la haine...",
 		ja = "土の下で、 永遠に憎悪を募らせることになった。 ",
-		ko = "땅속에 묻힌채 곪아터질듯한 증오를 안고 오랜 시간을 버텨왔다.",
+		ko = "땅속에 묻힌 채 곪아 터질듯한 증오를 안고 오랜 시간을 버텨왔다.",
 		pl = "Zostałem pochowany sześć stóp pod ziemią, bym gnił tam do końca świata.",
 		ptBR = "Me enterrou à sete palmos para passar a eternidade apodrecendo à mercê da inimizade.",
 		zhCN = "将我深埋地下， 永世以仇恨度日。 "
@@ -483,7 +483,7 @@ lang.text_data = {
 	},
 	trailer_play_demo = {
 		de = "SPIELE JETZT DIE DEMO",
-		en = "ИГРАЙТЕ В ДЕМО",
+		en = "УЖЕ ДОСТУПНО",
 		es = "JUEGA YA A LA DEMO",
 		fr = "JOUEZ À LA DÉMO",
 		ja = "ぜひデモをプレイしてください",
@@ -498,7 +498,7 @@ lang.text_data = {
 		es = "YA DISPONIBLE",
 		fr = "DISPONIBLE",
 		ja = "発売中",
-		ko = "절찬리 발매중",
+		ko = "절찬리 발매 중",
 		pl = "GRA JUŻ DOSTĘPNA",
 		ptBR = "JÁ DISPONÍVEL",
 		zhCN = "现已发售"
@@ -509,7 +509,7 @@ lang.text_data = {
 		es = "Rompo mis cadenas y emerjo a través de la losa de granito que se suponía que debía retenerme para el resto de la eternidad.",
 		fr = "Je me libère de mes chaînes et brise la dalle de granit destinée à me contenir pour l’éternité.",
 		ja = "私は鎖を断ち切り、 永遠に自分を封じ込めるはずだった花崗岩の墓石を抜け出した。 ",
-		ko = "쇠사슬을 끊고 날 영원속에 가두려고 했던 화강암을 부숴버렸지",
+		ko = "나는 쇠사슬을 끊고 날 영원속에 가두려고 했던 화강암을 부숴버렸다.",
 		pl = "Zrywam łańcuchy i niszczę granitową płytę, która miała więzić mnie przez całą wieczność.",
 		ptBR = "Me liberto de minhas correntes e arrebento a placa de granito que estava destinada a me conter pela eternidade.",
 		zhCN = "我挣脱枷锁， 冲破了本应将我囚禁一生的花岗岩墓板。 "
@@ -520,7 +520,7 @@ lang.text_data = {
 		es = "Con una horda de huesos a mi disposición, atravieso las carnosas abominaciones que protegen mi tumba. Es la hora de buscar venganza.",
 		fr = "À la tête d’une horde d’ossements, je taille en pièces les abominations de chair qui gardent mon tombeau. Le temps est venu de me venger.",
 		ja = "骨の軍勢を従え、 私の墓を守っている肉塊どもを切り刻んでやるのだ。 復讐の時が来た。 ",
-		ko = "나를 따르는 해골 군단들을 이끌고, 나의 무덤을 지키던 역겹기 그지없는 생물들을 벨 것이다. 드디어 복수의 시간이 왔다.",
+		ko = "나를 따르는 해골 군단들을 이끌고, 나의 무덤을 지키던 역겹기 그지없는 살덩이들을 벨 것이다. 드디어 복수의 시간이 온 것이다.",
 		pl = "Razem z moją lojalną hordą kościanych wojowników przebijam się przez żywe abominacje, które strzegą mojego grobu. Nadszedł czas, by się zemścić.",
 		ptBR = "Com uma horda de ossos à minha disposição, passo pelas abominações de carne que protegem o meu túmulo. É hora de buscar a minha vingança.",
 		zhCN = "我率领着骷髅部队， 从看守坟墓的肉块中杀出一条血路。 是时候复仇了。 "
@@ -531,7 +531,7 @@ lang.text_data = {
 		es = "Tiene sentido que la asquerosa carne busque adentrarse por las alcantarillas, donde puede pudrirse y reproducirse tranquilamente. Nuestra misión era limpiar las malolientes cloacas.",
 		fr = "Il est logique que la chair immonde cherche à se réfugier dans les égouts, où elle peut suppurer et se diviser à son aise... Nous avons entrepris de nettoyer ces cloaques malodorants.",
 		ja = "汚らわしい肉塊が下水道に入り込み、 静かに腐敗し分裂していくのは理にかなっている。 そこで、 悪臭漂う汚物だめの清掃に乗り出した。 ",
-		ko = "더러운 살덩어리가 곪아터져 산산조각 날 수 있는 하수구를 찾아 헤매는 것은 너무나 당연한 일이지. 우리는 악취가 풍기는 오물통을 청소하기 시작했어.",
+		ko = "더러운 살점이 하수도로 기어들어가, 그곳에서 평화롭게 썩고 증식하려 들 것이라는 건 당연한 일이었지. 우리는 그 악취 나는 오물 구덩이들을 소탕하기 시작했다.",
 		pl = "Można zrozumieć, dlaczego ohydne ciało chciałoby udać się do ścieków, gdzie mogłoby w spokoju gnić i się mnożyć. Wyruszyliśmy, by oczyścić to parszywe miejsce.",
 		ptBR = "Nada mais lógico que aquela carne imunda procuraria o seu caminho até os esgotos, onde ela pode se putrefazer e se dividir em paz. Começamos com a limpeza das fossas sépticas malcheirosas.",
 		zhCN = "污秽的血肉钻进下水道， 显然是想找个安静的敌方溃烂、 增殖。 我们开始清扫臭不可闻的下水道。 "
@@ -564,7 +564,7 @@ lang.text_data = {
 		es = "Sospecho que mis temores pronto se harán realidad, pues nos topamos con hordas de muertos revividos.",
 		fr = "Je crains que mes soupçons ne se confirment bientôt, car nous voilà attaqués par des hordes de morts-vivants.",
 		ja = "嫌な予感が当たりそうだ。 蘇った死者の群れが、 我らに襲いかかってくる。 ",
-		ko = "부활한 망자들의 무리들이 우릴 포위한 것을 보니, 나의 의심이 현실이 된것 같아 두렵다.",
+		ko = "부활한 망자 무리가 우릴 포위한 것을 보니, 나의 의심이 현실이 될 것 같아 두렵다.",
 		pl = "Obawiam się, że moje podejrzenia wkrótce się potwierdzą, bo zaczynają otaczać nas hordy żywych trupów.",
 		ptBR = "Receio que as minhas suspeitas sejam logo confirmadas, já que estamos sendo atacados pelas hordas dos mortos ressuscitados.",
 		zhCN = "恐怕我的忧虑很快就会应验了——复生的亡者正成群结队向我们扑来。 "
@@ -586,7 +586,7 @@ lang.text_data = {
 		es = "Está claro que mi cuerpo ha realizado el ritual en mi ausencia. Habrá obtenido un poder inimaginable..., pero no será suficiente para detenerme.",
 		fr = "Il ne fait aucun doute que mon corps a accompli le rituel en mon absence. Ce faisant, il aura vraisemblablement acquis une puissance insondable… Mais cela ne suffira pas à m’arrêter !",
 		ja = "私の居ぬ間に、 我が肉体が儀式を遂行したことは一目瞭然だ。 計り知れない力を得たことだろう……だが、 それでも私は止められない。 ",
-		ko = "내가 없는 동안 나의 몸이 의식을 올린 것이 틀림없다. 아마도 이루 말할 수 없는 힘을 손에 넣었겠지... 하지만, 그것만으로는 날 막을 수 없다.",
+		ko = "내가 없는 동안 나의 몸이 의식을 올린 것이 틀림없다. 아마도 이루 말할 수 없는 힘을 손에 넣겠지... 하지만, 그것만으로는 날 막을 수 없다.",
 		pl = "Najwyraźniej me ciało przeprowadziło rytuał pod moją nieobecność. Zdobędzie niewyobrażalną moc... ale to nie wystarczy, by mnie powstrzymać.",
 		ptBR = "Está bem claro que o meu corpo realizou o ritual na minha ausência. Ele recebeu um poder imensurável... Mas isso não bastará para me conter.",
 		zhCN = "显然， 我的肉身趁我缺位时完成了仪式。 它获得了难以想象的力量……但仅凭这点力量， 还不足以阻止我的步伐。 "
@@ -597,7 +597,7 @@ lang.text_data = {
 		es = "Entramos en la arena y mis órdenes apenas se oyen entre el rugido ensordecedor de los abucheos y los aullidos de los enemigos carnosos reunidos para contemplar nuestra caída.",
 		fr = "Nous entrons dans l’Arène, mes ordres presque noyés par les huées stridentes et les hurlements des abominations de chair venues assister à notre débâcle.",
 		ja = "闘技場に足を踏み入れた。 私の指示は、 我らの破滅を見物せんと集った肉付きのよい魔物どもの金切り声と嘲笑にかき消されそうだ。 ",
-		ko = "투기장에 들어선다. 우리의 몰락을 구경하기 위해 모인 욕망에 가득찬 악마들이 내지르는 야유와 울음소리에 나의 명령은 거의 들리지 않는다.",
+		ko = "투기장에 들어선다. 우리의 몰락을 구경하기 위해 모인 욕망에 가득 찬 악마들이 내지르는 야유와 울음소리에 나의 명령은 거의 들리지 않는다.",
 		pl = "Wkraczamy na arenę, a moje rozkazy są niemal całkowicie zagłuszone przez drwiny i ryki parszywych brył mięsa, które zgromadziły się, by stać się świadkami naszej porażki.",
 		ptBR = "Entramos na Arena, os meus comandados quase se afogaram por causa das vaias estridentes e dos uivos dos demônios carnais para presenciarem a nossa morte.",
 		zhCN = "我们走进了竞技场。 我的命令声几乎被刺耳的嘲笑、 尖啸声淹没。 血肉凝成的恶魔聚集于此， 等着观赏我们自取灭亡的模样。 "
@@ -619,7 +619,7 @@ lang.text_data = {
 		es = "Me satisface oír cómo los gritos del público van acallándose a medida que acabamos con campeón tras campeón. Nos estamos acercando al objetivo definitivo.",
 		fr = "J’éprouve un immense plaisir à entendre les clameurs de la foule diminuer à mesure que nous abattons champion après champion. Nous approchons de notre cible finale.",
 		ja = "覇者を葬り去るたびに、 観客が静まり返っていくのは何とも愉快だ。 我らは着実に、 最終目標へと近付いている。 ",
-		ko = "챔피언들을 해치울때마다 관객석이 조용해지는 것을 들으며 크나큰 희열을 느낀다. 궁극의 목적에 가까워져가고 있다.",
+		ko = "챔피언들을 해치울 때마다 관객석이 조용해지는 것을 들으며 크나큰 희열을 느낀다. 궁극의 목적에 가까워져 가고 있다.",
 		pl = "Raduje mnie, gdy słyszę, że widownia staje się coraz cichsza, widząc naszych kolejnych czempionów. Jesteśmy coraz bliżej osiągnięcia celu.",
 		ptBR = "Sinto um grande prazer ao ouvir o público ficar em silêncio após despachar campeão atrás de campeão. Estamos nos aproximando de nosso alvo supremo.",
 		zhCN = "斗士一个接一个落败， 我欣然听着观众席逐渐鸦雀无声。 我们离最终的目标越来越近了。 "
@@ -707,7 +707,7 @@ lang.text_data = {
 		es = "Nada puede resistirse a la marea de huesos.",
 		fr = "Rien ne peut résister à cette marée d’ossements.",
 		ja = "骨の奔流に抗えるものなどない。 ",
-		ko = "해골 군단의 진군은 아무도 막을수 없다.",
+		ko = "해골 군단의 진군은 아무도 막을 수 없다.",
 		pl = "Nie ma nic, czego nie zniszczyłaby fala kości.",
 		ptBR = "Nada pode resistir a maré de ossos.",
 		zhCN = "没人能阻挡白骨的洪流。 "
@@ -773,7 +773,7 @@ lang.text_data = {
 		es = "ATRÁS",
 		fr = "PRÉCÉDENT",
 		ja = "戻る",
-		ko = "뒤로가기",
+		ko = "뒤로 가기",
 		pl = "POWRÓT",
 		ptBR = "VOLTAR",
 		zhCN = "返回"
@@ -823,7 +823,7 @@ lang.text_data = {
 		zhCN = "游戏设置"
 	},
 	main_menu_newsletter = {
-		de = "NEUIGKEITEN",
+		de = "NEWSLETTER",
 		en = "НОВОСТНАЯ РАССЫЛКА",
 		es = "BOLETÍN",
 		fr = "BULLETIN D’INFORMATIONS",
@@ -900,7 +900,7 @@ lang.text_data = {
 		zhCN = "添加至愿望单"
 	},
 	main_menu_supporter = {
-		de = "UNTERSTÜTZERPAKET",
+		de = "Supporter",
 		en = "Набор поддержки",
 		es = "Patrocinador",
 		fr = "Soutien",
@@ -949,7 +949,7 @@ lang.text_data = {
 		es = "Mostrar/ocultar completados",
 		fr = "Afficher/Masquer terminés",
 		ja = "達成済みを表示/非表示",
-		ko = "조정 완료",
+		ko = "변경 완료",
 		pl = "Przełączono",
 		ptBR = "Alternância concluída",
 		zhCN = "切换完成"
@@ -960,7 +960,7 @@ lang.text_data = {
 		es = "Atrás",
 		fr = "Précédent",
 		ja = "戻る",
-		ko = "뒤로가기",
+		ko = "뒤로 가기",
 		pl = "Powrót",
 		ptBR = "Voltar",
 		zhCN = "返回"
@@ -999,7 +999,7 @@ lang.text_data = {
 		zhCN = "摄像机"
 	},
 	settings_audio = {
-		de = "Ton",
+		de = "Audio",
 		en = "Звук",
 		es = "Sonido",
 		fr = "Audio",
@@ -1010,7 +1010,7 @@ lang.text_data = {
 		zhCN = "声音"
 	},
 	settings_gameplay = {
-		de = "Spielablauf",
+		de = "Gameplay",
 		en = "Игра",
 		es = "Mecánica",
 		fr = "Jouabilité",
@@ -1092,7 +1092,7 @@ lang.text_data = {
 		es = "Cuánto se acerca o se aleja la cámara en función de la velocidad del jugador.",
 		fr = "Ampleur du zoom avant et arrière de la caméra en fonction de la vitesse du joueur",
 		ja = "プレイヤーのスピードに応じて、 カメラが拡大・縮小する程度",
-		ko = "플레이어의 속도에 따라 카메라의 줌아웃 정도를 결정합니다",
+		ko = "플레이어의 속도에 따라 카메라의 줌 아웃 정도를 결정합니다",
 		pl = "To, jak bardzo kamera przybliża się i oddala w zależności od prędkości gracza",
 		ptBR = "O quanto a ampliação e redução da câmera tem o seu efeito, sendo baseado na velocidade do jogador",
 		zhCN = "视角根据玩家速度缩放的程度"
@@ -1202,7 +1202,7 @@ lang.text_data = {
 		es = "Reasignar controles",
 		fr = "Réattribution touches",
 		ja = "入力リバインド",
-		ko = "조작키 재설정",
+		ko = "조작키 설정",
 		pl = "Sterowanie",
 		ptBR = "Atribuição de teclas",
 		zhCN = "键位重设"
@@ -1213,7 +1213,7 @@ lang.text_data = {
 		es = "Modificar",
 		fr = "Réattribuer",
 		ja = "リバインド",
-		ko = "재설정하기",
+		ko = "설정하기",
 		pl = "Zmień przypisanie",
 		ptBR = "Atribua aqui",
 		zhCN = "点击这里"
@@ -1235,7 +1235,7 @@ lang.text_data = {
 		es = "Ajustes por defecto",
 		fr = "Paramètres par défaut",
 		ja = "デフォルト設定",
-		ko = "기본 설정값",
+		ko = "기본 설정 값",
 		pl = "Ustawienia domyślne",
 		ptBR = "Configurações padrões",
 		zhCN = "默认设置"
@@ -1252,7 +1252,7 @@ lang.text_data = {
 		zhCN = "重置设置"
 	},
 	settings_tutorial = {
-		de = "Einführung",
+		de = "Tutorial",
 		en = "Обучение",
 		es = "Tutorial",
 		fr = "Tutoriel",
@@ -1263,7 +1263,7 @@ lang.text_data = {
 		zhCN = "教程"
 	},
 	settings_reset_tutorial = {
-		de = "Einführung zurücksetzen",
+		de = "Tutorial zurücksetzen",
 		en = "Сбросить обучение",
 		es = "Restablecer tutorial",
 		fr = "Réinitialiser le tutoriel",
@@ -1294,6 +1294,28 @@ lang.text_data = {
 		pl = "Pokaż postęp Przysięgi na interfejsie",
 		ptBR = "Mostrar progresso do Juramento na interface",
 		zhCN = "在HUD中显示誓约进度"
+	},
+	settings_post_boss_cleanup = {
+		de = "Besiegt nach dem Boss die restlichen Gegner",
+		en = "Побеждать оставшихся врагов после босса",
+		es = "Derrota a los enemigos restantes después del jefe.",
+		fr = "Éliminez les ennemis restants après le boss.",
+		ja = "ボス撃破後、 残っている敵を倒せ",
+		ko = "보스 처치 후 잔당 소탕",
+		pl = "Pokonaj pozostałych wrogów po pokonaniu bossa",
+		ptBR = "Derrote os inimigos restantes após o chefe",
+		zhCN = "击败Boss后， 剿灭残余敌军"
+	},
+	settings_post_boss_cleanup_explainer = {
+		de = "Wenn aktiviert, müsst Ihr nach dem Besiegen des Bosses die verbleibenden Gegner auf der Karte töten. Wenn deaktiviert, endet der Durchlauf sofort.",
+		en = "Если включено, после победы над боссом нужно добить врагов, оставшихся на карте. Если выключено, забег заканчивается сразу.",
+		es = "Si está activado, debes matar a los enemigos que queden en el mapa tras derrotar al jefe. Si está desactivado, la partida termina inmediatamente.",
+		fr = "Si activé, vous devez tuer les ennemis restants sur la carte après avoir vaincu le boss. Si désactivé, la partie se termine immédiatement.",
+		ja = "オンの場合、 ボス撃破後にマップ上に残っている敵を倒す必要があります。 オフの場合、 ランは即座に終了します。 ",
+		ko = "옵션 적용 시, 보스를 물리친 후 맵에 남은 적들을 모두 처치해야 합니다. 미적용 시에는, 보스를 물리치는 즉시 해당 스테이지가 종료됩니다.",
+		pl = "Jeśli włączone, po pokonaniu bossa musisz zabić pozostałych na mapie wrogów. Jeśli wyłączone, rozgrywka kończy się natychmiast.",
+		ptBR = "Se ativado, você deve matar os inimigos restantes no mapa após derrotar o chefe. Se desativado, a partida termina imediatamente.",
+		zhCN = "若开启， 你必须在击败首领后消灭地图上剩余的敌人。 若关闭， 游戏流程会立即结束。 "
 	},
 	settings_show_damage_numbers = {
 		de = "Schadenszahlen anzeigen",
@@ -1383,6 +1405,17 @@ lang.text_data = {
 		ptBR = "Sinc. vertical",
 		zhCN = "垂直同步"
 	},
+	settings_gamma = {
+		de = "Gamma",
+		en = "Гамма",
+		es = "Gamma",
+		fr = "Gamma",
+		ja = "ガンマ",
+		ko = "감마",
+		pl = "Gamma",
+		ptBR = "Gamma",
+		zhCN = "伽马值"
+	},
 	settings_crt = {
 		de = "CRT-Filter",
 		en = "CRT-фильтр",
@@ -1450,7 +1483,7 @@ lang.text_data = {
 		zhCN = "在玩家角色周围添加光环动效， 使角色更加突出。 "
 	},
 	settings_dev_promo = {
-		de = "Entwicklerwerbung erlauben",
+		de = "Entwickler-Promo erlauben",
 		en = "Показывать промо разработчика",
 		es = "Permitir promoción del desarrollador",
 		fr = "Autoriser la promo du développeur",
@@ -1461,18 +1494,18 @@ lang.text_data = {
 		zhCN = "显示开发者的宣传"
 	},
 	settings_dev_promo_explainer = {
-		de = "Wenn diese Option aktiviert ist, siehst du im Hauptmenü eine kleine Werbe-Schaltfläche und gelegentlich einen Werbehinweis beim Starten des Spiels.",
+		de = "Wenn diese Option aktiviert ist, siehst du eine kleine Promo-Schaltfläche im Hauptmenü und gelegentlich eine Promo, wenn das Spiel gestartet wird.",
 		en = "Если включено, в главном меню появится маленькая кнопка промо, а при запуске игры изредка будет показываться промо.",
 		es = "Si lo marcas, verás un botón de promoción en el menú principal y, ocasionalmente, una promoción cuando arranques el juego.",
 		fr = "Si cette case est cochée, vous verrez un petit bouton Promo dans le menu principal et (très occasionnellement) une publicité lorsque vous lancerez le jeu.",
 		ja = "チェックを入れると、 メインメニューに小さな宣伝ボタンが表示され、 ゲーム起動時に宣伝が表示されることがあります。 ",
-		ko = "해당 옵션을 체크하면 메인 메뉴 화면에 작은 홍보 버튼이 나타나며, 게임이 출시되었을때 종종 알림을 보내옵니다.",
+		ko = "해당 옵션을 체크하면 메인 메뉴 화면에 작은 홍보 버튼이 나타나며, 게임이 출시되었을 때 종종 알림을 보내옵니다.",
 		pl = "Jeśli się zgodzisz, w menu głównym wyświetlany będzie niewielki przycisk reklamowy, a czasem (bardzo rzadko) również reklama, gdy ukaże się nowa gra.",
 		ptBR = "Caso esteja marcado, você verá um pequeno botão de propaganda no menu principal e, muito ocasionalmente, uma propaganda quando o jogo for aberto.",
 		zhCN = "勾选后， 主菜单上会出现一个小小的宣传键。 游戏启动时偶尔会出现宣传广告。 "
 	},
 	settings_toggle_supporter = {
-		de = "Unterstützerpaket-Effekte ein-/ausschalten",
+		de = "Supporter-Effekte ein-/ausschalten",
 		en = "Показывать эффекты набора поддержки",
 		es = "Habilitar efectos de patrocinador",
 		fr = "Activer/Désactiver les effets Soutien",
@@ -1483,12 +1516,12 @@ lang.text_data = {
 		zhCN = "切换支持者效果"
 	},
 	settings_toggle_supporter_explainer = {
-		de = "Wenn dies nicht angewählt ist, werden die Effekte des Unterstützerpakets versteckt. Erfordert einen Neustart des Spiels.",
+		de = "Wenn dies nicht angewählt ist, werden die Effekte des Supporter-Pakets versteckt. Erfordert Neustart des Spiels.",
 		en = "Если выключить, эффекты набора поддержки будут скрыты. Требуется перезапуск игры.",
 		es = "Si no lo marcas, oculta los efectos del lote de patrocinador. Hay que reiniciar el juego.",
 		fr = "Si cette case n’est pas cochée, les effets du pack Soutien sont désactivés. Un redémarrage du jeu est nécessaire.",
 		ja = "チェックを外すと、 サポーターパックの効果が非表示になります。 ゲームの再起動が必要です。 ",
-		ko = "체크 해제시, 후원자팩의 이펙트가 숨김처리됩니다. 게임을 재시작해야 합니다.",
+		ko = "체크 해제 시, 후원자 팩의 이펙트가 숨김 처리됩니다. 게임을 재시작해야 합니다.",
 		pl = "Jeśli to wyłączysz, nie będzie widać efektów pakietu wspierającego. Wymaga to ponownego uruchomienia gry.",
 		ptBR = "Caso esteja desmarcado, ocultará os efeitos do Pacote do Apoiador. É necessário que o jogo seja reiniciado.",
 		zhCN = "如果取消勾选， 则会隐藏支持者包的效果。 需要重启游戏才能生效。 "
@@ -1521,7 +1554,7 @@ lang.text_data = {
 		es = "Si lo marcas, se omitirá la animación cuando una unidad aumenta de rango.",
 		fr = "Si cette case est cochée, l’animation jouée lorsqu’une unité passe au rang supérieur est masquée.",
 		ja = "チェックを入れると、 ユニットのティアが上がった時に再生されるアニメーションがスキップされます。 ",
-		ko = "해당 옵션을 체크하면 유닛의 등급이 상승할때 등장하는 애니메이션을 생략합니다.",
+		ko = "해당 옵션을 체크하면 유닛의 등급이 상승할 때 등장하는 애니메이션을 생략합니다.",
 		pl = "Jeśli ta opcja jest aktywna, pomija to animację, która jest wyświetlana, gdy ranga jednostki wzrasta.",
 		ptBR = "Caso esteja marcado, isso ocultará a animação que é reproduzida quando uma unidade subir de ranque.",
 		zhCN = "勾选后， 单位等级提升不再播放动画。 "
@@ -1829,7 +1862,7 @@ lang.text_data = {
 		es = "Mantén cualquier tecla para restablecer todos los controles.",
 		fr = "Maintenir une touche pour tout réinitialiser",
 		ja = "任意のキーを長押しですべてリセットされます",
-		ko = "모든 키설정을 초기화하려면 아무키나 길게 누르세요",
+		ko = "모든 키설정을 초기화하려면 아무 키나 길게 누르세요",
 		pl = "Przytrzymaj dowolny przycisk, by zresetować przypisanie",
 		ptBR = "Segure qualquer tecla para reiniciar todas as entradas",
 		zhCN = "随便按住一个键就能重置所有键位"
@@ -1851,7 +1884,7 @@ lang.text_data = {
 		es = "Cambiar tamaño del minimapa",
 		fr = "Modifier taille de la minicarte",
 		ja = "ミニマップの大きさ切り替え",
-		ko = "미니맵 크기 조정",
+		ko = "미니 맵 크기 조정",
 		pl = "Przełącz rozmiar minimapy",
 		ptBR = "Alternar tamanho do minimapa",
 		zhCN = "切换小地图尺寸"
@@ -1873,10 +1906,21 @@ lang.text_data = {
 		es = "Pantalla de información del pelotón",
 		fr = "Infos de l’escouade",
 		ja = "部隊情報画面",
-		ko = "부대 정보 화면",
+		ko = "분대 정보 화면",
 		pl = "Ekran informacji o oddziale",
 		ptBR = "Tela de informações da equipe",
 		zhCN = "战队信息界面"
+	},
+	input_item_info = {
+		de = "Gegenstandsinfo-Anzeige",
+		en = "Информация о предмете",
+		es = "Pantalla de información de objetos",
+		fr = "Infos des objets",
+		ja = "アイテム情報画面",
+		ko = "아이템 정보 화면",
+		pl = "Ekran informacji o przedmiotach",
+		ptBR = "Tela de informações de itens",
+		zhCN = "物品信息界面"
 	},
 	input_rally = {
 		de = "Einheiten versammeln",
@@ -1888,6 +1932,17 @@ lang.text_data = {
 		pl = "Zbierz jednostki",
 		ptBR = "Agrupar unidades",
 		zhCN = "集结单位"
+	},
+	input_banish = {
+		de = "Verbannen",
+		en = "Изгнать",
+		es = "Desterrar",
+		fr = "Bannir",
+		ja = "追放",
+		ko = "추방",
+		pl = "Przegnaj",
+		ptBR = "Banir",
+		zhCN = "放逐"
 	},
 	input_reroll = {
 		de = "Neuwürfeln",
@@ -1972,7 +2027,7 @@ lang.text_data = {
 		es = "MAYÚS IZQ.",
 		fr = "MAJ G.",
 		ja = "左Shift",
-		ko = "왼쪽 쉬프트키",
+		ko = "왼쪽 Shift키",
 		pl = "SHIFT_L",
 		ptBR = "SHIFTE",
 		zhCN = "左Shift"
@@ -1983,7 +2038,7 @@ lang.text_data = {
 		es = "MAYÚS DER.",
 		fr = "MAJ D.",
 		ja = "右Shift",
-		ko = "오른쪽 쉬프트키",
+		ko = "오른쪽 Shift키",
 		pl = "SHIFT_P",
 		ptBR = "SHIFTD",
 		zhCN = "右Shift"
@@ -2060,7 +2115,7 @@ lang.text_data = {
 		es = "RETROCESO",
 		fr = "RET. ARR.",
 		ja = "Backspace",
-		ko = "백스페이스키",
+		ko = "Backspace키",
 		pl = "BACKSPACE",
 		ptBR = "BACKSPACE",
 		zhCN = "退格/Backspace/Bksp"
@@ -2335,7 +2390,7 @@ lang.text_data = {
 		es = "BLOQ MAYÚS",
 		fr = "MAJ",
 		ja = "Caps",
-		ko = "CapsLock",
+		ko = "Caps Lock",
 		pl = "CAPS",
 		ptBR = "CAPS",
 		zhCN = "大写锁定/Caps"
@@ -2357,7 +2412,7 @@ lang.text_data = {
 		es = "RUEDA ARRIBA",
 		fr = "MOLETTE_SOURIS_HAUT",
 		ja = "マウス上スクロール",
-		ko = "마우스휠 위로",
+		ko = "마우스 휠 위로",
 		pl = "KOŁO_MYSZY_W_GÓRĘ",
 		ptBR = "RODA_DO_MOUSE_CIMA",
 		zhCN = "鼠标滑轮向上"
@@ -2368,7 +2423,7 @@ lang.text_data = {
 		es = "RUEDA ABAJO",
 		fr = "MOLETTE_SOURIS_BAS",
 		ja = "マウス下スクロール",
-		ko = "마우스휠 아래로",
+		ko = "마우스 휠 아래로",
 		pl = "KOŁO_MYSZY_W_DÓŁ",
 		ptBR = "RODA_DO_MOUSE_BAIXO",
 		zhCN = "鼠标滑轮向下"
@@ -2561,6 +2616,28 @@ lang.text_data = {
 		zhCN = "继续游戏"
 	},
 	end_run = {
+		de = "Speichern & Beenden",
+		en = "Завершить забег",
+		es = "Guardar y salir",
+		fr = "Sauvegarder et quitter",
+		ja = "セーブして終了",
+		ko = "저장 후 종료",
+		pl = "Zapisz i wyjdź",
+		ptBR = "Salvar e sair",
+		zhCN = "保存并退出"
+	},
+	end_run_confirm = {
+		de = "Ja, speichern und beenden",
+		en = "Да, завершить забег",
+		es = "Sí, guardar y salir",
+		fr = "Oui, sauvegarder et quitter",
+		ja = "はい、 セーブして終了",
+		ko = "예, 저장 후 종료",
+		pl = "Tak, zapisz i wyjdź",
+		ptBR = "Sim, salvar e sair",
+		zhCN = "是， 保存并退出"
+	},
+	end_run_old = {
 		de = "Lauf beenden",
 		en = "Завершить забег",
 		es = "Terminar partida",
@@ -2571,7 +2648,7 @@ lang.text_data = {
 		ptBR = "Finalizar partida",
 		zhCN = "结束本局"
 	},
-	end_run_confirm = {
+	end_run_confirm_old = {
 		de = "Ja, Lauf beenden",
 		en = "Да, завершить забег",
 		es = "Sí, terminar",
@@ -2599,7 +2676,7 @@ lang.text_data = {
 		es = "Menú principal",
 		fr = "Menu principal",
 		ja = "メインメニュー",
-		ko = "메인메뉴",
+		ko = "메인 메뉴",
 		pl = "Menu główne",
 		ptBR = "Menu Principal",
 		zhCN = "主 菜 单"
@@ -2624,7 +2701,6 @@ lang.text_data = {
 		ko = "한국어",
 		pl = "Polski",
 		ptBR = "Português do Brasil",
-		ru = "Русский",
 		zhCN = "简体中文"
 	},
 	lang_select_which_language = {
@@ -2636,7 +2712,6 @@ lang.text_data = {
 		ko = "어떤 언어를 사용하시겠습니까?",
 		pl = "W jakim języku chcesz grać?",
 		ptBR = "Qual idioma você gostaria de usar?",
-		ru = "Выберите язык",
 		zhCN = "希望使用哪种语言？ "
 	},
 	cancel = {
@@ -2648,7 +2723,6 @@ lang.text_data = {
 		ko = "취소",
 		pl = "Anuluj",
 		ptBR = "Cancelar",
-		ru = "Отмена",
 		zhCN = "取消"
 	},
 	continue = {
@@ -2778,7 +2852,7 @@ lang.text_data = {
 		es = "Pulsa cualquier tecla",
 		fr = "Appuyez sur une touche",
 		ja = "任意のキーを押してください",
-		ko = "아무키나 누르세요",
+		ko = "아무 키나 누르세요",
 		pl = "Naciśnij dowolny klawisz",
 		ptBR = "Pressione qualquer tecla",
 		zhCN = "按下任意键"
@@ -2789,7 +2863,7 @@ lang.text_data = {
 		es = "Guardando...",
 		fr = "Sauvegarde en cours...",
 		ja = "セーブ中……",
-		ko = "게임 저장중...",
+		ko = "게임 저장 중...",
 		pl = "Zapisywanie gry...",
 		ptBR = "Salvando o jogo...",
 		zhCN = "正在保存游戏……"
@@ -2800,7 +2874,7 @@ lang.text_data = {
 		es = "¡Gracias por jugar!",
 		fr = "Merci d’avoir joué !",
 		ja = "Thanks for playing!",
-		ko = "플레이해주셔서 감사합니다!",
+		ko = "플레이해 주셔서 감사합니다!",
 		pl = "Dziękujemy za grę!",
 		ptBR = "Obrigado por jogar!",
 		zhCN = "感谢体验！ "
@@ -2833,7 +2907,7 @@ lang.text_data = {
 		es = "¡Esperamos que te esté gustando la demo!",
 		fr = "Nous espérons que vous appréciez la démo !",
 		ja = "デモ版をお楽しみいただけましたか？ ",
-		ko = "데모가 마음에 드셨기를 바랍니다!",
+		ko = "데모를 재밌게 즐기셨길 바랍니다!",
 		pl = "Mamy nadzieję, że demo ci się podobało!",
 		ptBR = "Espero que você esteja gostando da versão de demonstração!",
 		zhCN = "希望你试玩得开心！ "
@@ -2850,7 +2924,7 @@ lang.text_data = {
 		zhCN = "温馨提示： "
 	},
 	demo_run_end_full_version = {
-		de = "Die Vollversion des Spiels wird mehrere Dungeons, spielbare Charaktere, Vorteile, Fertigkeitsbäume und viele weitere Inhalte haben!",
+		de = "Die Vollversion des Spiels wird mehrere Dungeons, spielbare Charaktere, Vorteile, Fertigkeitsbäume und viel mehr Content haben!",
 		en = "В полной версии игры будут несколько подземелий, играбельные персонажи, перки, деревья навыков и еще много контента!",
 		es = "La versión completa del juego tendrá varias mazmorras, personajes, ventajas, árboles de habilidades ¡y más contenido!",
 		fr = "La version complète du jeu proposera une multitude de donjons, personnages jouables, bonus et arbres de compétences, ainsi que des tonnes d’autres contenus supplémentaires !",
@@ -2872,7 +2946,7 @@ lang.text_data = {
 		zhCN = "游戏设计"
 	},
 	credits_story = {
-		de = "Geschichte",
+		de = "Story",
 		en = "Сюжет",
 		es = "Historia",
 		fr = "Scénario",
@@ -2938,7 +3012,7 @@ lang.text_data = {
 		zhCN = "颜 色"
 	},
 	credits_tech_art = {
-		de = "Technische Grafik",
+		de = "Tech-Art",
 		en = "Тех-арт",
 		es = "Arte técnico",
 		fr = "Effets graphiques",
@@ -3003,13 +3077,35 @@ lang.text_data = {
 		ptBR = "Testadores",
 		zhCN = "测试人员"
 	},
+	credits_community_localisation_contributors = {
+		de = "Mitwirkende der Community-Lokalisierung",
+		en = "Участники локализации от сообщества",
+		es = "Colaboradores de la localización de la comunidad",
+		fr = "Contributeurs de la localisation communautaire",
+		ja = "コミュニティローカライズ協力者",
+		ko = "커뮤니티 현지화 기여자",
+		pl = "Współtwórcy lokalizacji społeczności",
+		ptBR = "Contribuidores da localização da comunidade",
+		zhCN = "社区本地化贡献者"
+	},
+	credits_community_localisation_contributors_monolight = {
+		de = "MonoLight_연참",
+		en = "MonoLight_연참",
+		es = "MonoLight_연참",
+		fr = "MonoLight_연참",
+		ja = "MonoLight_연참",
+		ko = "MonoLight_연참",
+		pl = "MonoLight_연참",
+		ptBR = "MonoLight_연참",
+		zhCN = "MonoLight_연참"
+	},
 	daily_run = {
 		de = "Täglicher Lauf",
 		en = "Ежедневный забег",
 		es = "Partida diaria",
 		fr = "Défi quotidien",
 		ja = "デイリーラン",
-		ko = "데일리 런",
+		ko = "일일 플레이",
 		pl = "Rozgrywka dnia",
 		ptBR = "Jogo diário",
 		zhCN = "每日游戏"
@@ -3042,7 +3138,7 @@ lang.text_data = {
 		es = "Clasificación de ayer",
 		fr = "Classement de la veille",
 		ja = "昨日のランキング",
-		ko = "어제자 리더보드",
+		ko = "어제 자 리더보드",
 		pl = "Wczorajsza tablica wyników",
 		ptBR = "Placares de ontem",
 		zhCN = "昨日排行榜"
@@ -3251,7 +3347,7 @@ lang.text_data = {
 		es = "Agobiante",
 		fr = "Oppressant",
 		ja = "苛酷",
-		ko = "가혹함",
+		ko = "숨막힘",
 		pl = "Wyczerpujący",
 		ptBR = "Opressivo",
 		zhCN = "压抑"
@@ -3262,7 +3358,7 @@ lang.text_data = {
 		es = "Martirizante",
 		fr = "Châtiment",
 		ja = "懲罰",
-		ko = "살인적인 고통",
+		ko = "가혹함",
 		pl = "Przytłaczający",
 		ptBR = "Punitivo",
 		zhCN = "惩戒"
@@ -3273,7 +3369,7 @@ lang.text_data = {
 		es = "Agotador",
 		fr = "Éprouvant",
 		ja = "拷問",
-		ko = "매우 힘듬",
+		ko = "고통스러움",
 		pl = "Druzgocący",
 		ptBR = "Esgotante",
 		zhCN = "折磨"
@@ -3322,13 +3418,24 @@ lang.text_data = {
 		ptBR = "Apocalipse",
 		zhCN = "天启"
 	},
+	threat_glitched = {
+		de = "gL1tCh3d! >:)",
+		en = "Сбой",
+		es = "gL1tCh3d! >:)",
+		fr = "gL1tCh3d! >:)",
+		ja = "gL1tCh3d! >:)",
+		ko = "gL1tCh3d! >:)",
+		pl = "gL1tCh3d! >:)",
+		ptBR = "gL1tCh3d! >:)",
+		zhCN = "gL1tCh3d! >:)"
+	},
 	tutorial_this_is_you = {
 		de = "Seid gegrüßt, Meister. Eine Skeletthorde steht bereit, um sämtliche Befehle zu befolgen. Führt uns in die Mitte dieses Dungeons, damit wir das niederträchtige Fleisch ausmerzen können.",
 		en = "Приветствуем, мастер. Орда скелетов готова исполнить ваш приказ. Ведите нас к центру этого подземелья, чтобы мы очистили его от мерзкой плоти.",
 		es = "Saludos, maestro. Una horda esquelética está lista para seguir tus órdenes. Guíanos hasta el centro de la mazmorra para que podamos eliminar la carne maligna que la habita.",
 		fr = "Salutations, Maître. Une horde squelettique se tient prête à obéir à vos ordres. Guidez-nous au cœur de ce donjon afin que nous le purgions de la chair maudite qui hante ses couloirs.",
 		ja = "ごきげんよう、 マスター。 \nガイコツ一団はいつでもあなた様の命令に従えますぞ。 どうか我らを\nこのダンジョンの中心へと導き、 邪悪な肉塊を一掃させてくださいませ。 ",
-		ko = "어서 오십시오, 마스터. 해골 군단들이 명령을 기다리고 있습니다. 저희를 던전의 중앙으로 인도하여 주시어, 저희가 그곳에서 사악한 존재들을 몰아낼수 있도록 해주십시오.",
+		ko = "어서 오십시오, 주인님. 해골 군단들이 명령을 기다리고 있습니다. 저희를 던전의 중앙으로 인도하여 주시어, 그곳에서 사악한 존재들을 몰아낼수 있도록 해주십시오.",
 		pl = "Witaj, mój panie. Horda szkieletów czeka na twoje rozkazy. Zaprowadź nas na sam środek tego lochu, byśmy mogli oczyścić go z parszywego mięsa.",
 		ptBR = "Saudações, Mestre. Uma horda esqueletal está prontinha para seguir o seu comando. Nos guie para o centro desta masmorra, para que a gente possa exterminar toda a carne perversa contida nela.",
 		zhCN = "向你问好， 主人。 整个骷髅部队随时听候你的调遣。 带领我们前往这座地城的中心地带， 剿灭那群邪恶的肉体吧。 "
@@ -3339,7 +3446,7 @@ lang.text_data = {
 		es = "Este es tu mapa. Úsalo para identificar dónde te encuentras y adónde necesitas ir. Si te pierdes, pulsa el botón de abajo para ampliarlo.",
 		fr = "Voici votre carte. Servez-vous-en pour savoir où vous vous trouvez ainsi que là où vous devez vous rendre. Si jamais vous vous perdez, il suffit d’appuyer sur la touche indiquée ci-dessous pour agrandir la carte.",
 		ja = "こちらがマップです。 現在地や行き先を確かめるのにお使いください。 \n迷った時は、 下に表示されているボタンを押せばマップを広げられますぞ。 ",
-		ko = "이건 지도입니다. 지도를 통해 현재 위치와 어디로 가야하는지를 확인하십시오. 길을 잃으셨다면, 아래 표시된 버튼을 눌러 지도를 확장할 수 있습니다.",
+		ko = "이건 지도입니다. 지도를 통해 현재 위치와 어디로 가야 하는지를 확인하십시오. 길을 잃으셨다면, 아래 표시된 버튼을 눌러 지도를 확장할 수 있습니다.",
 		pl = "Oto twoja mapa. Używaj jej, by sprawdzać, gdzie jesteś i gdzie musisz iść. Jeśli się zgubisz, możesz nacisnąć przycisk pokazany poniżej, by ją rozwinąć.",
 		ptBR = "Este é o seu mapa. Use-o para rastrear onde você está e onde você precisa ir. Se você se perder, você pode apertar o botão exibido abaixo para expandir o mapa.",
 		zhCN = "这是地图， 可以追踪你当前所在的位置， 以及目的地的位置。 如果你迷路了， 就按下面这个键展开地图。 "
@@ -3350,7 +3457,7 @@ lang.text_data = {
 		es = "Ahora mismo no es muy útil porque hay niebla por todas partes. Minimízalo pulsando el mismo botón de nuevo.",
 		fr = "Naturellement, elle n’est pas très utile pour l’instant, étant donné qu’elle est presque totalement recouverte de brouillard. Vous pouvez lui rendre sa taille initiale en appuyant à nouveau sur la même touche.",
 		ja = "まあ今はほとんど霧で覆われておりますから、 さほど役に立ちませんがな。 もう一度同じボタンを押して、 マップを折りたたんでくださいませ。 ",
-		ko = "물론, 당장은 별로 도움이 되진 않을겁니다. 대부분이 안개속에 가려져 있으니 말이죠. 방금 누른 버튼을 한번 더 눌러 지도를 접을 수 있습니다.",
+		ko = "물론, 당장은 별로 도움이 되진 않을 겁니다. 대부분이 안개속에 가려져 있으니 말이죠. 방금 누른 버튼을 한번 더 눌러 지도를 접을 수 있습니다.",
 		pl = "W tej chwili nie będzie szczególnie przydatna, gdyż znaczna jej część pozostaje zakryta. Możesz ją schować, naciskając ponownie ten sam przycisk.",
 		ptBR = "No momento, ele não é muito útil, claro, já que a sua maior parte está envolta em névoa. Você poderá ocultar o minimapa ao pressionar o mesmo botão novamente.",
 		zhCN = "当然啦， 现在的地图还不太好用， 大部分内容都笼罩在雾里呢。 再次按下此键， 即可折叠小地图。 "
@@ -3361,7 +3468,7 @@ lang.text_data = {
 		es = "Maestro, eres un hechicero poderoso, así que tienes la habilidad de avanzar por el mundo sin cuerpo. Pulsa este botón para moverte.",
 		fr = "Maître ! Un puissant nécromancien tel que vous n’a pas besoin de corps pour traverser ce monde. Appuyez sur cette touche pour vous déplacer.",
 		ja = "マスターはお強い魔術師ですから、 \n肉体を必要とせずとも世界を渡ることができるのです。 \n移動にはこのボタンをお使いください。 ",
-		ko = "마스터, 당신은 매우 강력한 마법사이십니다. 실체가 없이도 세계를 횡단할 수 있는 능력을 갖고 계시죠. 버튼을 눌러 이동하십시오.",
+		ko = "주인님, 당신은 매우 강력한 마법사이십니다. 실체가 없이도 세계를 횡단할 수 있는 능력을 갖고 계시죠. 버튼을 눌러 이동하십시오.",
 		pl = "Mój panie, jesteś potężnym czarnoksiężnikiem. Jesteś w stanie przemierzać świat nawet bez ciała. Naciśnij ten przycisk, by się poruszać.",
 		ptBR = "Mestre, você é um feiticeiro poderoso. Você tem a habilidade de atravessar o mundo sem a necessidade de utilizar um corpo. Pressione esse botão para se mover.",
 		zhCN = "主人， 你是法力通天的强大巫师， 无需肉身就能跨越世界。 按此键移动。 "
@@ -3372,7 +3479,7 @@ lang.text_data = {
 		es = "Cada nigromante tiene una habilidad especial: la tuya es la de provocar <color=highlight>frenesí</color> <img=stack_icons:frenzy,icon_size/> en las unidades cercanas.\n\nPrueba a activarla.",
 		fr = "Chaque nécromancien dispose d’une compétence spéciale. La vôtre consiste à plonger les unités alliées à proximité dans un état de <color=highlight>Frénésie</color> temporaire <img=stack_icons:frenzy,icon_size/>.\n\nEssayez d’activer votre compétence :",
 		ja = "ネクロマンサーには特殊アビリティがありましてな。 あなた様の場合は、 付近のユニットを<color=highlight>狂乱</color> <img=stack_icons:frenzy,icon_size/>状態にするアビリティです。 \n\n早速、 発動してみてください。 ",
-		ko = "각각의 강령술사들은 특수한 능력을 갖고 있습니다. 마스터의 능력은 근처의 유닛을 <color=highlight>광란</color> <img=stack_icons:frenzy,icon_size/> 상태로 만드는 것입니다\n\n지금 바로 능력을 사용해 보세요.",
+		ko = "각각의 네크로맨서들은 특수한 능력을 갖고 있습니다. 주인님의 능력은 근처의 유닛을 <color=highlight>광란</color> <img=stack_icons:frenzy,icon_size/> 상태로 만드는 것입니다\n\n지금 바로 능력을 사용해 보십시오.",
 		pl = "Każdy nekromanta ma jakąś specjalną umiejętność. Twoja to zdolność wprowadzania pobliskich jednostek w stan <color=highlight>szału</color> <img=stack_icons:frenzy,icon_size/>\n\nUżyj jej teraz:",
 		ptBR = "Cada necromante tem uma habilidade especial. A sua é de fazer com que as unidades nas proximidades entrem em <color=highlight>Frenesi</color> <img=stack_icons:frenzy,icon_size/>\n\nAtive a habilidade agora:",
 		zhCN = "每个亡灵法师都有一种特殊能力。 你的能力是让附近的单位陷入<color=highlight>狂乱</color> <img=stack_icons:frenzy,icon_size/>状态。 \n\n立刻发动该能力： "
@@ -3383,7 +3490,7 @@ lang.text_data = {
 		es = "Maestro, tienes que dejar que la habilidad se recargue. Espera a que el círculo se rellene por completo.",
 		fr = "Maître, vous devez laisser à votre compétence le temps de se recharger ! Patientez jusqu’à ce que le cercle soit entièrement rempli.",
 		ja = "マスター、 アビリティをチャージしなくては！ 円のゲージが満タンになるまで、 お待ちください。 ",
-		ko = "능력을 재충전해야 합니다, 마스터! 원이 다시 찰때까지 기다리십시오.",
+		ko = "능력을 재충전해야 합니다, 주인님! 원이 찰 때까지 기다려 주십시오.",
 		pl = "Mój panie, musisz poczekać, aż twoja umiejętność ponownie się naładuje! Będzie gotowa, gdy okrąg się wypełni.",
 		ptBR = "Mestre, você precisa permitir que a sua habilidade recarregue! Espere até que o ciclo seja reabastecido.",
 		zhCN = "主人， 要使用能力， 必须先充能！ 请耐心等待圆圈重新填满。 "
@@ -3400,15 +3507,15 @@ lang.text_data = {
 		zhCN = "特殊能力已再度准备就绪。 寻找适当的时机， 使用能力吧。 "
 	},
 	tutorial_threat = {
-		de = "Wenn sich die Sanduhr dreht, erhöht sich die <color=bad_red><shakeletters>Dungeon-Bedrohung</shakeletters></color>. Mit jeder Zunahme werden Eure Gegner stärker, widerstandsfähiger und zahlreicher.",
+		de = "Wenn sich die Sanduhr dreht, erhöht sich die <color=bad_red><shakeletters>Dungeon-Bedrohung</shakeletters></color>. Mit jeder Zunahme werden Eure Gegner stärker, widerstandsfähiger und zahlreicher.\n\n(Wenn Ihr möchtet, entfernt der <color=highlight><waveletters>Erkundungsmodus</waveletters></color> die Sanduhr. Stattdessen steigt die <color=bad_red>Dungeon-Bedrohung</color> auf jeder Ebene um einen festen Wert. Die Option ist in den Einstellungen verfügbar und gilt für neue Durchläufe.)",
 		en = "Когда эти песочные часы переворачиваются, растет <color=bad_red><shakeletters>угроза подземелья</shakeletters></color>. С каждым повышением враги становятся сильнее, выносливее и многочисленнее.",
-		es = "Cuando gire este reloj de arena, aumentará el nivel de <color=bad_red><shakeletters>amenaza de la mazmorra</shakeletters></color>. Con cada aumento, tus rivales se hacen más fuertes, más resistentes y más abundantes.",
-		fr = "Chaque fois que ce sablier se retourne, le niveau de <color=bad_red><shakeletters>menace du donjon</shakeletters></color> augmente. À chaque augmentation, vos ennemis deviennent plus nombreux, plus forts et plus résistants.",
-		ja = "こちらの砂時計が回転すると、 <color=bad_red><shakeletters>ダンジョンの脅威</shakeletters></color>が上昇します。 上昇するごとに、 敵は強さも耐久力も数も増していくのです。 ",
-		ko = "모래시계가 회전하면, <color=bad_red><shakeletters>던전의 위험도</shakeletters></color>가 증가합니다. 위험도가 증가할때마다, 적이 강해지며, 또한 회복력과 등장하는 적의 숫자가 증가합니다.",
-		pl = "Gdy klepsydra się obraca, <color=bad_red><shakeletters>poziom zagrożenia</shakeletters></color> wzrasta. Za każdym razem, gdy to się dzieje, twoi wrogowie stają się silniejsi i wytrzymalsi, a ich liczba się zwiększa.",
-		ptBR = "Quando esta ampulheta se virar, a <color=bad_red><shakeletters>ameaça da masmorra</shakeletters></color> irá subir. Com cada aumento, os seus inimigos ficam mais fortes, subindo a resiliência e seus números.",
-		zhCN = "沙漏倒转时， <color=bad_red><shakeletters>地城威胁值</shakeletters></color>上涨。 每次上涨， 敌方的力量、 耐力和数量都会增长。 "
+		es = "Cuando gire este reloj de arena, aumentará el nivel de <color=bad_red><shakeletters>amenaza de la mazmorra</shakeletters></color>. Con cada aumento, tus rivales se hacen más fuertes, más resistentes y más abundantes.\n\n(Si lo prefieres, el <color=highlight><waveletters>Modo de exploración</waveletters></color> elimina el reloj de arena. En su lugar, la <color=bad_red>amenaza de la mazmorra</color> aumenta en una cantidad fija en cada piso. La opción está disponible en Ajustes y se aplica a nuevas partidas.)",
+		fr = "Chaque fois que ce sablier se retourne, le niveau de <color=bad_red><shakeletters>menace du donjon</shakeletters></color> augmente. À chaque augmentation, vos ennemis deviennent plus nombreux, plus forts et plus résistants.\n\n(Si vous préférez, le <color=highlight><waveletters>Mode Exploration</waveletters></color> supprime le sablier. À la place, la <color=bad_red>menace du donjon</color> augmente d’une valeur fixe à chaque étage. L’option est disponible dans les paramètres et s’applique aux nouvelles parties.)",
+		ja = "こちらの砂時計が回転すると、 <color=bad_red><shakeletters>ダンジョンの脅威</shakeletters></color>が上昇します。 上昇するごとに、 敵は強さも耐久力も数も増していくのです。 \n\n（ご希望であれば、 <color=highlight><waveletters>探索モード</waveletters></color>では砂時計がなくなり、 代わりに各フロアごとに一定量の<color=bad_red>ダンジョンの脅威</color>が増加します。 このオプションは設定から選択でき、 新しいランに適用されます。 ）",
+		ko = "모래시계가 회전하면, <color=bad_red><shakeletters>던전의 위험도</shakeletters></color>가 증가합니다. 위험도가 증가할때마다, 적의 힘과 회복력, 그리고 등장하는 수가 증가합니다.\n\n(원하신다면 <color=highlight><waveletters>탐험가 모드</waveletters></color>에서는 모래시계가 사라집니다. 대신 각 층마다 <color=bad_red>던전의 위험도</color>가 일정량 증가합니다. 이 옵션은 설정에서 선택할 수 있으며, 새로운 플레이에 적용됩니다.)",
+		pl = "Gdy klepsydra się obraca, <color=bad_red><shakeletters>poziom zagrożenia</shakeletters></color> wzrasta. Za każdym razem, gdy to się dzieje, twoi wrogowie stają się silniejsi i wytrzymalsi, a ich liczba się zwiększa.\n\n(Jeśli wolisz, <color=highlight><waveletters>Tryb odkrywcy</waveletters></color> usuwa klepsydrę. Zamiast tego <color=bad_red>poziom zagrożenia</color> zwiększa się o stałą wartość na każdym poziomie. Opcja jest dostępna w ustawieniach i dotyczy nowych rozgrywek.)",
+		ptBR = "Quando esta ampulheta se virar, a <color=bad_red><shakeletters>ameaça da masmorra</shakeletters></color> irá subir. Com cada aumento, os seus inimigos ficam mais fortes, subindo a resiliência e seus números.\n\n(Se preferir, o <color=highlight><waveletters>Modo de exploração</waveletters></color> remove a ampulheta. Em vez disso, a <color=bad_red>ameaça da masmorra</color> aumenta em uma quantidade fixa a cada andar. A opção está disponível nas Configurações e se aplica a novas partidas.)",
+		zhCN = "沙漏倒转时， <color=bad_red><shakeletters>地城威胁值</shakeletters></color>上涨。 每次上涨， 敌方的力量、 耐力和数量都会增长。 \n\n（如果你愿意， <color=highlight><waveletters>探索模式</waveletters></color>会移除沙漏。 改为在每一层按固定数值增加<color=bad_red>地城威胁值</color>。 该选项可在设置中开启， 并仅适用于新一局游戏。 ）"
 	},
 	tutorial_xp_and_money = {
 		de = "<color=highlight>Dukaten</color> <img=HUD:money_icon,icon_size/> werden zum Kauf und Neuwürfeln von <color=highlight>Truppen</color> verwendet.\n\n<color=bad_red>Korpuskel</color> <img=HUD:xp_icon,icon_size/> werden für den Kauf und das Neuwürfeln von <color=bad_red>Gegenständen</color> benutzt.",
@@ -3416,7 +3523,7 @@ lang.text_data = {
 		es = "Los <color=highlight>ducados</color> <img=HUD:money_icon,icon_size/> sirven para comprar y reintentar la selección de <color=highlight>miembros del pelotón</color>.\n\nLos <color=bad_red>corpúsculos</color> <img=HUD:xp_icon,icon_size/> sirven para hacer lo mismo con los <color=bad_red>objetos</color>.",
 		fr = "Les <color=highlight>ducats</color> <img=HUD:money_icon,icon_size/> vous permettent d’acheter et de regénérer de nouveaux <color=highlight>membres d’escouade</color>.\n\nLes <color=bad_red>corpuscules</color> <img=HUD:xp_icon,icon_size/> permettent quant à eux d’acheter et de regénérer de nouveaux <color=bad_red>artefacts</color>.",
 		ja = "<color=highlight>ダカット</color> <img=HUD:money_icon,icon_size/>は<color=highlight>部隊員</color>の購入とリロールに……\n\n<color=bad_red>血球</color> <img=HUD:xp_icon,icon_size/>は<color=bad_red>アイテム</color>の購入とリロールに使えますぞ。 ",
-		ko = "<color=highlight>두카트</color> <img=HUD:money_icon,icon_size/>는 <color=highlight>부대 구성원</color>의 고용 및 목록 새로고침에 쓰입니다.\n\n<color=bad_red>혈괴</color> <img=HUD:xp_icon,icon_size/>는 <color=bad_red>아이템</color> 구매와 목록 새로고침에 쓰입니다.",
+		ko = "<color=highlight>두카트</color> <img=HUD:money_icon,icon_size/>는 <color=highlight>분대 구성원</color>의 고용 및 목록 새로고침에 쓰입니다.\n\n<color=bad_red>혈괴</color> <img=HUD:xp_icon,icon_size/>는 <color=bad_red>아이템</color> 구매와 목록 새로고침에 쓰입니다.",
 		pl = "<color=highlight>Dukaty</color> <img=HUD:money_icon,icon_size/> są używane, by kupować i ponownie losować <color=highlight>członków oddziału</color>.\n\n<color=bad_red>Krople krwi</color> <img=HUD:xp_icon,icon_size/> są używane, by kupować i ponownie losować <color=bad_red>przedmioty</color>.",
 		ptBR = "Os <color=highlight>Ducados</color> <img=HUD:money_icon,icon_size/> são utilizados para a compra e revigoramento dos <color=highlight>membros da equipe</color>.\n\nOs <color=bad_red>Corpúsculos</color> <img=HUD:xp_icon,icon_size/> são utilizados para a compra e revigoramento de <color=bad_red>itens</color>.",
 		zhCN = "<color=highlight>达卡金币</color> <img=HUD:money_icon,icon_size/>可用于购买、 刷新<color=highlight>战队队员</color>。 \n\n<color=bad_red>血细胞</color> <img=HUD:xp_icon,icon_size/>可用于购买、 刷新<color=bad_red>物品</color>。 "
@@ -3432,7 +3539,7 @@ lang.text_data = {
 さて、 気を取り直して…… 攻撃を受けた場合は、 ダメージが手下に均等に配分されます。 
 ただし、 このダメージは防御力を完全に無視しますから、 
 慎重に動きつつ、 戦わせてくださいませ。 ]],
-		ko = "공격을 받으셨군요! 이런 무례한 생물 같으니!\n\n괜찮습니다. 마스터께서 공격을 받으시면, 모든 피해는 부대원들에게 골고루 분산됩니다. 하지만, 대미지는 부대원들의 방어를 뚫기 때문에, 부대원들을 잘 보살펴서 전투를 이어갈 수 있도록 해주십시오.",
+		ko = "공격받으셨군요! 이런 무례한 생물 같으니!\n\n괜찮습니다. 주인님께서 공격받으시면, 모든 피해는 부대원들에게 골고루 분산됩니다. 하지만, 대미지는 부대원들의 방어를 뚫기 때문에, 부대원들을 잘 보살펴서 전투를 이어갈 수 있도록 해주십시오.",
 		pl = "Zostałeś trafiony! Hańba temu bezczelnemu mięsu!\n\nNie ma to znaczenia. Gdy trafia cię wróg, obrażenia są równo rozprowadzane między twoich sługusów. Przebijają się one przez wszystkie ich zabezpieczenia, więc działaj ostrożnie i pozwól raczej im walczyć.",
 		ptBR = "Você foi atingido! Carne insolente!\n\nNão importa. Quando você for atingido, o dano é distribuído igualmente entre os seus lacaios. Entretanto, este dano ignora todas as suas defesas, então ande com cuidado e deixe que os seus lacaios lutem em seu lugar.",
 		zhCN = "你遭到攻击了！ 可恨的肉块， 真是太猖狂了！ \n\n不过没关系， 你被击中时， 伤害将平均分摊在你的随从身上。 要注意的是， 这类伤害无视他们的减伤能力。 最好还是小心行事， 上阵厮杀的事就留给随从吧。 "
@@ -3443,7 +3550,7 @@ lang.text_data = {
 		es = "¡Han matado a una de tus unidades! Los secuaces reaparecerán en el orden en el que han muerto (indicado abajo a la izquierda). Verás un cronómetro que te indica cuánto tiempo tardará cada unidad en reaparecer.",
 		fr = "Une de vos unités a été vaincue ! Vos unités réapparaîtront dans l’ordre dans lequel elles ont été éliminées, indiqué en bas à gauche de l’écran. Un chronomètre indique le délai précédent la réapparition de chaque unité.",
 		ja = "ユニットの一人が倒されたようですな！ ユニットは、 左下に表示されている倒された順番でリスポーンします。 各ユニットのリスポーンまでにかかる時間も、 表示されております。 ",
-		ko = "부대원중 하나가 쓰러졌습니다! 부대원들은 쓰러진 순서대로 부활하며, 왼쪽 아래에서 순서를 확인할 수 있습니다. 시간은 부활까지 남은 시간을 의미합니다.",
+		ko = "분대원 중 하나가 쓰러졌습니다! 분대원들은 쓰러진 순서대로 부활하며, 왼쪽 아래에서 순서를 확인할 수 있습니다. 시간은 부활까지 남은 시간을 의미합니다.",
 		pl = "Jedna z twoich jednostek poległa! Jednostki odradzają się w takiej samej kolejności, w jakiej zginęły, ukazanej w lewym dolnym rogu. Pokazane jest też, jak długo każda jednostka się odradza.",
 		ptBR = "Uma de suas unidades foi abatida! As suas unidades irão renascer na ordem em que foram mortas, podendo ser consultadas no canto inferior esquerdo. Um cronômetro exibirá o tempo necessário para que cada unidade renasça.",
 		zhCN = "你麾下一个单位被杀死了！ 你的单位将按照死亡顺序依次复活， 如左下角所示。 旁边的倒计时代表着单位复活所需时间。 "
@@ -3454,7 +3561,7 @@ lang.text_data = {
 		es = "Si <shakeletters>todas</shakeletters> tus unidades mueren, <color=bad_red>pierdes una vida</color> y tu pelotón al completo reaparece de inmediato. Aquí puedes ver tus vidas restantes y la barra muestra la salud de tu pelotón.",
 		fr = "Si <shakeletters>toutes</shakeletters> vos unités sont vaincues, vous <color=bad_red>perdrez une vie</color> et votre escouade sera instantanément régénérée au complet. Vos vies restantes sont indiquées ici et la jauge indique le total de points de vie (PV) de votre escouade.",
 		ja = "ユニットが<shakeletters>全員</shakeletters>倒されてしまった場合は、 \n<color=bad_red>ライフを1つ失い</color>、 部隊全体が瞬時にリスポーンします。 \n残りのライフはこちらでカウントされております。 ゲージが示しているのは部隊の合計HPですぞ。 ",
-		ko = "만약 <shakeletters>모든</shakeletters> 유닛이 쓰러졌을 경우, 마스터는 <color=bad_red>생명력을 잃게 되며</color> 전체 부대원들이 즉시 부활합니다. 마스터의 남은 생명은 여기에 표시됩니다. 게이지는 부대원들의 전체 체력을 의미합니다.",
+		ko = "만약 <shakeletters>모든</shakeletters> 유닛이 쓰러지면, 주인님은 <color=bad_red>생명력을 잃게 되며</color> 즉시 모든 부대원들이 부활합니다. 주인님의 남은 생명은 여기에 표시됩니다. 게이지는 부대원들의 전체 체력을 의미합니다.",
 		pl = "Jeśli <shakeletters>wszystkie</shakeletters> twoje jednostki zostaną pokonane, <color=bad_red>stracisz życie</color>, a twój oddział natychmiast się odrodzi. Twoje pozostałe życia widać tutaj, a pasek pokazuje łączne zdrowie twojego oddziału.",
 		ptBR = "Se <shakeletters>todas</shakeletters> as suas unidades forem derrotadas, você <color=bad_red>perderá uma vida</color> e a sua equipe completa será revivida instantaneamente. As suas vidas restantes serão numeradas aqui e a barra exibe a saúde total de sua equipe.",
 		zhCN = "如果<shakeletters>全军覆没</shakeletters>， 你<color=bad_red>失去1条生命</color>， 整个战队立即复活。 这里的数字是你剩余的生命数量， 横条则表示战队的总生命值。 "
@@ -3465,7 +3572,7 @@ lang.text_data = {
 		es = "<shakeletters><color=bad_red>¡Qué desastre!</color></shakeletters> Tu pelotón ha muerto... Pero no todo está perdido, porque renuncias a una de tus vidas a cambio de recuperar a tu pelotón al instante. <color=bad_red>Si pierdes todas las vidas, terminará la partida.</color>",
 		fr = "<shakeletters><color=bad_red>Catastrophe !</color></shakeletters> La totalité de votre escouade a été éliminée ! Mais tout n’est pas perdu, car en échange de la vie que vous avez sacrifiée, votre escouade a été instantanément régénérée. <color=bad_red>Prudence toutefois, car perdre toutes vos vies marquera la fin de la partie !</color>",
 		ja = "<shakeletters><color=bad_red>なんてこったい</color></shakeletters>！ 部隊が全滅してしまいましたな。 ですがまだ安心ですぞ。 ライフを失う代わりに、 部隊が瞬時にリスポーンしますから。 <color=bad_red>ライフを完全に失えば、 そこで終了です</color>。 ",
-		ko = "<shakeletters><color=bad_red>대재앙이 일어났습니다!</color></shakeletters>! 부대원 모두가 전멸했습니다. 전부 사라진것은 아닙니다, 마스터의 목숨을 대가로, 전멸한 모든 부대원들이 즉시 부활했습니다. <color=bad_red>마스터의 목숨을 전부 잃는 순간 여정도 끝이 납니다.</color>",
+		ko = "<shakeletters><color=bad_red>큰일입니다!</color></shakeletters>! 부대원 모두가 전멸했습니다. 주인님의 목숨을 대가로, 전멸한 모든 부대원들이 즉시 부활했으므로, 완전히 끝난건 아닙니다. <color=bad_red>주인님의 목숨을 전부 잃는 순간 여정도 끝이 납니다.</color>",
 		pl = "<shakeletters><color=bad_red>Katastrofa!</color></shakeletters>! Cały twój oddział został wybity. Ale jeszcze nie wszystko stracone, gdyż w zamian za jedno twoje życie został wskrzeszony. <color=bad_red>Jeśli stracisz wszystkie życia, to będzie koniec tego podejścia.</color>",
 		ptBR = "<shakeletters><color=bad_red>Mas que catástrofe!</color></shakeletters>! Toda a sua equipe foi varrida do mapa. Mas nem tudo foi perdido, já que, em troca da vida que você abriu mão, toda a sua equipe foi revivida instantaneamente. <color=bad_red>Perca todas as suas vidas e a sua partida acabará.</color>",
 		zhCN = "<shakeletters><color=bad_red>大事不好！ </color></shakeletters>你的战队全军覆没了。 幸好希望尚存。 你付出1条生命， 换取战队立即复活。 <color=bad_red>你失去所有生命时， 本局游戏结束。 </color>"
@@ -3478,11 +3585,11 @@ Wusstet Ihr, dass sich der <shakeletters>Schwierigkeitsgrad</shakeletters> im Ei
 
 Ihr könnt einstellen, wie <color=highlight>schnell</color> die <color=bad_red>Sanduhr</color> sich dreht oder einen separaten Modus ausprobieren, in dem die <color=bad_red>Sanduhr</color> sich nur beim Fortschreiten im Dungeon bewegt.]],
 		en = [[
-Знаете ли вы, что в меню настроек можно изменить <shakeletters>сложность</shakeletters>? <color=highlight>Изменения применяются только к новым забегам.</color>
+Did you know you can change the <shakeletters>difficulty</shakeletters> in the settings menu? <color=highlight>Changes only apply to new runs.</color>
 
-...<shakeletters>Нет, мастер!</shakeletters> Я бы не посмел сомневаться в ваших способностях! Сложность ведь можно и <color=bad_red>повысить</color>!
+...<shakeletters>No, Master!</shakeletters> I would not dare suggest anything about your abilities! You can <color=bad_red>increase</color> the difficulty too!
 
-Вы также можете изменить, <color=highlight>как быстро</color> переворачиваются <color=bad_red>песочные часы</color>, или попробовать отдельный режим, где <color=bad_red>песочные часы</color> переворачиваются только по мере продвижения по подземелью.]],
+You can also modify how <color=highlight>fast</color> the <color=bad_red>hourglass</color> turns, or try a separate game mode where the <color=bad_red>hourglass</color> only turns as you progress through the dungeon.]],
 		es = [[
 ¿Sabías que puedes cambiar la <shakeletters>dificultad</shakeletters> en el menú de ajustes? <color=highlight>Los cambios solo se aplican en las partidas nuevas.</color>
 
@@ -3506,9 +3613,9 @@ Vous pouvez également modifier la <color=highlight>vitesse</color> à laquelle 
 <color=bad_red>砂時計</color>の回転<color=highlight>速度</color>を調整したり、 ダンジョンを進んだときしか
 <color=bad_red>砂時計</color>が回転しない別のモードも試せます。 ]],
 		ko = [[
-설정 메뉴에서 <shakeletters>난이도</shakeletters>를 변경할 수 있다는 것을 알고 계셨나요? <color=highlight>변경 사항은 새 게임에 적용됩니다.</color>
+설정 메뉴에서 <shakeletters>난이도</shakeletters>를 변경할 수 있다는 것을 알고 계십니까? <color=highlight>변경 사항은 새 게임에 적용됩니다.</color>
 
-...<shakeletters>아닙니다, 마스터!</shakeletters> 당신의 능력에 감히 제가 무슨 말을 하겠습니까요! 난이도를 <color=bad_red>높일</color> 수도 있습니다!
+...<shakeletters>아닙니다, 주인님!</shakeletters> 제가 감히 무슨 말을 하겠습니까! 난이도를 <color=bad_red>높일</color> 수도 있습니다!
 
 또한 <color=bad_red>모래시계</color>가 얼마나 <color=highlight>빠르게</color> 돌아갈지도 조정할 수 있으며, 던전을 진행할 때만 <color=bad_red>모래시계</color>가 작동하는 별도의 게임 모드를 플레이하실 수 있습니다.]],
 		pl = [[
@@ -3535,7 +3642,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 このようなアイテムにはレア度が決まっていましてな……
 <color=tier1>コモン</color>から<color=tier2>レア</color>、 <color=tier3>レジェンダリー</color>まであるのです。 
 さまざまな形で部隊を強化できるでしょう。 ]],
-		ko = "전리품 조각을 발견하셨군요! 아이템은 <color=tier1>일반</color>에서 <color=tier2>희귀</color> 그리고 <color=tier3>전설</color>, 총 3가지의 등급을 가지고 있습니다. 아이템은 마스터의 부대원들에게 여러가지 방법으로 이로운 효과를 제공합니다.",
+		ko = "전리품을 발견하셨군요! 아이템은 <color=tier1>일반</color>에서 <color=tier2>희귀</color> 그리고 <color=tier3>전설</color>, 총 3가지의 등급을 가지고 있습니다. 아이템은 부대원들에게 여러가지 방법으로 이로운 효과를 제공합니다.",
 		pl = "Znalazłeś łup! Łupy mogą być różnej rzadkości, od <color=tier1>pospolitej</color> po <color=tier2>rzadką</color> i <color=tier3>legendarną</color>. Pozwalają ci na różne sposoby wzmacniać twój oddział.",
 		ptBR = "Você encontrou um saque! Estes itens vêm em raridades diferentes - desde <color=tier1>comuns</color> até <color=tier2>raros</color> e <color=tier3>lendários</color>. Eles fornecem benefícios que fortalecem a sua equipe em diversas formas.",
 		zhCN = "找到一件战利品！ 物品的稀有度各有不同， 下至<color=tier1>普通</color>， \n上至<color=tier2>稀有</color>和<color=tier3>传说</color>， 能以各种形式提供增益效果， 提升战队的战斗力。 "
@@ -3568,7 +3675,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Esta es una tienda espectral. Acepta corpúsculos <img=HUD:xp_icon,icon_size/> a cambio de valiosos objetos.",
 		fr = "Ceci est un marchand spectral. Il échangera vos corpuscules <img=HUD:xp_icon,icon_size/> contre de précieux artefacts.",
 		ja = "そちらは亡霊の商人ですな。 血球<img=HUD:xp_icon,icon_size/>を貴重なアイテムと交換してくれるでしょう。 ",
-		ko = "유령 상인입니다. 유령 상인은 혈괴<img=HUD:xp_icon,icon_size/>를 받고 유용한 아이템들을 판매합니다.",
+		ko = "망령 상인입니다. 망령 상인은 혈괴<img=HUD:xp_icon,icon_size/>를 받고 유용한 아이템들을 판매합니다.",
 		pl = "To widmowy kupiec. W zamian za krople krwi <img=HUD:xp_icon,icon_size/> może ci zaoferować cenne przedmioty.",
 		ptBR = "Este é um vendedor espectro. Ele aceitará os corpúsculos<img=HUD:xp_icon,icon_size/> na troca de itens valiosos.",
 		zhCN = "这是幽魂商人。 你可以支付血细胞<img=HUD:xp_icon,icon_size/>， 购买能派上用场的物品。 "
@@ -3579,7 +3686,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Puedes reintentar la selección de objetos cuando quieras, pero recuerda que tiene un coste.",
 		fr = "Vous pouvez regénérer les objets qu’il propose autant de fois que vous le souhaitez, mais n’oubliez pas que cette opération à un coût...",
 		ja = "品ぞろえはいつでもリロールできますが、 \nコストがかかりますのでご注意ください。 ",
-		ko = "언제든지 상품 목록을 갱신하실수 있지만, 비용이 든다는 사실을 명심하십시오.",
+		ko = "언제든지 상품 목록을 갱신하실 수 있지만, 비용이 든다는 사실을 명심하십시오.",
 		pl = "Możesz w dowolnym momencie przelosować asortyment, ale pamiętaj, że to kosztuje.",
 		ptBR = "Você poderá revigorar o que está sendo ofertado a qualquer momento, mas lembre-se de que cada revigoramento tem um preço.",
 		zhCN = "你随时可以刷新商店提供的商品， 但别忘了， 刷新需要付出代价。 "
@@ -3612,7 +3719,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Aquí es donde creas tu pelotón. Gasta ducados <img=HUD:money_icon,icon_size/> para reclutar más unidades.",
 		fr = "C’est ici que vous donnez forme à votre horde. Utilisez vos ducats <img=HUD:money_icon,icon_size/> pour recruter de nouvelles unités !",
 		ja = "この画面から、 編成を決められます。 ダカット<img=HUD:money_icon,icon_size/>を消費すれば、 ユニットを追加で雇用できますぞ。 ",
-		ko = "부대를 구성하는 곳입니다. 두카트<img=HUD:money_icon,icon_size/>를 사용해 추가로 유닛을 고용하십시오.",
+		ko = "군단을 구성하는 곳입니다. 두카트<img=HUD:money_icon,icon_size/>를 사용해 추가로 유닛을 고용하십시오.",
 		pl = "Tutaj zbudujesz swoją hordę. Wydawaj dukaty <img=HUD:money_icon,icon_size/>, by rekrutować dodatkowe jednostki.",
 		ptBR = "Aqui é onde você construirá a sua horda. Gaste ducados <img=HUD:money_icon,icon_size/> para recrutar unidades adicionais.",
 		zhCN = "在该界面组建部队。 支付达卡金币<img=HUD:money_icon,icon_size/>招募额外的单位。 "
@@ -3623,7 +3730,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Aquí se muestra tu pelotón actual.",
 		fr = "Votre escouade actuelle est affichée ici.",
 		ja = "今の部隊はこちらになります。 ",
-		ko = "현재 부대원들은 여기에 나타납니다.",
+		ko = "현재 분대원들은 여기에 나타납니다.",
 		pl = "Tutaj wyświetlony jest twój oddział.",
 		ptBR = "A sua equipe atual é exibida aqui.",
 		zhCN = "当前战队情况在此处显示。 "
@@ -3667,9 +3774,9 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Una vez que te parezca bien el pelotón que tienes, hay que seguir adelante. Los ducados <img=HUD:money_icon,icon_size/> que no gastes generarán intereses.",
 		fr = "Une fois que votre horde vous satisfait, il est temps de continuer. Vos ducats non dépensés <img=HUD:money_icon,icon_size/> généreront des intérêts.",
 		ja = "満足していただければ、 先に進みましょう。 使わなかったダカット<img=HUD:money_icon,icon_size/>には利益がつきますぞ。 ",
-		ko = "부대 구성을 완료하셨으면 이제 출발하실 시간입니다. 사용하지 않은 두카트 <img=HUD:money_icon,icon_size/>에는 이자가 쌓입니다.",
+		ko = "군단 구성을 완료하셨으면 이제 출발하실 시간입니다. 사용하지 않은 두카트 <img=HUD:money_icon,icon_size/>에는 이자가 쌓입니다.",
 		pl = "Gdy twoja horda będzie cię satysfakcjonować, czas przejść dalej. Niewydane dukaty <img=HUD:money_icon,icon_size/> będą generować odsetki.",
-		ptBR = "Assim que você estiver satisfeito com a sua horda, é hora de seguir em frente. Os ducados <img=HUD:money_icon,icon_size/> que não forem gastos gerarão interesse.",
+		ptBR = "Assim que você estiver satisfeito com a sua horda, é hora de seguir em frente. Os ducados <img=HUD:money_icon,icon_size/> que não forem gastos gerarão créditos.",
 		zhCN = "确定部队阵容之后， 就该继续进军了。 未使用的达卡金币<img=HUD:money_icon,icon_size/>将产生利息。 "
 	},
 	tutorial_recruit_no_more_units = {
@@ -3678,7 +3785,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Recuerda que puedes reabastecer las opciones de compra si quieres.",
 		fr = "N’oubliez pas que vous pouvez réapprovisionner vos options d’achat si vous le désirez.",
 		ja = "ご所望でしたら、 ユニットの選択肢を補充してくださいませ。 ",
-		ko = "원하신다면 상품 목록을 갱신하실수 있다는 점을 명심하십시오.",
+		ko = "원하신다면 상품 목록을 갱신하실 수 있다는 점을 명심하십시오.",
 		pl = "Pamiętaj, jeśli chcesz, możesz odnowić dostępne opcje.",
 		ptBR = "Lembre-se de que você poderá reabastecer as suas opções de compra, se assim desejar.",
 		zhCN = "记住， 如果你还想征兵， 可以在此补充招募选项。 "
@@ -3689,7 +3796,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Si reclutas 3 unidades del mismo tipo, se combinan para crear una unidad más fuerte. La mayoría de los tipos pueden crear un tercer rango.",
 		fr = "Recruter trois unités du même type les fusionne en une unité plus puissante. La plupart des types d’unités peuvent fusionner jusqu’à trois niveaux.",
 		ja = "同じタイプのユニットを3体雇用すると、 さらに強力なユニットに\n進化しますぞ。 ほとんどのタイプは3段階まで進化します。 ",
-		ko = "동일한 타입의 유닛 3명을 고용하면 더욱 강력한 유닛으로 진화합니다. 대부분의 유닛들은 3개의 티어로 합칠수 있습니다.",
+		ko = "동일한 타입의 유닛 3명을 고용하면 더욱 강력한 유닛으로 진화합니다. 대부분의 유닛들은 3개의 티어로 합칠 수 있습니다.",
 		pl = "Zrekrutowanie trzech jednostek tego samego typu sprawia, że łączą się one w jedną, potężniejszą jednostkę. Większość jednostek może łączyć się aż do osiągnięcia trzeciego poziomu.",
 		ptBR = "Recrutar três unidades do mesmo tipo fará com que elas sejam fundidas em uma unidade mais poderosa. A maioria dos tipos de unidade são fundidas em um terceiro nível.",
 		zhCN = "招募3个同类型单位， 即可融合成更强大的单位。 多数单位可升至第3级。 "
@@ -3700,7 +3807,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "¡Enhorabuena! Has alcanzado el rango más alto para esta unidad. Puedes seguir reclutando unidades, pero el precio será más alto.",
 		fr = "Félicitations, vous avez atteint le niveau maximal pour cette unité. Vous pouvez continuer de recruter d’autres unités de ce type, mais sachez que leur prix a désormais augmenté.",
 		ja = "おめでとうございます！ このユニットのティアが最大まで上がりましたな。 このタイプをさらに雇用するのは自由ですが、 価格は上がってしまいます。 ",
-		ko = "축하드립니다, 해당 유닛이 최고 티어에 도달했습니다. 해당 타입의 유닛을 추가로 고용할 수 있으나, 비용이 증가합니다.",
+		ko = "축하 드립니다, 해당 유닛이 최고 티어에 도달했습니다. 해당 타입의 유닛을 추가로 고용할 수 있으나, 비용이 증가합니다.",
 		pl = "Gratulacje, to najwyższy możliwy poziom tej jednostki. Możesz zrekrutować więcej jednostek tego typu, ale ich cena będzie teraz wyższa.",
 		ptBR = "Parabéns, você atingiu o nível máximo desta unidade. Você poderá recrutar mais deste tipo, só que agora o seu preço foi aumentado.",
 		zhCN = "恭喜！ 该单位已达到最高级。 今后可以继续招募该兵种， 但售价提高。 "
@@ -3716,7 +3823,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 ティアを最大まで上げたユニットを3種類用意してみてください。 
 
 例えば、 <color=highlight>防護兵</color>、 <color=highlight>暴漢</color>、 <color=highlight>槍兵</color>はどれも<color=VANGUARD1>先鋒</color>のクラスを持っています。 それぞれに最大ティアのユニットが1体いれば、 <waveletters>虐殺者の誓い</waveletters>をアンロックできますぞ。 ]],
-		ko = "모든 유닛은 최소 한개의 <color=highlight>클래스 태그</color>를 갖고 있습니다. 동일 클래스 안에서 서로 다른 3개의 최고 티어 유닛을 모으면 세트 보너스 효과를 누릴 수 있습니다.\n\n예를 들어 <color=highlight>중갑병</color>, <color=highlight>졸병</color>, 그리고 <color=highlight>창병</color>은 전부 <color=VANGUARD1>선봉</color> 클래스에 속해 있습니다. 세가지 유닛이 전부 최고 티어에 도달하면, <waveletters>도살자의 맹세</waveletters> 보너스를 획득합니다.",
+		ko = "모든 유닛은 최소 한개의 <color=highlight>클래스 태그</color>를 갖고 있습니다. 동일 클래스 안에서 서로 다른 3개의 최고 티어 유닛을 모으면 세트 보너스 효과를 누릴 수 있습니다.\n\n예를 들어 <color=highlight>궁수</color>, <color=highlight>졸병</color>, 그리고 <color=highlight>창병</color>은 전부 <color=VANGUARD1>뱅가드</color> 클래스에 속해 있습니다. 세가지 유닛이 전부 최고 티어에 도달하면, <waveletters>도살자의 맹세</waveletters> 보너스를 획득합니다.",
 		pl = "Każda jednostka ma co najmniej jeden <color=highlight>tag klasy</color>. Spróbuj zdobyć trzy różne jednostki najwyższego poziomu z tej samej klasy, by odblokować bonus za zestaw.\n\nPrzykładowo, <color=highlight>bastion</color>, <color=highlight>kmiotek</color> i <color=highlight>włócznik</color> należą do klasy <color=VANGUARD1>przednia straż</color>. Posiadanie tych jednostek na najwyższym poziomie odblokuje <waveletters>Przysięgę Rzeźnika</waveletters>.",
 		ptBR = "Cada classe tem pelo menos uma <color=highlight>marcação de classe</color>. Tente conseguir três diferentes unidades de nível máximo da mesma classe para obter uma chance de desbloquear um conjunto bônus.\n\nPor exemplo, o <color=highlight>Baluarte</color>, o <color=highlight>Camponês</color> e o <color=highlight>Lanceiro</color> são todos da classe <color=VANGUARD1>Vanguarda</color>. Se você tiver uma unidade em nível máximo de cada um deles, você desbloqueará o <waveletters>Juramento do Açougueiro</waveletters>.",
 		zhCN = "每种单位至少有1个<color=highlight>职业标签</color>。 集齐职业相同的3个顶级兵种， 可解锁组合加成。 比方说， <color=highlight>弓兵</color>、 <color=highlight>暴民</color>和<color=highlight>枪兵</color>同属于<color=VANGUARD1>先锋</color>职业。 如果你同时拥有上述顶级兵种， 将解锁<waveletters>屠夫之誓</waveletters>。 "
@@ -3727,7 +3834,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Tu pelotón está lleno. Puedes desmantelar un tipo de unidad ya existente para liberar un hueco y, a cambio, recibirás <waveletters>parte</waveletters> de los ducados <img=HUD:money_icon,icon_size/> gastados.",
 		fr = "Votre escouade est au complet ! Vous pouvez libérer un emplacement d’escouade en vous débarrassant d’un type d’unité existant. En échange, vous recevrez <waveletters>une partie</waveletters> des ducats <img=HUD:money_icon,icon_size/> ayant servi à les acheter.",
 		ja = "部隊が満員になったようですな。 どれかのユニットタイプを解散させれば、 枠が空きますぞ。 その代わり、 ダカット<img=HUD:money_icon,icon_size/>が<waveletters>一部</waveletters>返ってくるでしょう。 ",
-		ko = "부대원이 만원 상태입니다. 현재 보유중인 유닛 타입을 해체해서 빈 자리를 만들 수 있습니다. 대가로 사용한 두카트 <img=HUD:money_icon,icon_size/>의 <waveletters>일부</waveletters>를 되돌려 받게 됩니다.",
+		ko = "분대원이 만원 상태입니다. 현재 보유중인 유닛 타입을 해체해서 빈 자리를 만들 수 있습니다. 대가로 사용한 두카트 <img=HUD:money_icon,icon_size/>의 <waveletters>일부</waveletters>를 되돌려 받게 됩니다.",
 		pl = "Twój oddział jest pełny. Możesz zwolnić w nim miejsce, rozwiązując istniejącą jednostkę. Otrzymasz wtedy <waveletters>część</waveletters> wydanych na nią wcześniej dukatów <img=HUD:money_icon,icon_size/>.",
 		ptBR = "A sua equipe está cheia. Você pode liberar um espaço de esquadrão ao dispensar um tipo de unidade existente. Você receberá uma <waveletters>parte</waveletters> dos ducados <img=HUD:money_icon,icon_size/> gastados de volta.",
 		zhCN = "战队满员了。 你可以遣散现有单位， 为战队腾出空位。 遣散后， 用在该单位身上的<waveletters>一部分</waveletters>达卡金币<img=HUD:money_icon,icon_size/>将返还给你。 "
@@ -3749,7 +3856,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Si crees que a tu pelotón le falta disciplina y se aleja demasiado, puedes reunirlo manteniendo pulsado este botón.",
 		fr = "Si vous trouvez que votre escouade manque de discipline et s’éloigne trop de vous, vous pouvez lui donner l’ordre de vous rallier. Pour ce faire, maintenez cette touche appuyée :",
 		ja = "部隊に統制がなくなったり、 離れすぎてしまった時は、 \nマスターのもとに集結させられます。 \nこのボタンを長押ししてくださいませ。 ",
-		ko = "부대원들이 질서를 잃고 길을 헤매고 있다면, 부대원들에게 집합 명령을 내리실 수도 있습니다. 다음 버튼을 길게 누르십시오.",
+		ko = "분대원들이 질서를 잃고 길을 헤매고 있다면, 분대원들에게 집합 명령을 내리실 수도 있습니다. 다음 버튼을 길게 누르십시오.",
 		pl = "Jeśli uważasz, że twój oddział nie wykazuje się dyscypliną i wędruje za daleko, możesz rozkazać jednostkom, by się zebrały. Przytrzymaj ten przycisk:",
 		ptBR = "Se você achar que a sua equipe está com a disciplina em falta e se afastam muito de sua posição, você pode ordenar para que eles se agrupem em você. Pressione e segure este botão:",
 		zhCN = "如果战队军纪涣散、 一盘散沙， 你可以命令他们向你集结。 长按此键： "
@@ -3760,7 +3867,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "¡Has obtenido tu primer juramento! Cuando alcanzas el rango más alto de alguna unidad, cuenta para la colección de juramentos. Estas son las etiquetas de clase que han contribuido a este juramento.",
 		fr = "Vous avez obtenu votre premier Serment ! Atteindre le niveau maximal pour un type d’unité spécifique compte pour compléter l’ensemble d’un Serment. Voici les attributs de classe qui ont contribué à ce Serment.",
 		ja = "初めて誓いを手に入れましたか！ 特定のユニットタイプで\nティアを最大まで上げると、 誓いのセットにカウントされるのです。 \nこちらにあるものが、 この誓いに必要なクラスタグですな。 ",
-		ko = "첫번째 맹세를 획득하셨습니다! 특정 유닛 타입에서 최고 티어에 도달하면 맹세 세트 컬렉션을 획득합니다. 이 맹세를 획득하는데에 다음 클래스들이 기여했습니다.",
+		ko = "첫번째 맹세를 획득하셨습니다! 특정 유닛 타입에서 최고 티어에 도달하면 맹세 세트 컬렉션을 획득합니다. 이 맹세를 획득하는 데에 다음 클래스들이 기여했습니다.",
 		pl = "Zdobywasz pierwszą Przysięgę! Osiągnięcie najwyższego poziomu jednostki danego typu jest krokiem do osiągnięcia bonusu za zestaw Przysięgi. Oto tagi klas, które są powiązane z tą przysięgą.",
 		ptBR = "Você adquiriu o seu primeiro Juramento! Atingir o nível máximo do tipo de certa unidade contará positivamente para a coleção de conjunto de Juramento. Estas são as marcações de classes que contribuíram para este Juramento.",
 		zhCN = "你已取得第一个誓言！ 将特定兵种升至顶级， 即可满足誓言组合条件。 这些是该誓言所需的职业标签。 "
@@ -3771,7 +3878,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "¿Sabías que puedes quedarte con el juramento aunque desmanteles las unidades que han contribuido a conseguirlo?",
 		fr = "Le saviez-vous ? Vous conservez le Serment même si vous vous séparez des unités ayant contribué à l’obtenir. ",
 		ja = "ご存知でしょうか？ 誓いを手に入れてから、 \n必要だったユニットを解散させても、 誓いは手元に残りますぞ。 ",
-		ko = "알고계셨습니까? 맹세를 획득하는데 기여한 유닛들을 해체하더라도 맹세는 유지됩니다.",
+		ko = "알고 계셨습니까? 맹세를 획득하는데 기여한 유닛들을 해체하더라도 맹세는 유지됩니다.",
 		pl = "Ciekawostka: zachowujesz Przysięgę nawet jeśli rozwiążesz jednostkę z nią powiązaną.",
 		ptBR = "Você sabia? Você mantém o Juramento, mesmo que você dispense as unidades que contribuíram para a sua aquisição. ",
 		zhCN = "你知道吗？ 获得誓言后， 即使你遣散誓言对应的单位， 效果依然存在。 "
@@ -3819,7 +3926,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 これは戦略的な行動として、 汎用性が高いですぞ。 
 
 このボタンを長押ししてくださいませ。 ]],
-		ko = "유닛들을 마스터 주변으로 집결시킬수 있는 능력을 갖고 계신다는걸 잊지 마세요. 그 능력은 아주 강력한 전술로 작용하기도 합니다.\n\n버튼을 길게 눌러보십시오.",
+		ko = "주인님께선 병력을 주변으로 집결시킬 수 있는 능력을 갖추고 계심을 명심하십시오. 그 능력은 아주 강력한 전술로 작용하기도 합니다.\n\n버튼을 길게 눌러보십시오.",
 		pl = "Pamiętaj, że możesz przywołać do siebie swoje jednostki. Umiejętność ta jest bardzo strategicznie użyteczna.\n\nPrzytrzymaj:",
 		ptBR = "Lembre-se de que você tem a habilidade de agrupar as suas unidades em você. Muitas vezes, isso é considerado é uma ferramenta tática muito poderosa.\n\nPressione e segure:",
 		zhCN = "别忘了， 你可以把全体单位集结到身边。 这一能力具有很高的战术价值。 \n\n长按： "
@@ -3830,7 +3937,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Recuerda usar tu habilidad especial.\n\nPulsa:",
 		fr = "Maître, n’oubliez pas d’utiliser votre capacité spéciale !\n\nPour ce faire, appuyez sur :",
 		ja = "マスター、 特殊アビリティを使うのをお忘れなきよう。 \n\nこちらを押すのですぞ。 ",
-		ko = "버튼을 길게 누르면 특수 능력이 발동한다는 사실도 명심하십시오, 마스터.\n\n버튼을 누르십시오.",
+		ko = "버튼을 길게 눌러 특수 능력을 발동할 수 있습니다, 주인님.\n\n버튼을 눌러보십시오.",
 		pl = "Mój panie - pamiętaj, by używać swojej specjalnej umiejętności.\n\nNaciśnij:",
 		ptBR = "Mestre - lembre-se de usar sua habilidade especial.\n\nPressione:",
 		zhCN = "主人， 记得使用特殊能力。 \n\n按下： "
@@ -3852,7 +3959,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Composición del pelotón",
 		fr = "Composition de l’escouade",
 		ja = "部隊構成",
-		ko = "부대 구성",
+		ko = "분대 구성",
 		pl = "Skład oddziału",
 		ptBR = "Composição da equipe",
 		zhCN = "战队阵容"
@@ -3885,7 +3992,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Establecer bonificación para",
 		fr = "Bonus d’ensemble pour :",
 		ja = "セットボーナスに必要： ",
-		ko = "보너스 설정",
+		ko = "세트 보너스:",
 		pl = "Bonus za zestaw dla:",
 		ptBR = "Bônus de conjunto por:",
 		zhCN = "组合加成： "
@@ -3918,7 +4025,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Pelotón",
 		fr = "Escouade",
 		ja = "部隊",
-		ko = "부대",
+		ko = "분대",
 		pl = "Oddział",
 		ptBR = "Equipe",
 		zhCN = "战队"
@@ -3940,7 +4047,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Prueba a ver más opciones. La probabilidad de que aparezca una unidad específica se basa en tu rango de reclutamiento.",
 		fr = "Propose un nouvel ensemble d’unités. La probabilité d’apparition d’un certain type d’unité est déterminé par votre niveau de recrutement.",
 		ja = "新しい選択肢に入れ替わります。 特定のユニットが出現する確率は、 雇用ランクによって決まります。 ",
-		ko = "새로운 선택지로 갱신합니다. 특정 유닛 타입이 등장할 확률은 마스터님의 고용 랭크에 따라 결정됩니다.",
+		ko = "새로운 선택지로 갱신합니다. 특정 유닛 타입이 등장할 확률은 주인님님의 고용 랭크에 따라 결정됩니다.",
 		pl = "Możliwość wylosowania nowych opcji. Szansa na pojawienie się danej jednostki określona jest przez twój poziom rekrutacji.",
 		ptBR = "Obtenha um novo conjunto de opções. A chance para uma unidade aparecer é determinada pelo seu ranque de recrutamento.",
 		zhCN = "刷新招募选项。 特定单位的出现几率， 取决于你招募池的等级。 "
@@ -4017,7 +4124,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "¿Seguro que quieres restaurar este pelotón?",
 		fr = "Voulez-vous vraiment réinitialiser cette escouade ?",
 		ja = "本当にこの部隊をリセットしますか？ ",
-		ko = "해당 부대를 해체하시겠습니까?",
+		ko = "해당 분대를 해체하시겠습니까?",
 		pl = "Czy na pewno chcesz zresetować ten oddział?",
 		ptBR = "Você tem certeza de que deseja redefinir esta equipe?",
 		zhCN = "确定要重置战队吗？ "
@@ -4028,7 +4135,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Restablecer pelotón",
 		fr = "Réinitialiser l’escouade",
 		ja = "部隊リセット",
-		ko = "부대 해체",
+		ko = "분대 해체",
 		pl = "Zresetuj oddział",
 		ptBR = "Redefinir equipe",
 		zhCN = "重置战队"
@@ -4039,7 +4146,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Se eliminarán todas las unidades del pelotón y se devolverá una parte de su precio de compra.",
 		fr = "Toutes les unités de l’escouade seront supprimées et une partie de leur coût d’achat vous sera restituée.",
 		ja = "部隊の全ユニットが削除され、 購入コストの一部が返還されます。 ",
-		ko = "부대의 모든 유닛이 제거되며 고용 비용의 일부를 되돌려받습니다.",
+		ko = "분대의 모든 유닛이 제거되며 고용 비용의 일부를 되돌려 받습니다.",
 		pl = "Z tego oddziału zostaną usunięte wszystkie jednostki. Zwrócony zostanie ci część kosztu ich nabycia.",
 		ptBR = "Todas as unidades na equipe serão removidas e um fragmento de seu custo de compra será devolvido.",
 		zhCN = "战队中的所有单位都将被移除， 且部分购买费用将被返还。 "
@@ -4116,7 +4223,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Unidades de mayor rango necesarias para desbloquear:",
 		fr = "Unités de rang supérieur requises pour déverrouiller :",
 		ja = "アンロックに必要な最大ティアのユニット： ",
-		ko = "잠금해제에 필요한 최고 티어 유닛:",
+		ko = "잠금 해제에 필요한 최고 티어 유닛:",
 		pl = "Jednostki najwyższego poziomu wymagane do odblokowania:",
 		ptBR = "Unidades de nível superior necessárias para desbloquear:",
 		zhCN = "解锁所需的顶级单位： "
@@ -4149,7 +4256,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "La habilidad no está lista",
 		fr = "Compétence en charge !",
 		ja = "アビリティはまだ使えない！ ",
-		ko = "스킬 충전중!",
+		ko = "스킬 충전 중!",
 		pl = "Umiejętność nie jest gotowa!",
 		ptBR = "Habilidade não está pronta!",
 		zhCN = "能力未准备好！ "
@@ -4171,7 +4278,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "¡Acumulaciones negativas reducidas!",
 		fr = "Malus réduits !",
 		ja = "ネガティブなスタックが減った！ ",
-		ko = "부정 스택이 감소했습니다!",
+		ko = "부정적인 스택이 감소했습니다!",
 		pl = "Zmniejszono ilość negatywnych efektów!",
 		ptBR = "Acúmulos negativos reduzidos!",
 		zhCN = "负面状态层数减少！ "
@@ -4325,7 +4432,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Desenfreno",
 		fr = "Folie furieuse",
 		ja = "暴走",
-		ko = "광란",
+		ko = "광폭",
 		pl = "Szał",
 		ptBR = "Fúria",
 		zhCN = "狂暴"
@@ -4386,7 +4493,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		zhCN = "瘟疫"
 	},
 	stack_performance = {
-		de = "Darbietung",
+		de = "Performance",
 		en = "Выступление",
 		es = "Rendimiento",
 		fr = "Performance",
@@ -4501,7 +4608,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Reduce el tiempo que pasa entre ataques y otras acciones.",
 		fr = "Raccourcit le délai séparant les attaques des autres actions.",
 		ja = "攻撃などの行動を行う間隔が減少する。 ",
-		ko = "공격 및 다른 행동간에 걸리는 시간이 감소합니다.",
+		ko = "공격 및 다른 행동 간에 걸리는 시간이 감소합니다.",
 		pl = "Skraca czas między atakami i innymi akcjami.",
 		ptBR = "Reduz o tempo utilizado entre os ataques e outras ações.",
 		zhCN = "缩短攻击和其他操作的间隔时间。 "
@@ -4523,7 +4630,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Reduce el tiempo que pasa entre ataques y otras acciones de unidades de un tipo específico.",
 		fr = "Raccourcit le délai séparant les attaques des autres actions pour un type d’unité spécifique.",
 		ja = "特定のユニットタイプが攻撃などの行動を行う間隔が減少する。 ",
-		ko = "특정 형태의 유닛이 공격 및 다른 행동을 수행하는데에 걸리는 시간이 감소합니다.",
+		ko = "특정 형태의 유닛이 공격 및 다른 행동을 수행하는 데에 걸리는 시간이 감소합니다.",
 		pl = "Skraca czas między atakami i innymi akcjami określonego typu jednostek.",
 		ptBR = "Reduz o tempo gasto entre ataques, além de outras ações para as unidades de um tipo específico.",
 		zhCN = "缩短特定类型单位的攻击和其他操作的间隔时间。 "
@@ -4699,7 +4806,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Cambia una cantidad determinada de ducados <img=HUD:money_icon,icon_size/> necesarios para reclutar unidades.",
 		fr = "Modification fixe du coût en ducats <img=HUD:money_icon,icon_size/> de recrutement des unités.",
 		ja = "ユニットの雇用に必要なダカット<img=HUD:money_icon,icon_size/>のコストを一定量変更する。 ",
-		ko = "부대 유닛의 고용에 필요한 두카트 <img=HUD:money_icon,icon_size/>가 고정 수치로 변경됩니다.",
+		ko = "분대 유닛의 고용에 필요한 두카트 <img=HUD:money_icon,icon_size/>가 고정 수치로 변경됩니다.",
 		pl = "Stała zmiana kosztu rekrutacji jednostek w dukatach <img=HUD:money_icon,icon_size/>.",
 		ptBR = "Mudança fixa no custo de ducado <img=HUD:money_icon,icon_size/> para recrutar as unidades.",
 		zhCN = "在招募单位所需的达卡金币<img=HUD:money_icon,icon_size/>数量基础上增加的固定量。 "
@@ -4765,7 +4872,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Afecta a la velocidad a la que reaparecen las unidades del pelotón. Cuanto mayor sea el valor, más rápido reaparecerán.",
 		fr = "Multiplicateur de vitesse de réapparition des unités de l’escouade. Plus la valeur est élevée, plus les unités réapparaîtront rapidement.",
 		ja = "部隊ユニットのリスポーン速度倍率。 値が高いほど、 ユニットがリスポーンするのが早くなる。 ",
-		ko = "부대 유닛의 부활 속도 배율입니다. 값이 높을수록 부활 타이머가 더 빠르게 줄어듭니다.",
+		ko = "분대 유닛의 부활 속도 배율입니다. 값이 높을수록 부활 타이머가 더 빠르게 줄어듭니다.",
 		pl = "Mnożnik prędkości odradzania się jednostek oddziału. Im wyższa wartość, tym szybciej jednostki będą się odradzać.",
 		ptBR = "Multiplicador para a velocidade de renascimento das unidades da equipe. Quanto maior o valor, mais rápida as unidades renascerão.",
 		zhCN = "战队单位的复活频率加成。 数值越高， 单位复活越快。 "
@@ -4809,7 +4916,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Reduce una cantidad determinada del tiempo que tardan en reaparecer las unidades del pelotón. Nunca puede ser inferior a 0,5 segundos.",
 		fr = "Changement de temps fixe nécessaire à la réapparition d’unités de l’escouade. Le temps de réapparition ne peut en aucun cas être inférieur à 0,5 secondes.",
 		ja = "部隊ユニットのリスポーン速度を一定量変更する。 リスポーン時間が0.5秒を下回ることはない。 ",
-		ko = "부대 유닛이 부활하는데 걸리는 시간이 일정량 변화합니다. 부활 시간은 0.5초 미만으로는 감소하지 않습니다.",
+		ko = "분대 유닛이 부활하는데 걸리는 시간이 일정량 변화합니다. 부활 시간은 0.5초 미만으로는 감소하지 않습니다.",
 		pl = "Skrócenie czasu potrzebnego, by jednostki się odrodziły. Czas odradzania się nie może być krótszy niż 0,5 sek.",
 		ptBR = "Alteração fixa no tempo necessário para o renascimento das unidades da equipe. O tempo de renascimento nunca poderá ser inferior a 0.5 segundo.",
 		zhCN = "单位复活所需时间的固定改变量。 复活时间不能低于0.5秒。 "
@@ -4831,7 +4938,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Añade una cantidad determinada a la salud máxima de las unidades del pelotón. Esta cantidad se ve afectada por el multiplicador de salud máxima.",
 		fr = "Augmente les PV max. des unités de l’escouade d’un montant fixe. Affecté par le multiplicateur de PV max.",
 		ja = "部隊ユニットの最大HPが一定量増加する。 これは最大HP倍率の影響を受ける。 ",
-		ko = "부대 유닛의 최대 체력이 일정량 증가합니다. 최대 체력 증가에 영향을 줍니다.",
+		ko = "분대 유닛의 최대 체력이 일정량 증가합니다. 최대 체력 증가에 영향을 줍니다.",
 		pl = "Zwiększa maks. zdrowie jednostek w oddziale o określoną wartość. Wpływa na nie mnożnik maks. zdrowia.",
 		ptBR = "Aumenta a saúde máxima das unidades da equipe em uma quantidade fixa. É afetado pelo multiplicador de saúde máxima.",
 		zhCN = "按固定量提高战队单位的最大生命值。 受最大生命值加成影响。 "
@@ -4853,7 +4960,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Aumenta la salud máxima de las unidades del pelotón. Afecta tanto a la salud base como a los aumentos de salud.",
 		fr = "Augmente les PV max. des unités de l’escouade, multipliant les PV de base et les ajouts de PV fixes.",
 		ja = "部隊ユニットの最大HPが、 基礎HPとHPの固定増加分を足した値と掛けて増加する。 ",
-		ko = "부대 유닛의 최대 체력이 증가하며, 증가량은 기본 체력 및 고정 체력 증가폭을 곱해서 적용됩니다.",
+		ko = "분대 유닛의 최대 체력이 증가하며, 증가량은 기본 체력 및 고정 체력 증가폭을 곱해서 적용됩니다.",
 		pl = "Zwiększa maks. zdrowie jednostek w oddziale, mnożąc bazowe zdrowie i dodaną wartość.",
 		ptBR = "Aumenta a saúde máxima das unidades da equipe, multiplicando a saúde base mais as adições de saúde fixas.",
 		zhCN = "提高战队单位的最大生命值。 计算方法是成倍增加基础生命值和固定生命加值。 "
@@ -4886,7 +4993,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Aumento de probabilidad de crítico <img=damage_icon:icon_crit,icon_size/>",
 		fr = "Augmentation proportionnelle de la probabilité de coup critique <img=damage_icon:icon_crit,icon_size/>",
 		ja = "クリティカル率<img=damage_icon:icon_crit,icon_size/>調整",
-		ko = "치명 확률 <img=damage_icon:icon_crit,icon_size/> 조정",
+		ko = "치명 확률 <img=damage_icon:icon_crit,icon_size/> 증감치 조정",
 		pl = "Skalowanie się szansy na cios kryt. <img=damage_icon:icon_crit,icon_size/>",
 		ptBR = "Escala de chance crítica <img=damage_icon:icon_crit,icon_size/>",
 		zhCN = "暴击率 <img=damage_icon:icon_crit,icon_size/> 增幅"
@@ -4908,7 +5015,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Aumento de probabilidad de crítico <img=damage_icon:icon_crit,icon_size/>",
 		fr = "Augmentation proportionnelle de la probabilité de coup critique <img=damage_icon:icon_crit,icon_size/>",
 		ja = "クリティカル率<img=damage_icon:icon_crit,icon_size/>調整",
-		ko = "치명 확률 <img=damage_icon:icon_crit,icon_size/> 조정",
+		ko = "치명 확률 <img=damage_icon:icon_crit,icon_size/> 증감치 조정",
 		pl = "Skalowanie się szansy na cios kryt. <img=damage_icon:icon_crit,icon_size/>",
 		ptBR = "Escala de chance crítica <img=damage_icon:icon_crit,icon_size/>",
 		zhCN = "暴击率 <img=damage_icon:icon_crit,icon_size/> 增幅"
@@ -4941,7 +5048,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Aumenta el daño de los golpes críticos. Afecta tanto al daño crítico base como a los aumentos de daño.",
 		fr = "Augmente les dégâts des coups critiques, multipliant le multiplicateur de dégâts des coups critiques de base de l’unité.",
 		ja = "クリティカルダメージが、 ユニットの基礎クリティカルダメージ倍率と掛けて増加する。 ",
-		ko = "유닛의 기본 치명타 대미지 배율를 곱한 만큼 치명타의 대미지가 증가합니다.",
+		ko = "유닛의 기본 치명타 대미지 배율을 곱한 만큼 치명타의 대미지가 증가합니다.",
 		pl = "Zwiększa obrażenia zadawane ciosami krytycznymi, mnożąc bazowy mnożnik obrażeń krytycznych jednostki.",
 		ptBR = "Aumenta o dano dos acertos críticos, multiplicando pelo multiplicador de dano crítico base da unidade.",
 		zhCN = "提高暴击伤害。 成倍增加单位的基础暴击伤害。 "
@@ -4952,7 +5059,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Multiplicador de corpúsculos <img=HUD:xp_icon,icon_size/>",
 		fr = "Multiplicateur de corpuscules <img=HUD:xp_icon,icon_size/>",
 		ja = "血球<img=HUD:xp_icon,icon_size/>倍率",
-		ko = "혈괴 <img=HUD:xp_icon,icon_size/> 배율",
+		ko = "혈괴 <img=HUD:xp_icon,icon_size/> 드랍 확률 배율",
 		pl = "Mnożnik kropel krwi <img=HUD:xp_icon,icon_size/>",
 		ptBR = "Multiplicador de corpúsculo <img=HUD:xp_icon,icon_size/>",
 		zhCN = "血细胞 <img=HUD:xp_icon,icon_size/> 加成"
@@ -4974,7 +5081,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Aparición de corpúsculos <img=HUD:xp_icon,icon_size/> al morir un aliado",
 		fr = "Apparition de corpuscules <img=HUD:xp_icon,icon_size/> à la mort d’un allié",
 		ja = "味方の死亡時、 血球<img=HUD:xp_icon,icon_size/>のドロップ",
-		ko = "아군이 사망시 혈괴 <img=HUD:xp_icon,icon_size/> 드랍",
+		ko = "아군 사망 시 혈괴 <img=HUD:xp_icon,icon_size/> 드랍",
 		pl = "Otrzymywanie kropel krwi <img=HUD:xp_icon,icon_size/> po śmierci sojuszników",
 		ptBR = "Encontrar corpúsculo <img=HUD:xp_icon,icon_size/> na morte de aliado",
 		zhCN = "友方死亡时掉落血细胞 <img=HUD:xp_icon,icon_size/>"
@@ -4985,7 +5092,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Las unidades aliadas sueltan corpúsculos al morir.",
 		fr = "Les unités alliées abandonnent des corpuscules une fois éliminées.",
 		ja = "味方ユニットが死亡時、 血球をドロップする。 ",
-		ko = "아군 유닛이 사망시 혈괴을 떨어뜨립니다",
+		ko = "아군 유닛이 사망 시 혈괴를 드랍합니다.",
 		pl = "Sojusznicy dają krople krwi, gdy umrą",
 		ptBR = "Unidades aliadas deixarão corpúsculos ao morrerem",
 		zhCN = "友方单位死亡时， 掉落血细胞。 "
@@ -4996,7 +5103,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Multiplicador de ducados <img=HUD:money_icon,icon_size/>",
 		fr = "Multiplicateur d’apparition de ducats <img=HUD:money_icon,icon_size/>",
 		ja = "ダカット<img=HUD:money_icon,icon_size/>ドロップ倍率",
-		ko = "두카트 <img=HUD:money_icon,icon_size/> 습득 배율",
+		ko = "두카트 <img=HUD:money_icon,icon_size/> 드랍 확률 배율",
 		pl = "Mnożnik otrzymywania dukatów <img=HUD:money_icon,icon_size/>",
 		ptBR = "Multiplicador de Ducados <img=HUD:money_icon,icon_size/> encontrados",
 		zhCN = "达卡金币 <img=HUD:money_icon,icon_size/> 掉落加成"
@@ -5007,7 +5114,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Aumenta la frecuencia de aparición de ducados (utilizados para comprar y reintentar miembros del pelotón).",
 		fr = "Augmente le taux d’apparition des ducats (utilisés pour acheter et regénérer les membres d’escouade).",
 		ja = "ダカット（部隊員の購入とリロールに使える）のドロップ率が上がる。 ",
-		ko = "두카트 (부대원 고용 및 목록 갱신에 사용) 드랍 확률이 증가합니다.",
+		ko = "두카트 (분대원 고용 및 목록 갱신에 사용) 드랍 확률이 증가합니다.",
 		pl = "Zwiększa liczbę otrzymywanych dukatów (używanych do nabywania jednostek i przelosowywania ich).",
 		ptBR = "Aumenta a frequência em que os ducados são encontrados (utilizados para a compra e revigoramento de membros da equipe).",
 		zhCN = "提高达卡金币的掉落率（用于购买、 刷新战队成员）。 "
@@ -5018,7 +5125,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Aparición de ducados <img=HUD:money_icon,icon_size/> al morir un aliado",
 		fr = "Apparition de ducats <img=HUD:money_icon,icon_size/> à la mort d’un allié",
 		ja = "味方の死亡時、 ダカット<img=HUD:money_icon,icon_size/>ドロップ",
-		ko = "아군이 사망시 두카트 <img=HUD:money_icon,icon_size/> 드랍",
+		ko = "아군이 사망 시 두카트 <img=HUD:money_icon,icon_size/> 드랍",
 		pl = "Otrzymywanie dukatów <img=HUD:money_icon,icon_size/> po śmierci sojuszników",
 		ptBR = "Ducados <img=HUD:money_icon,icon_size/> deixados em morte aliada",
 		zhCN = "友方死亡时掉落达卡金币 <img=HUD:money_icon,icon_size/>"
@@ -5029,7 +5136,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Las unidades aliadas sueltan ducados al morir.",
 		fr = "Les unités alliées abandonnent des ducats une fois éliminées.",
 		ja = "味方ユニットが死亡時、 ダカットをドロップする。 ",
-		ko = "아군 유닛이 사망시 두카트를 떨어뜨립니다",
+		ko = "아군 유닛이 사망시 두카트를 드랍합니다.",
 		pl = "Sojusznicy dają dukaty, gdy umrą",
 		ptBR = "As unidades aliadas deixam ducados ao morrerem",
 		zhCN = "友方单位死亡时， 掉落达卡金币。 "
@@ -5068,15 +5175,15 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		zhCN = "护甲"
 	},
 	stat_description_armor = {
-		de = "Rüstung verringert erlittenen Schaden mit steigenden Schwellen. Die ersten 500 Punkte Rüstung halbieren den Schaden, die nächsten 1000 halbieren ihn erneut und so weiter.",
+		de = "Rüstung verringert Schaden abhängig von der Treffergröße. 25 Rüstung reduzieren 20 Schaden um 20 %, aber 10 Schaden um 33,3 %. Mit steigender Rüstung nimmt die Wirkung ab: 50 Rüstung reduzieren 20 Schaden um 33,3 % und 10 Schaden um 50 %.",
 		en = "Броня снижает входящий урон по нарастающим порогам. Первые 500 брони уменьшают урон вдвое, следующие 1000 уменьшают его еще вдвое и так далее.",
-		es = "La armadura reduce el daño que sufres en cantidades que van aumentando. Los primeros 500 puntos de armadura reducen el daño a la mitad, los siguientes 1000 lo vuelven a reducir a la mitad y así sucesivamente.",
-		fr = "L’armure réduit les dégâts subis par paliers croissants. Les 500 premiers points d’armure réduisent les dégâts de moitié, les 1000 points suivants les réduisent encore de moitié, et ainsi de suite.",
-		ja = "アーマーは量が一定レベルに達するごとに被ダメージを軽減する。 最初は500アーマーでダメージが半減し、 次は1000アーマーでまた半減し、 以下も同様。 ",
-		ko = "방어력은 일정 수치 이상의 대미지를 줄여줍니다. 방어력 500은 대미지를 절반으로 줄여주며, 방어력이 1000이 되면 다시 절반으로 줄여주는 방식으로, 이어집니다.",
-		pl = "Pancerz zmniejsza otrzymywane obrażenia, z coraz wyższymi progami. Pierwsze 500 punktów zmniejsza obrażenia o połowę, następne 1000 ponownie zmniejsza je o połowę i tak dalej.",
-		ptBR = "A armadura atenua o dano iminente em limites ascendentes. Os primeiros 500 pontos de armadura reduzem o dano pela metade, os próximos 1000 reduzem pela metade novamente e assim por diante.",
-		zhCN = "护甲达到的阈值不同， 减免伤害的比例也不同。 前500点护甲会将伤害减半， 接下来的1000点护甲会将伤害再次减半， 依此类推。 "
+		es = "La armadura reduce el daño según el tamaño del golpe. 25 de armadura reducen 20 de daño en un 20 %, pero reducen 10 de daño en un 33,3 %. El efecto disminuye a medida que aumenta la armadura: 50 de armadura reducen 20 de daño en un 33,3 % y 10 de daño en un 50 %.",
+		fr = "L’armure réduit les dégâts en fonction de la taille du coup. 25 points d’armure réduisent 20 points de dégâts de 20 %, mais réduisent 10 points de dégâts de 33,3 %. L’effet diminue avec l’augmentation de l’armure : 50 points d’armure réduisent 20 points de dégâts de 33,3 % et 10 points de dégâts de 50 %.",
+		ja = "アーマーはダメージ量に応じて被ダメージを軽減する。 25アーマーで20ダメージは20%軽減されるが、 10ダメージは33.3%軽減される。 アーマーが増えるにつれて効果は減衰する。 50アーマーでは20ダメージは33.3%軽減され、 10ダメージは50%軽減される。 ",
+		ko = "방어력은 피해량에 따라 피해를 감소시킵니다. 방어력 25는 피해량 20을 20% 감소시키지만, 피해량 10은 33.3% 감소시킵니다. 방어력이 증가할수록 효과는 감소합니다: 방어력 50은 피해량 20을 33.3% 감소시키고, 피해량 10은 50% 감소시킵니다.",
+		pl = "Pancerz zmniejsza obrażenia w zależności od siły trafienia. 25 punktów pancerza zmniejsza 20 obrażeń o 20%, ale 10 obrażeń o 33,3%. Wraz ze wzrostem pancerza efekt maleje: 50 punktów pancerza zmniejsza 20 obrażeń o 33,3% oraz 10 obrażeń o 50%.",
+		ptBR = "A armadura reduz o dano com base no tamanho do golpe. 25 de armadura reduzem 20 de dano em 20%, mas reduzem 10 de dano em 33,3%. O efeito diminui conforme a armadura aumenta: 50 de armadura reduzem 20 de dano em 33,3% e 10 de dano em 50%.",
+		zhCN = "护甲根据伤害数值来减少伤害。 25点护甲可使20点伤害降低20%， 但可使10点伤害降低33.3%。 随着护甲增加， 其效果会递减： 50点护甲可使20点伤害降低33.3%， 并使10点伤害降低50%。 "
 	},
 	stat_name_raw_armor = {
 		de = "Rüstung",
@@ -5288,59 +5395,59 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		zhCN = "闪避率 <img=damage_icon:icon_dodge,icon_size/>（固定值）"
 	},
 	stat_description_dodge_raw = {
-		de = "Fügt Ausweich-Chance einen festen Wert hinzu. Beeinflusst durch Ausweich-Chance-Multiplikator.",
+		de = "Fügt Ausweich-Chance einen festen Wert hinzu.",
 		en = "Добавляет фиксированную прибавку к шансу уклонения. Подвержено влиянию множителя шанса уклонения.",
-		es = "Añade una cantidad determinada a la probabilidad de esquivar golpes. Esta cantidad se ve afectada por el multiplicador de probabilidad.",
-		fr = "Ajoute une augmentation fixe à la probabilité d’esquive. Affecté par le multiplicateur de probabilité d’esquive.",
-		ja = "回避率に固定ダメージを追加する。 これは回避倍率の影響を受ける。 ",
-		ko = "회피 확률이 일정량 증가합니다. 회피 확률 배율에 영향을 받습니다.",
-		pl = "Dodaje określoną wartość do szansy na unik. Wpływa na to mnożnik szansy na unik.",
-		ptBR = "Adiciona um aumento fixo de chance de esquiva. É afetado pelo multiplicador de chance de esquiva.",
-		zhCN = "提高固定闪避率加值。 受闪避率加成影响。 "
+		es = "Añade una cantidad determinada a la probabilidad de esquivar golpes.",
+		fr = "Ajoute une augmentation fixe à la probabilité d’esquive.",
+		ja = "回避率に固定ダメージを追加する。 ",
+		ko = "회피 확률이 일정량 증가합니다.",
+		pl = "Dodaje określoną wartość do szansy na unik.",
+		ptBR = "Adiciona um aumento fixo de chance de esquiva.",
+		zhCN = "提高固定闪避率加值。 "
 	},
-	stat_name_dodge_multiplier = {
+	stat_name_evasion = {
+		de = "Ausweichwert <img=damage_icon:icon_dodge,icon_size/>",
+		en = "Уклонение <img=damage_icon:icon_dodge,icon_size/>",
+		es = "Evasión <img=damage_icon:icon_dodge,icon_size/>",
+		fr = "Évasion <img=damage_icon:icon_dodge,icon_size/>",
+		ja = "回避性能<img=damage_icon:icon_dodge,icon_size/>",
+		ko = "회피 성능 <img=damage_icon:icon_dodge,icon_size/>",
+		pl = "Ewazja <img=damage_icon:icon_dodge,icon_size/>",
+		ptBR = "Evasão <img=damage_icon:icon_dodge,icon_size/>",
+		zhCN = "闪避值 <img=damage_icon:icon_dodge,icon_size/>"
+	},
+	stat_description_evasion = {
+		de = "Verändert die Ausweichchance einer Einheit, indem Basis-Ausweichen und feste Boni erhöht werden. Stärker bei Einheiten mit hoher Ausweichchance. Der Effekt nimmt mit steigendem Ausweichwert ab.",
+		en = "Изменяет шанс уклонения юнита, повышая его базовое уклонение и фиксированные бонусы. Сильнее действует на юнитов с высоким уклонением. Эффект уменьшается по мере роста уклонения.",
+		es = "Modifica la probabilidad de esquiva de una unidad aumentando su esquiva base más las bonificaciones fijas. Es más potente en unidades con alta esquiva. Los efectos disminuyen al aumentar la Evasión.",
+		fr = "Modifie la probabilité d’esquive d’une unité en augmentant son esquive de base ainsi que les bonus fixes. Plus puissant sur les unités avec une forte esquive. Les effets diminuent à mesure que l’Évasion augmente.",
+		ja = "ユニットの回避率を変化させ、 基礎回避率と固定ボーナスを加算した値を増加させる。 高い回避率を持つユニットほど効果が高い。 回避性能が上がるほど効果は減少する。 ",
+		ko = "유닛의 회피 확률을 조정하여 기본 회피율과 고정 보너스를 증가시킵니다. 높은 회피율의 유닛에게 더 강력합니다. 회피 성능이 증가할수록 효과는 감소합니다.",
+		pl = "Modyfikuje szansę uniku jednostki, zwiększając jej bazowy unik oraz premie stałe. Silniejsze u jednostek z wysokim unikiem. Efekty maleją wraz ze wzrostem Ewazji.",
+		ptBR = "Modifica a chance de esquiva de uma unidade aumentando sua esquiva base mais bônus fixos. Mais forte em unidades com alta esquiva. Os efeitos diminuem com o aumento da Evasão.",
+		zhCN = "调整单位的闪避率， 提高其基础闪避率与固定加成后的数值。 对高闪避单位效果更强。 随着闪避值提高， 效果会递减。 "
+	},
+	stat_name_tag_evasion = {
 		de = "Ausweichen <img=damage_icon:icon_dodge,icon_size/> (skalierend)",
-		en = "Множитель уклонения <img=damage_icon:icon_dodge,icon_size/>",
+		en = "Уклонение <img=damage_icon:icon_dodge,icon_size/>",
 		es = "Aumento de esquiva <img=damage_icon:icon_dodge,icon_size/>",
 		fr = "Augmentation proportionnelle de l’esquive <img=damage_icon:icon_dodge,icon_size/>",
 		ja = "回避率<img=damage_icon:icon_dodge,icon_size/>調整",
-		ko = "회피 <img=damage_icon:icon_dodge,icon_size/> 조정",
+		ko = "회피 <img=damage_icon:icon_dodge,icon_size/> 증감치 조정",
 		pl = "Skalowanie uniku <img=damage_icon:icon_dodge,icon_size/>",
 		ptBR = "Escala de esquiva <img=damage_icon:icon_dodge,icon_size/>",
 		zhCN = "闪避率 <img=damage_icon:icon_dodge,icon_size/> 增幅"
 	},
-	stat_description_dodge_multiplier = {
-		de = "Erhöht die gesamte Ausweichchance einer Einheit, indem der Basiswert und alle festen Boni multipliziert werden.",
-		en = "Повышает итоговый шанс уклонения юнита, умножая его базовый шанс уклонения и все фиксированные бонусы.",
-		es = "Aumenta la probabilidad de esquiva total de una unidad multiplicando su probabilidad base y sus bonificaciones determinadas.",
-		fr = "Augmente la probabilité d’esquive totale d’une unité en multipliant la probabilité de base par les bonus fixes.",
-		ja = "ユニットの合計回避率が、 ユニットの基礎回避率と固定増加分を足した値と掛けて増加する。 ",
-		ko = "유닛의 기본 회피 확률과 고정 보너스를 곱하여 전체 회피 확률이 증가합니다.",
-		pl = "Zwiększa całkowitą szansę na unik jednostki, mnożąc bazową szansę na unik przez wszystkie stałe bonusy.",
-		ptBR = "Aumenta a chance total de esquiva da unidade multiplicando a chance base por qualquer bônus fixo.",
-		zhCN = "提升单位的总闪避率。 计算方法是成倍提高单位的基础闪避率与固定闪避率加值。 "
-	},
-	stat_name_tag_dodge_multiplier = {
-		de = "Ausweichen <img=damage_icon:icon_dodge,icon_size/> (skalierend)",
-		en = "Множитель уклонения <img=damage_icon:icon_dodge,icon_size/>",
-		es = "Aumento de esquiva <img=damage_icon:icon_dodge,icon_size/>",
-		fr = "Augmentation proportionnelle de l’esquive <img=damage_icon:icon_dodge,icon_size/>",
-		ja = "回避率<img=damage_icon:icon_dodge,icon_size/>調整",
-		ko = "회피 <img=damage_icon:icon_dodge,icon_size/> 조정",
-		pl = "Skalowanie uniku <img=damage_icon:icon_dodge,icon_size/>",
-		ptBR = "Escala de esquiva <img=damage_icon:icon_dodge,icon_size/>",
-		zhCN = "闪避率 <img=damage_icon:icon_dodge,icon_size/> 增幅"
-	},
-	stat_description_tag_dodge_multiplier = {
-		de = "Erhöht die gesamte Ausweichchance einer Einheit, indem der Basiswert und alle festen Boni multipliziert werden.",
-		en = "Повышает итоговый шанс уклонения юнита, умножая его базовый шанс уклонения и все фиксированные бонусы.",
-		es = "Aumenta la probabilidad de esquiva total de una unidad multiplicando su probabilidad base y sus bonificaciones determinadas.",
-		fr = "Augmente la probabilité d’esquive totale d’une unité en multipliant la probabilité de base par les bonus fixes.",
-		ja = "ユニットの合計回避率が、 ユニットの基礎回避率と固定増加分を足した値と掛けて増加する。 ",
-		ko = "유닛의 기본 회피 확률과 고정 보너스를 곱하여 전체 회피 확률이 증가합니다.",
-		pl = "Zwiększa całkowitą szansę na unik jednostki, mnożąc bazową szansę na unik przez wszystkie stałe bonusy.",
-		ptBR = "Aumenta a chance total de esquiva da unidade multiplicando a chance base por qualquer bônus fixo.",
-		zhCN = "提升单位的总闪避率。 计算方法是成倍提高单位的基础闪避率与固定闪避率加值。 "
+	stat_description_tag_evasion = {
+		de = "Verändert die Ausweichchance einer Einheit, indem Basis-Ausweichen und feste Boni erhöht werden. Stärker bei Einheiten mit hoher Ausweichchance. Der Effekt nimmt mit steigendem Ausweichwert ab.",
+		en = "Изменяет шанс уклонения юнита, повышая его базовое уклонение и фиксированные бонусы. Сильнее действует на юнитов с высоким уклонением. Эффект уменьшается по мере роста уклонения.",
+		es = "Modifica la probabilidad de esquiva de una unidad aumentando su esquiva base más las bonificaciones fijas. Es más potente en unidades con alta esquiva. Los efectos disminuyen al aumentar la Evasión.",
+		fr = "Modifie la probabilité d’esquive d’une unité en augmentant son esquive de base ainsi que les bonus fixes. Plus puissant sur les unités avec une forte esquive. Les effets diminuent à mesure que l’Évasion augmente.",
+		ja = "ユニットの回避率を変化させ、 基礎回避率と固定ボーナスを加算した値を増加させる。 高い回避率を持つユニットほど効果が高い。 回避性能が上がるほど効果は減少する。 ",
+		ko = "유닛의 회피 확률을 조정하여 기본 회피율과 고정 보너스를 증가시킵니다. 높은 회피율의 유닛에게 더 강력합니다. 회피 성능이 증가할수록 효과는 감소합니다.",
+		pl = "Modyfikuje szansę uniku jednostki, zwiększając jej bazowy unik oraz premie stałe. Silniejsze u jednostek z wysokim unikiem. Efekty maleją wraz ze wzrostem Ewazji.",
+		ptBR = "Modifica a chance de esquiva de uma unidade aumentando sua esquiva base mais bônus fixos. Mais forte em unidades com alta esquiva. Os efeitos diminuem com o aumento da Evasão.",
+		zhCN = "调整单位的闪避率， 提高其基础闪避率与固定加成后的数值。 对高闪避单位效果更强。 随着闪避值提高， 效果会递减。 "
 	},
 	stat_name_gain_health_on_dodge = {
 		de = "Erhält beim Ausweichen <img=damage_icon:icon_dodge,icon_size/> Leben",
@@ -5359,7 +5466,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Cuando una unidad esquiva un ataque, recupera un porcentaje de su salud máxima.",
 		fr = "Lorsqu’une unité esquive une attaque, elle récupère un % de son maximum de PV.",
 		ja = "ユニットが攻撃を回避すると、 いつでもそのユニットの最大HPの一定パーセントを回復する。 ",
-		ko = "유닛이 공격을 회피할때마다, 최대 체력의 %를 회복합니다.",
+		ko = "유닛이 공격을 회피할 때마다, 최대 체력의 %를 회복합니다.",
 		pl = "Gdy jednostka uniknie ataku, odzyska % swojego maksymalnego zdrowia.",
 		ptBR = "Sempre que uma unidade se esquivar de um ataque, ela irá recuperar % de sua saúde máxima.",
 		zhCN = "单位每次闪避攻击时， 恢复其最大生命值的一定比例。 "
@@ -5568,7 +5675,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Obtener acumulación al reaparecer",
 		fr = "Cumul conféré lors de la réapparition",
 		ja = "リスポーン時のスタック増加",
-		ko = "부활시 스택 획득",
+		ko = "부활 시 스택 획득",
 		pl = "Otrzymanie pkt efektu przy odrodzeniu",
 		ptBR = "Ganho de acúmulo no renascimento",
 		zhCN = "复活时获得叠加状态"
@@ -5579,7 +5686,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Las unidades se regeneran con una cantidad de acumulaciones de un tipo determinado. No aplica al reclutamiento ni a la reaparición entre plantas de la mazmorra.",
 		fr = "Les unités réapparaissent avec un nombre de cumuls d’un type spécifique. Ne s’applique pas lors du recrutement ni de l’apparition des unités entre chaque niveau du donjon.",
 		ja = "特定タイプのスタックを一定数持った状態でユニットがリスポーンする。 これは雇用とダンジョンフロア間のスポーンには適用されない。 ",
-		ko = "유닛들은 특정 타입의 스택만큼 부활합니다. 던전 층간에서 고용 및 부활하는것에는 적용되지 않습니다.",
+		ko = "유닛들이 일정량의 특정 타입 스택을 가지고 부활합니다. 던전 층간에서 고용 및 부활 시에는 적용되지 않습니다.",
 		pl = "Jednostki odradzają się z kilkoma pkt konkretnego efektu. Nie dotyczy to rekrutacji i pojawiania się między piętrami lochu.",
 		ptBR = "As unidades renascem com um número de acúmulos de um certo tipo. Não é aplicado ao recrutamento e o renascimento entre os andares da masmorra.",
 		zhCN = "单位复活时， 自带特定类型、 一定层数的叠加状态。 不适用于地城楼层內的兵种招募与生产。 "
@@ -5590,7 +5697,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Obtener acumulación al esquivar",
 		fr = "Cumul conféré lors d’une esquive",
 		ja = "回避時のスタック獲得",
-		ko = "회피시 스택 획득",
+		ko = "회피 시 스택 획득",
 		pl = "Otrzymanie pkt efektu przy uniku",
 		ptBR = "Ganho de acúmulo na esquiva",
 		zhCN = "闪避时获得叠加状态"
@@ -5601,7 +5708,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Al esquivar un ataque <img=damage_icon:icon_dodge,icon_size/>, se obtiene una cantidad de acumulaciones de un tipo determinado.",
 		fr = "Lorsqu’une unité esquive une attaque <img=damage_icon:icon_dodge,icon_size/>, elle obtient un nombre de cumuls d’un type spécifique.",
 		ja = "攻撃の回避<img=damage_icon:icon_dodge,icon_size/>時、 特定タイプのスタックを一定数獲得する。 ",
-		ko = "공격 <img=damage_icon:icon_dodge,icon_size/>을 회피할 경우, 많은 양의 특정 타입 스택을 획득합니다.",
+		ko = "공격 <img=damage_icon:icon_dodge,icon_size/>을 회피할 경우, 일정량의 특정 타입 스택을 획득합니다.",
 		pl = "Przy uniknięciu ataku <img=damage_icon:icon_dodge,icon_size/>, daje kilka pkt efektu określonego rodzaju.",
 		ptBR = "Ao se esquivar de um ataque <img=damage_icon:icon_dodge,icon_size/>, ganhe um número de acúmulos de um certo tipo.",
 		zhCN = "闪避攻击 <img=damage_icon:icon_dodge,icon_size/> 时， 获得特定类型、 一定层数的叠加状态。 "
@@ -5612,7 +5719,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Infligir acumulación al esquivar",
 		fr = "Cumul infligé lors d’une esquive",
 		ja = "回避時のスタック付与",
-		ko = "회피시 공격 스택",
+		ko = "회피 시 공격 스택",
 		pl = "Zadanie pkt efektu przy uniku",
 		ptBR = "Aplicação de acúmulo na esquiva",
 		zhCN = "闪避时施加叠加状态"
@@ -5623,7 +5730,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Al esquivar un ataque <img=damage_icon:icon_dodge,icon_size/>, se inflige una cantidad de acumulaciones de un tipo determinado.",
 		fr = "Lorsqu’une unité esquive une attaque <img=damage_icon:icon_dodge,icon_size/>, elle inflige un nombre de cumuls d’un type spécifique.",
 		ja = "攻撃の回避<img=damage_icon:icon_dodge,icon_size/>時、 特定タイプのスタックを一定数与える。 ",
-		ko = "공격 <img=damage_icon:icon_dodge,icon_size/>을 회피할 경우, 특정 타입 스택 대미지를 입힙니다.",
+		ko = "공격 <img=damage_icon:icon_dodge,icon_size/>을 회피할 경우, 일정량의 특정 타입 스택을 부여합니다.",
 		pl = "Przy uniknięciu ataku <img=damage_icon:icon_dodge,icon_size/> zadaje kilka pkt efektu określonego rodzaju.",
 		ptBR = "Ao se esquivar de um ataque <img=damage_icon:icon_dodge,icon_size/>, causa um número de acúmulos de um certo tipo.",
 		zhCN = "闪避攻击 <img=damage_icon:icon_dodge,icon_size/> 时， 施加特定类型、 一定层数的叠加状态。 "
@@ -5689,7 +5796,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Al lanzar un golpe crítico <img=damage_icon:icon_crit,icon_size/>, inflige una cantidad de acumulaciones a la unidad objetivo.",
 		fr = "Lors d’un coup critique <img=damage_icon:icon_crit,icon_size/>, inflige un nombre de cumuls à l’unité ciblée.",
 		ja = "クリティカル<img=damage_icon:icon_crit,icon_size/>時、 対象のユニットにスタックを一定数与える。 ",
-		ko = "치명타 <img=damage_icon:icon_crit,icon_size/>를 입히면, 대상 유닛에게 스택 대미지를 입힙니다.",
+		ko = "치명타 <img=damage_icon:icon_crit,icon_size/> 적중 시, 대상에게 일정량의 특정 타입 스택을 부여합니다.",
 		pl = "Przy ciosie krytycznym <img=damage_icon:icon_crit,icon_size/>, zadaje kilka pkt efektu jednostce, która jest celem.",
 		ptBR = "Em um acerto crítico <img=damage_icon:icon_crit,icon_size/>, causa um número de acúmulos para a unidade-alvo.",
 		zhCN = "暴击 <img=damage_icon:icon_crit,icon_size/> 时， 对目标单位施加一定层数的叠加状态。 "
@@ -5711,51 +5818,51 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Al lanzar un golpe crítico <img=damage_icon:icon_crit,icon_size/>, los enemigos infligen una cantidad de acumulaciones a la unidad objetivo.",
 		fr = "Lors d’un coup critique <img=damage_icon:icon_crit,icon_size/>, les ennemis infligent un nombre de cumuls à l’unité ciblée.",
 		ja = "クリティカル<img=damage_icon:icon_crit,icon_size/>時、 敵が対象のユニットにスタックを一定数与える。 ",
-		ko = "치명타 적중 시 <img=damage_icon:icon_crit,icon_size/> 적이 대상 유닛에 스택을 부여합니다",
+		ko = "치명타 <img=damage_icon:icon_crit,icon_size/> 적중 시, 적이 대상 유닛에게 일정량의 특정 타입 스택을 부여합니다.",
 		pl = "Przy trafieniu krytycznym <img=damage_icon:icon_crit,icon_size/>, wrogowie zadają wybranej jednostce punkty efektu.",
 		ptBR = "Em um acerto crítico <img=damage_icon:icon_crit,icon_size/>, os inimigos aplicam um número de acúmulos à unidade alvo.",
 		zhCN = "暴击 <img=damage_icon:icon_crit,icon_size/> 时， 敌方对目标单位施加一定层数的叠加状态。 "
 	},
 	stat_name_gain_stack_on_kill = {
-		de = "Erhalte bei Tötung Stapel",
+		de = "Erhalte bei Kill Stapel",
 		en = "Получение эффекта за убийство",
 		es = "Obtener acumulación al matar",
 		fr = "Cumul conféré à chaque victime",
 		ja = "キル時のスタック獲得",
-		ko = "적 처치시 스택 획득",
+		ko = "적 처치 시 스택 획득",
 		pl = "Otrzymanie pkt efektu przy zabiciu",
 		ptBR = "Ganho de acúmulo em abate",
 		zhCN = "击杀时获得叠加状态"
 	},
 	stat_description_gain_stack_on_kill = {
-		de = "Bei Tötung: Eine Einheit erhält eine Anzahl an Stapeln eines bestimmten Typs.",
+		de = "Bei Kill: Eine Einheit erhält eine Anzahl an Stapeln eines bestimmten Typs.",
 		en = "При убийстве юнит получает указанное количество эффектов заданного типа.",
 		es = "Al matar a un enemigo, la unidad obtiene una cantidad de acumulación de un tipo determinado.",
 		fr = "Lorsqu’un ennemi est éliminé, l’unité obtient un nombre de cumuls d’un type spécifique.",
 		ja = "キル時、 ユニットが特定タイプのスタックを一定数獲得する。 ",
-		ko = "적 처치시 특정 타입의 스택을 획득합니다.",
+		ko = "적이 아군 처치시 특정 타입의 스택을 획득합니다.",
 		pl = "Po zabiciu wroga jednostka zyskuje kilka pkt efektu danego rodzaju.",
 		ptBR = "Em um abate, uma unidade ganha um número de acúmulos de um certo tipo.",
 		zhCN = "击杀时， 单位获得特定类型、 一定层数的叠加状态。 "
 	},
 	stat_name_enemies_gain_stack_on_kill = {
-		de = "Gegner erhält bei Tötung Stapel",
+		de = "Gegner erhält bei Kill Stapel",
 		en = "Враг получает эффект за убийство",
 		es = "El enemigo obtiene acumulación al matar",
 		fr = "Cumul conféré à chaque victime (ennemis)",
 		ja = "キル時の敵スタック獲得",
-		ko = "사살시 적이 스택을 획득합니다.",
+		ko = "적이 아군 처치시 스택을 획득합니다.",
 		pl = "Wróg otrzymuje pkt efektu przy zabiciu",
 		ptBR = "Ganho de acúmulo em abate do inimigo",
 		zhCN = "敌方击杀时获得叠加状态"
 	},
 	stat_description_enemies_gain_stack_on_kill = {
-		de = "Bei Tötung: Eine Einheit erhält eine Anzahl an Stapeln eines bestimmten Typs.",
+		de = "Bei Kill: Eine Einheit erhält eine Anzahl an Stapeln eines bestimmten Typs.",
 		en = "При убийстве юнит получает указанное количество эффектов заданного типа.",
 		es = "Al matar, la unidad obtiene una cantidad de acumulación de un tipo determinado.",
 		fr = "Lorsqu’elle élimine un ennemi, l’unité obtient un nombre de cumuls d’un type spécifique.",
 		ja = "キル時、 ユニットが特定タイプのスタックを一定数獲得する。 ",
-		ko = "적 처치시 특정 타입의 스택을 획득합니다.",
+		ko = "적이 아군 처치시 특정 타입의 스택을 획득합니다.",
 		pl = "Po zabiciu wroga jednostka zyskuje kilka pkt efektu danego rodzaju.",
 		ptBR = "Em um abate, uma unidade ganha um número de acúmulos de um certo tipo.",
 		zhCN = "击杀时， 单位获得特定类型、 一定层数的叠加状态。 "
@@ -5821,7 +5928,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Si una unidad que inflige daño tiene una cantidad de la acumulación relevante, el daño infligido se multiplica por la cantidad especificada. La cantidad de acumulaciones no influye.",
 		fr = "Si une unité infligeant des dégâts spécifique dispose d’un nombre de cumuls appropriés, la quantité de dégâts infligés est multipliée par le montant spécifié. Le nombre de cumuls n’a pas d’importance.",
 		ja = "一定ダメージを与えるユニットが該当するスタックを持っている場合、 ダメージ出力が一定量増加する。 スタックの数は問わない。 ",
-		ko = "특정 대미지를 주는 유닛이 관련 스택을 하나라도 가진 경우, 최종 대미지는 해당 스택이 적용되어 반영됩니다. 스택의 수는 중요하지 않습니다.",
+		ko = "특정 대미지를 주는 유닛이 관련 스택을 하나라도 가진 경우, 최종 대미지는 해당 스택이 적용되어 반영됩니다. 스택의 수는 고려되지 않습니다.",
 		pl = "Jeśli zadająca obrażenia jednostka ma jakieś punkty danego efektu, obrażenia są pomnażane. Liczba punktów efektu nie ma znaczenia.",
 		ptBR = "Se uma determinada unidade que causar dano tiver qualquer número de acúmulo relevante, a saída de dano é multiplicada pela quantidade especificada. O número de acúmulos não é relevante.",
 		zhCN = "如果某个造成伤害的单位有任何层数的相关叠加状态， 则最终伤害将乘以特定的加成百分数。 该数字与叠加层数无关。 "
@@ -5843,7 +5950,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Si una unidad que sufre daño tiene una cantidad de la acumulación relevante, el daño infligido se multiplica por la cantidad especificada. La cantidad de acumulaciones no influye.",
 		fr = "Si une unité subissant des dégâts spécifique dispose d’un nombre de cumuls appropriés, la quantité de dégâts infligés est multipliée par le montant spécifié. Le nombre de cumuls n’a pas d’importance.",
 		ja = "一定ダメージを受けるユニットが該当するスタックを持っている場合、 ダメージ出力が一定量増加する。 スタックの数は問わない。 ",
-		ko = "특정 대미지를 받는 유닛이 관련 스택을 하나라도 가진 경우, 최종 대미지는 해당 스택이 적용되어 반영됩니다. 스택의 수는 중요하지 않습니다.",
+		ko = "특정 대미지를 받는 유닛이 관련 스택을 하나라도 가진 경우, 최종 대미지는 해당 스택이 적용되어 반영됩니다. 스택의 수는 고려되지 않습니다.",
 		pl = "Jeśli otrzymująca obrażenia jednostka ma jakieś punkty danego efektu, obrażenia są pomnażane. Liczba punktów efektu nie ma znaczenia.",
 		ptBR = "Se uma determinada unidade que receber dano tiver qualquer número de acúmulo relevante, a saída de dano é multiplicada pela quantidade especificada. O número de acúmulos não é relevante.",
 		zhCN = "如果某个受到伤害的单位有任何层数的相关叠加状态， 则最终伤害将乘以特定的加成。 该数字与叠加层数无关。 "
@@ -5865,7 +5972,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Empiezas con unidades adicionales del tipo especificado.",
 		fr = "Vous démarrez la partie avec des unités supplémentaires du type spécifié.",
 		ja = "特定タイプのユニットが追加で初期部隊に含まれる。 ",
-		ko = "게임 시작시 지정된 유형의 유닛이 추가로 포함됩니다.",
+		ko = "게임 시작 시 지정된 유형의 유닛이 추가로 포함됩니다.",
 		pl = "Rozpoczynasz z dodatkowymi jednostkami określonego typu.",
 		ptBR = "Você começa com unidades adicionais do tipo especificado.",
 		zhCN = "游戏开始时， 获得特定类型的单位。 "
@@ -5909,7 +6016,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "<color=highlight>Santuarios</color> adicionales",
 		fr = "<color=highlight>Sanctuaires</color> supplémentaires",
 		ja = "追加の<color=highlight>祠</color>",
-		ko = "추가 <color=highlight>상자</color>",
+		ko = "추가 <color=highlight>제단</color>",
 		pl = "Dodatkowe <color=highlight>kapliczki</color>",
 		ptBR = "<color=highlight>Santuários</color> adicionais",
 		zhCN = "额外<color=highlight>神龛</color>"
@@ -5920,7 +6027,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Determina cuántos <color=highlight>santuarios</color> se generan en cada planta.",
 		fr = "Détermine combien de <color=highlight>sanctuaires</color> supplémentaires apparaissent à chaque étage.",
 		ja = "各フロアで出現する追加の<color=highlight>祠</color>の数",
-		ko = "각 층에 몇 개의 <color=highlight>상자</color>를 추가로 생성할지 설정합니다.",
+		ko = "각 층에 몇 개의 <color=highlight>제단</color>을 추가로 생성할지 설정합니다.",
 		pl = "To, ile dodatkowych <color=highlight>kapliczek</color> pojawia się na każdym piętrze.",
 		ptBR = "Quantos <color=highlight>santuários</color> adicionais aparecem em cada andar.",
 		zhCN = "每层额外生成的<color=highlight>神龛</color>数量。 "
@@ -5969,27 +6076,27 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		ptBR = "Adiciona uma chance fixa para que os inimigos evitem o dano por completo",
 		zhCN = "按固定量提高敌方完全回避伤害的几率。 "
 	},
-	stat_name_enemy_dodge_multiplier = {
-		de = "Gegnerisches Ausweichen <img=damage_icon:icon_dodge,icon_size/> Multiplikator",
-		en = "Множитель уклонения врагов <img=damage_icon:icon_dodge,icon_size/>",
-		es = "Multiplicador de esquiva <img=damage_icon:icon_dodge,icon_size/> enemiga",
-		fr = "Multiplicateur d’esquive ennemie <img=damage_icon:icon_dodge,icon_size/>",
-		ja = "敵の回避<img=damage_icon:icon_dodge,icon_size/> 倍率",
-		ko = "적의 공격 회피 <img=damage_icon:icon_dodge,icon_size/> 배율",
-		pl = "Mnożnik uniku <img=damage_icon:icon_dodge,icon_size/> wroga",
-		ptBR = "Multiplicador de esquiva inimiga <img=damage_icon:icon_dodge,icon_size/>",
-		zhCN = "敌方闪避率 <img=damage_icon:icon_dodge,icon_size/> 加成"
+	stat_name_enemy_evasion = {
+		de = "Gegnerischer Ausweichwert <img=damage_icon:icon_dodge,icon_size/>",
+		en = "Уклонение врага <img=damage_icon:icon_dodge,icon_size/>",
+		es = "Evasión enemiga <img=damage_icon:icon_dodge,icon_size/>",
+		fr = "Évasion des ennemis <img=damage_icon:icon_dodge,icon_size/>",
+		ja = "敵の回避性能<img=damage_icon:icon_dodge,icon_size/>",
+		ko = "적 회피 성능 <img=damage_icon:icon_dodge,icon_size/>",
+		pl = "Ewazja wrogów <img=damage_icon:icon_dodge,icon_size/>",
+		ptBR = "Evasão inimiga <img=damage_icon:icon_dodge,icon_size/>",
+		zhCN = "敌方闪避值 <img=damage_icon:icon_dodge,icon_size/>"
 	},
-	stat_description_enemy_dodge_multiplier = {
-		de = "Multipliziert die Chance, dass Gegner Schaden vollständig ausweichen",
-		en = "Умножает шанс врагов полностью уклониться от урона",
-		es = "Aumenta la probabilidad de que los enemigos esquiven por completo el daño.",
-		fr = "Multiplie la probabilité que les ennemis esquivent totalement les dégâts.",
-		ja = "敵が完全にダメージを回避する確率を増加する。 ",
-		ko = "적이 공격을 완전히 회피할 확률이 증가합니다",
-		pl = "Mnoży szansę wroga na kompletne uniknięcie obrażeń",
-		ptBR = "Multiplica a chance de os inimigos evitarem o dano por completo",
-		zhCN = "成倍增加敌方完全回避伤害的几率。 "
+	stat_description_enemy_evasion = {
+		de = "Erhöht die gesamte Ausweichchance eines Gegners, indem sein Basis-Ausweichen und feste Boni erhöht werden.",
+		en = "Изменяет шанс уклонения вражеского юнита, повышая его базовое уклонение и фиксированные бонусы. Сильнее действует на врагов с высоким уклонением. Эффект уменьшается по мере роста уклонения.",
+		es = "Aumenta la probabilidad total de esquiva de un enemigo incrementando su esquiva base y las bonificaciones fijas.",
+		fr = "Augmente la probabilité d’esquive totale d’un ennemi en augmentant son esquive de base ainsi que les bonus fixes.",
+		ja = "敵の合計回避率を上昇させる。 基礎回避率と固定ボーナスを加算した値を高める。 ",
+		ko = "적의 전체 회피 확률을 증가시키며, 기본 회피율과 고정 보너스를 높입니다.",
+		pl = "Zwiększa całkowitą szansę uniku wroga, podnosząc jego bazowy unik oraz premie stałe.",
+		ptBR = "Aumenta a chance total de esquiva de um inimigo aumentando sua esquiva base e bônus fixos.",
+		zhCN = "提高敌人的总闪避率， 计算方式为提升其基础闪避率与固定加成后的数值。 "
 	},
 	stat_name_luck = {
 		de = "Glück",
@@ -6008,7 +6115,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Aumenta la frecuencia de aparición de objetos y la rareza de objetos y unidades.",
 		fr = "Augmente la fréquence d’apparition et la rareté des artefacts et des unités.",
 		ja = "アイテムとユニットのドロップ率とレア度が増加する。 ",
-		ko = "아이템의 드랍률, 아이템 및 유닛의 희귀도가 상승합니다.",
+		ko = "아이템의 드랍률, 희귀 아이템 및 유닛의 획득률이 상승합니다.",
 		pl = "Zwiększa częstotliwość otrzymywania przedmiotów oraz rzadkość przedmiotów i jednostek.",
 		ptBR = "Aumenta a chance de encontrar item, além da raridade dos itens e unidades.",
 		zhCN = "提高物品掉落率， 以及物品和单位的稀有度。 "
@@ -6030,7 +6137,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "El número de reintentos gratis en la tienda y los regalos.",
 		fr = "Nombre de regénérations gratuites ; s’applique aux marchands et aux présents.",
 		ja = "無料リロールの数。 ショップと戦利品に適用される。 ",
-		ko = "아이템 목록을 무료로 갱신합니다. 상점및 선물에 적용됩니다.",
+		ko = "아이템 목록을 무료로 갱신합니다. 상점 및 선물에 적용됩니다.",
 		pl = "Liczba darmowych przelosowań do zastosowania w sklepach i do darów.",
 		ptBR = "Número de revigoramentos grátis, é aplicado às lojas e presentes.",
 		zhCN = "免费刷新次数， 适用于商店和战利品。 "
@@ -6096,7 +6203,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Los objetos como urnas, cajas o escombros que el jugador puede romper se clasifican como <color=highlight>destruibles</color>.",
 		fr = "Les objets tels que les urnes, les caisses et autres débris pouvant être brisés par le joueur sont <color=highlight>destructibles</color>.",
 		ja = "壺や木箱、 その他の残骸はプレイヤーが<color=highlight>破壊可能</color>なオブジェクトとして扱われる。 ",
-		ko = "항아리, 상자 및 기타 파편과 같은 물체는플레이어가 <color=highlight>파괴 가능한 물체</color>입니다.",
+		ko = "항아리, 상자 및 기타 파편과 같은 물체는 플레이어가 <color=highlight>파괴 가능한 물체</color>입니다.",
 		pl = "Obiekty takie jak urny, skrzynie i inne elementy, które gracz może rozwalić, to obiekty, które <color=highlight>można zniszczyć</color>.",
 		ptBR = "Objetos como urnas, caixas e outros destroços que podem ser destruídos pelo jogador são chamados de <color=highlight>destrutíveis</color>.",
 		zhCN = "玩家可以破坏的物体， 例如骨灰坛、 箱子等， 称为<color=highlight>可破坏物</color>。 "
@@ -6118,7 +6225,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Aumenta en un 10 % la frecuencia de ataque y en un 5 % la velocidad de movimiento por cada acumulación de <color=highlight>frenesí</color>.",
 		fr = "Augmente de 10 % la vitesse d’attaque et de 5 % la vitesse de déplacement pour chaque cumul de <color=highlight>Frénésie</color>.",
 		ja = "<color=highlight>狂乱</color>のスタックごとに攻撃速度が10%、 移動速度が5%増加する。 ",
-		ko = "<color=highlight>광란</color> 스택이 쌓일때마다 공격 속도가 10% 빨라지고, 이동속도는 5% 빨라집니다.",
+		ko = "<color=highlight>광란</color> 스택이 쌓일 때마다 공격 속도가 10% 빨라지고, 이동속도는 5% 빨라집니다.",
 		pl = "Zwiększa prędkość ataku o 10%, a prędkość poruszania się o 5% za każdy punkt efektu <color=highlight>szał</color>.",
 		ptBR = "Aumenta a frequência de ataque em 10% e a velocidade de movimento em 5% para cada ponto acumulado de <color=highlight>Frenesi</color>.",
 		zhCN = "每叠加一层<color=highlight>狂乱</color>， 攻击速度提高10%， 移动速度提高5%。 "
@@ -6140,7 +6247,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Sufre 5 de daño por segundo por cada acumulación de <color=highlight>quemadura</color>.",
 		fr = "Subit 5 points de dégâts par seconde pour chaque cumul de <color=highlight>Brûlure</color>.",
 		ja = "<color=highlight>火傷</color>のスタックごとに毎秒5ダメージを受ける。 ",
-		ko = "<color=highlight>화상</color> 스택이 쌓일때마다 초당 5의 대미지를 받습니다.",
+		ko = "<color=highlight>화상</color> 스택이 쌓일 때마다 초당 5의 대미지를 받습니다.",
 		pl = "Otrzymuje 5 obrażeń co sekundę za każdy pkt efektu <color=highlight>oparzenie</color>.",
 		ptBR = "Recebe 5 de dano a cada segundo por cada ponto acumulado de <color=highlight>Queimação</color>.",
 		zhCN = "每叠加一层<color=highlight>烧伤</color>， 每秒受到5点伤害。 "
@@ -6333,23 +6440,23 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		zhCN = "<color=highlight>秘法</color> <img=unit_icons:tag_arcane,icon_size/> 单位额外施加1层叠加状态。 "
 	},
 	stat_name_beast_spawn_habitat = {
-		de = "Bei Tötung: <color=highlight>Bestien</color> <img=unit_icons:tag_beast,icon_size/>-Einheiten erzeugen <color=BEAST1>Habitat</color>.",
+		de = "Bei Kill: <color=highlight>Bestien</color> <img=unit_icons:tag_beast,icon_size/>-Einheiten erzeugen <color=BEAST1>Habitat</color>.",
 		en = "При убийстве юниты <color=highlight>Зверя</color> <img=unit_icons:tag_beast,icon_size/> создают <color=BEAST1>Среду обитания</color>.",
 		es = "Al matar, las unidades <color=highlight>bestias</color> <img=unit_icons:tag_beast,icon_size/> generan <color=BEAST1>hábitat</color>.",
 		fr = "Lors d’une élimination, les unités de type <color=highlight>Bête</color> <img=unit_icons:tag_beast,icon_size/> font apparaître un <color=BEAST1>Habitat</color>.",
 		ja = "キル時、 <color=highlight>獣</color> <img=unit_icons:tag_beast,icon_size/>ユニットが<color=BEAST1>生息地</color>を出現させる。 ",
-		ko = "적 처치시l, <color=highlight>비스트</color> <img=unit_icons:tag_beast,icon_size/> 유닛이 <color=BEAST1>서식지</color>를 생성합니다.",
+		ko = "적 처치 시l, <color=highlight>비스트</color> <img=unit_icons:tag_beast,icon_size/> 유닛이 <color=BEAST1>서식지</color>를 생성합니다.",
 		pl = "Gdy jednostka typu <color=highlight>bestia</color> <img=unit_icons:tag_beast,icon_size/> ginie, tworzy ona <color=BEAST1>siedlisko</color>.",
 		ptBR = "Ao abater, as unidades do tipo <color=highlight>Besta</color> <img=unit_icons:tag_beast,icon_size/> geram <color=BEAST1>Habitat</color>.",
 		zhCN = "击杀时， <color=highlight>猛兽</color> <img=unit_icons:tag_beast,icon_size/> 单位会创造一片<color=BEAST1>栖息地</color>。 "
 	},
 	stat_name_slayer_reaper = {
-		de = "Bei jeder dritten Tötung: <color=highlight>Tyrannen</color> <img=unit_icons:tag_slayer,icon_size/>-Einheiten beschwören einen <shakeletters><color=highlight>Geist</color></shakeletters>.",
+		de = "Bei jedem dritten Kill: <color=highlight>Tyrannen</color> <img=unit_icons:tag_slayer,icon_size/>-Einheiten beschwören einen <shakeletters><color=highlight>Geist</color></shakeletters>.",
 		en = "За каждое третье убийство юниты <color=highlight>Палача</color> <img=unit_icons:tag_slayer,icon_size/> создают <shakeletters><color=highlight>Призрака</color></shakeletters>.",
 		es = "Con cada tercer asesinato, las unidades <color=highlight>asesinas</color> <img=unit_icons:tag_slayer,icon_size/> generan 1 <shakeletters><color=highlight>espectro</color></shakeletters>.",
 		fr = "Tous les trois ennemis tués, les unités de type <color=highlight>Exécuteur</color> <img=unit_icons:tag_slayer,icon_size/> invoquent un <shakeletters><color=highlight>Spectre</color></shakeletters>.",
 		ja = "3回目のキルごとに、 <color=highlight>惨殺者</color> <img=unit_icons:tag_slayer,icon_size/>ユニットが<shakeletters><color=highlight>亡霊</color></shakeletters>を1体出現させる。 ",
-		ko = "적을 세마리 처치할때마다, <color=highlight>슬레이어</color> <img=unit_icons:tag_slayer,icon_size/> 유닛이 <shakeletters><color=highlight>유령</color></shakeletters>을 소환합니다.",
+		ko = "적을 세 마리 처치할 때마다, <color=highlight>슬레이어</color> <img=unit_icons:tag_slayer,icon_size/> 유닛이 <shakeletters><color=highlight>망령</color></shakeletters>을 소환합니다.",
 		pl = "Co trzech zabitych wrogów jednostki typu <color=highlight>zabójca</color> <img=unit_icons:tag_slayer,icon_size/> przywołują <shakeletters><color=highlight>widmo</color></shakeletters>.",
 		ptBR = "A cada terceiro abate, as unidades do tipo <color=highlight>Carrasco</color> <img=unit_icons:tag_slayer,icon_size/> geram um <shakeletters><color=highlight>Espectro</color></shakeletters>.",
 		zhCN = "每击杀3个敌人， <color=highlight>屠杀者</color> <img=unit_icons:tag_slayer,icon_size/>会制造一个<shakeletters><color=highlight>幽魂</color></shakeletters>。 "
@@ -6360,7 +6467,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Al morir, las unidades aliadas generan 1 <shakeletters><color=highlight>espectro</color></shakeletters>.",
 		fr = "Lorsqu’elles meurent, les unités alliées invoquent un <shakeletters><color=highlight>Spectre</color></shakeletters>.",
 		ja = "死亡時、 味方ユニットが<shakeletters><color=highlight>亡霊</color></shakeletters>を1体召喚する。 ",
-		ko = "사망시, 아군 유닛들이 <shakeletters><color=highlight>유령</color></shakeletters>을 소환합니다.",
+		ko = "사망 시, 아군 유닛들이 <shakeletters><color=highlight>망령</color></shakeletters>을 소환합니다.",
 		pl = "Sojusznicze jednostki przywołują <shakeletters><color=highlight>widmo</color></shakeletters> gdy giną.",
 		ptBR = "Ao morrer, as unidades aliadas geram um <shakeletters><color=highlight>Espectro</color></shakeletters>.",
 		zhCN = "临死时， 友方单位会召唤一个<shakeletters><color=highlight>幽魂</color></shakeletters>。 "
@@ -6371,7 +6478,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Espectro",
 		fr = "Spectre",
 		ja = "亡霊",
-		ko = "유령",
+		ko = "망령",
 		pl = "Widmo",
 		ptBR = "Espectro",
 		zhCN = "幽魂"
@@ -6382,18 +6489,18 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Busca a los enemigos cercanos y los persigue. Antes de disiparse, inflige hasta un total de daño igual a los PS máximos de la unidad asesinada a lo largo de 3 ataques.",
 		fr = "Il traque les ennemis proches et les hante, infligeant des dégâts équivalents au max. de PV de l’unité tuée pendant 3 attaques avant de disparaître.",
 		ja = "近くの敵を探し出して憑依し、 3回の攻撃にわたり、 倒したユニットの最大HPを上限とした合計ダメージを与え、 その後消滅する。 ",
-		ko = "주변의 적을 추적해 빙의한뒤, 총 3번의 공격에 걸쳐 사망한 유닛의 최대 체력만큼의 대미지를 주고 사라집니다.",
+		ko = "주변의 적을 추적해 빙의한 뒤, 총 3번의 공격에 걸쳐 사망한 유닛의 최대 체력만큼의 대미지를 주고 사라집니다.",
 		pl = "Ściga i nawiedza pobliskich wrogów, zadając w 3 atakach obrażenia równe maksymalnemu zdrowiu zabitej jednostki, po czym znika.",
 		ptBR = "Persegue e assombra os inimigos nas proximidades, causando dano total de, até a saúde máxima da unidade abatida, ao longo de 3 ataques antes de desaparecer.",
 		zhCN = "幽魂会纠缠并侵扰附近的敌方单位， 在造成3次攻击后消散， 伤害总量不超过被击杀敌人的最大生命值。 "
 	},
 	stat_name_melee_kills_buzzsaw = {
-		de = "Bei jeder 5. Tötung erzeugen <color=highlight>Nahkampf</color> <img=unit_icons:tag_melee,icon_size/>-Einheiten eine <shakeletters><color=highlight>Knochen-Kreissäge</color></shakeletters>.",
+		de = "Bei jedem 5. Kill erzeugen <color=highlight>Nahkampf</color> <img=unit_icons:tag_melee,icon_size/>-Einheiten eine <shakeletters><color=highlight>Knochen-Kreissäge</color></shakeletters>.",
 		en = "За каждое 5-е убийство юниты <color=highlight>Ближнего боя</color> <img=unit_icons:tag_melee,icon_size/> создают <shakeletters><color=highlight>Костяную пилу</color></shakeletters>.",
 		es = "Con cada quinto asesinato, las unidades <color=highlight>cuerpo a cuerpo</color> <img=unit_icons:tag_melee,icon_size/> generan 1 <shakeletters><color=highlight>sierra circular de hueso</color></shakeletters>.",
 		fr = "Tous les cinq ennemis tués, les unités de type <color=highlight>Corps-à-corps</color> <img=unit_icons:tag_melee,icon_size/> invoquent une <shakeletters><color=highlight>Scie circulaire osseuse</color></shakeletters>.",
 		ja = "5回目のキルごとに、 <color=highlight>近接</color> <img=unit_icons:tag_melee,icon_size/>ユニットが<shakeletters><color=highlight>骨の丸ノコ</color></shakeletters>を1つ出現させる。 ",
-		ko = "적을 다섯마리 처치할때마다, <color=highlight>근접 공격</color> <img=unit_icons:tag_melee,icon_size/> 유닛들이 <shakeletters><color=highlight>뼈 원형 톱</color></shakeletters>을 소환합니다.",
+		ko = "적을 다섯 마리 처치할때마다, <color=highlight>근접 공격</color> <img=unit_icons:tag_melee,icon_size/> 유닛들이 <shakeletters><color=highlight>뼈 톱날</color></shakeletters>을 소환합니다.",
 		pl = "Co 5 zabitych wrogów jednostki <color=highlight>walki wręcz</color> <img=unit_icons:tag_melee,icon_size/> przywołują <shakeletters><color=highlight>kościaną piłę</color></shakeletters>.",
 		ptBR = "A cada quinto abate, as unidades <color=highlight>Corpo a Corpo</color> <img=unit_icons:tag_melee,icon_size/> geram uma <shakeletters><color=highlight>Serra de Ossos</color></shakeletters>.",
 		zhCN = "每击杀5个敌人， <color=highlight>近战</color> <img=unit_icons:tag_melee,icon_size/> 单位会制造一把<shakeletters><color=highlight>骨锯</color></shakeletters>。 "
@@ -6404,7 +6511,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Sierra circular de hueso",
 		fr = "Scie circulaire osseuse",
 		ja = "骨の丸ノコ",
-		ko = "뼈 원형 톱",
+		ko = "뼈 톱날",
 		pl = "Kościana piła",
 		ptBR = "Serra de Ossos",
 		zhCN = "骨锯"
@@ -6415,18 +6522,18 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Es un disco giratorio de <shakeletters>fragmentos de hueso dentados</shakeletters>. Rebota e inflige 10 de daño cuerpo a cuerpo <img=unit_icons:tag_melee,icon_size/> a los enemigos que golpea.",
 		fr = "Disque tournant composé d’<shakeletters>éclats d’os dentelés</shakeletters>. Rebondit dans une zone en infligeant 10 pts de dégâts de corps-à-corps <img=unit_icons:tag_melee,icon_size/> aux ennemis touchés.",
 		ja = "<shakeletters>ギザギザの骨の欠片</shakeletters>でできた、 回転する丸ノコ。 跳ね回り、 命中した敵に近接<img=unit_icons:tag_melee,icon_size/>ダメージを10与える。 ",
-		ko = "<shakeletters>삐죽삐죽 솟은 뼛조각이 붙은</shakeletters> 원형 모양 톱입니다. 주변에서 통통 튀면서, 부딪히는 적들에게 10 근접 <img=unit_icons:tag_melee,icon_size/> 대미지를 줍니다.",
+		ko = "<shakeletters>삐죽삐죽한 뼛조각이 붙은</shakeletters> 원형 톱입니다. 주변에서 통통 튀면서, 부딪히는 적들에게 10 근접 <img=unit_icons:tag_melee,icon_size/> 대미지를 줍니다.",
 		pl = "Wirujący dysk wykonany z <shakeletters>ostrych fragmentów kości</shakeletters>. Krąży po lokacji, zadając 10 obrażeń z walki wręcz <img=unit_icons:tag_melee,icon_size/> wrogom, których trafia.",
 		ptBR = "Disco giratório de <shakeletters>fragmentos de ossos irregulares</shakeletters>. Ricocheteia ao redor, causando 10 de dano Corpo a Corpo <img=unit_icons:tag_melee,icon_size/> para os inimigos que forem atingidos.",
 		zhCN = "由<shakeletters>尖锐白骨碎片</shakeletters>构成的旋转圆盘， 四处弹跳， 命中时对敌人造成10点近战 <img=unit_icons:tag_melee,icon_size/> 伤害。 "
 	},
 	stat_name_aoe_spawn_flaming_skull = {
-		de = "Bei jeder 3. Tötung erzeugen <color=highlight>Flächenangriff</color> <img=unit_icons:tag_aoe,icon_size/>-Einheiten einen <shakeletters><color=highlight>Flammenden Schädel</color></shakeletters>.",
+		de = "Bei jedem 3. Kill erzeugen <color=highlight>Flächenangriff</color> <img=unit_icons:tag_aoe,icon_size/>-Einheiten einen <shakeletters><color=highlight>Flammenden Schädel</color></shakeletters>.",
 		en = "За каждое 3-е убийство юниты <color=highlight>по площади</color> <img=unit_icons:tag_aoe,icon_size/> создают <shakeletters><color=highlight>Пылающий череп</color></shakeletters>.",
 		es = "Con cada tercer asesinato, las unidades con <color=highlight>área de efecto</color> <img=unit_icons:tag_aoe,icon_size/> generan una <shakeletters><color=highlight>calavera llameante</color></shakeletters>.",
 		fr = "Tous les trois ennemis tués, les unités de type <color=highlight>Zone d’effet</color> <img=unit_icons:tag_aoe,icon_size/> invoquent un <shakeletters><color=highlight>Crâne enflammé</color></shakeletters>.",
 		ja = "3回目のキルごとに、 <color=highlight>範囲攻撃</color> <img=unit_icons:tag_aoe,icon_size/>ユニットが<shakeletters><color=highlight>燃え盛るドクロ</color></shakeletters>を1つ出現させる。 ",
-		ko = "적을 세마리 처치할때마다, <color=highlight>범위 공격</color> <img=unit_icons:tag_aoe,icon_size/> 유닛이 <shakeletters><color=highlight>불타는 해골</color></shakeletters>을 소환합니다.",
+		ko = "적을 세 마리 처치할 때마다, <color=highlight>범위 공격</color> <img=unit_icons:tag_aoe,icon_size/> 유닛이 <shakeletters><color=highlight>불타는 해골</color></shakeletters>을 소환합니다.",
 		pl = "Co 3 zabitych wrogów jednostki <color=highlight>obrażeń obszarowych</color> <img=unit_icons:tag_aoe,icon_size/> przywołują <shakeletters><color=highlight>płonącą czachę</color></shakeletters>.",
 		ptBR = "A cada terceiro abate, as unidades com <color=highlight>Área de Efeito</color> <img=unit_icons:tag_aoe,icon_size/> geram um <shakeletters><color=highlight>Crânio Flamejante</color></shakeletters>.",
 		zhCN = "每击杀3个敌人， <color=highlight>范围攻击</color> <img=unit_icons:tag_aoe,icon_size/> 单位会制造一颗<shakeletters><color=highlight>烈焰颅骨</color></shakeletters>。 "
@@ -6459,7 +6566,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Al morir, las unidades <color=highlight>a distancia</color> <img=unit_icons:tag_ranged,icon_size/> generan una <shakeletters><color=highlight>lluvia de flechas</color></shakeletters>. Este efecto se puede activar una vez cada 10 segundos.",
 		fr = "Lorsqu’elles meurent, les unités de type <color=highlight>À distance</color> <img=unit_icons:tag_ranged,icon_size/> invoquent une <shakeletters><color=highlight>Pluie de flèches</color></shakeletters>. Cet effet ne peut se produire qu’une fois toutes les 10 secondes.",
 		ja = "死亡時、 <color=highlight>遠隔</color> <img=unit_icons:tag_ranged,icon_size/>ユニットが<shakeletters><color=highlight>矢の雨</color></shakeletters>を発生させる。 効果は10秒に1回発生する。 ",
-		ko = "사망시, <color=highlight>원거리 공격</color> <img=unit_icons:tag_ranged,icon_size/> 유닛이 <shakeletters><color=highlight>화살비</color></shakeletters>를 소환합니다. 이 효과는 10초당 1회 발동합니다.",
+		ko = "사망 시, <color=highlight>원거리 공격</color> <img=unit_icons:tag_ranged,icon_size/> 유닛이 <shakeletters><color=highlight>화살비</color></shakeletters>를 소환합니다. 이 효과는 10초당 1회 발동합니다.",
 		pl = "Gdy jednostki <color=highlight>dystansowe</color> <img=unit_icons:tag_ranged,icon_size/> giną, przywołują <shakeletters><color=highlight>nawałnicę strzał</color></shakeletters>. Efekt ten może się aktywować raz na 10 sekund.",
 		ptBR = "Ao morrerem, as unidades <color=highlight>À Distância</color> <img=unit_icons:tag_ranged,icon_size/> geram uma <shakeletters><color=highlight>Chuva de Flechas</color></shakeletters>. Este efeito poderá ativar uma vez a cada 10 segundos.",
 		zhCN = "死亡时， <color=highlight>远程</color> <img=unit_icons:tag_ranged,icon_size/>单位会发射一场<shakeletters><color=highlight>箭雨</color></shakeletters>。 该效果每10秒触发一次。 "
@@ -6509,29 +6616,29 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		zhCN = "元素生物"
 	},
 	stat_description_elementals = {
-		de = "Herbeigerufene Kreaturen, die Magie <img=unit_icons:tag_magic,icon_size/>-Schaden verursachen und Stapel <color=highlight>Verbrennung</color> <img=stack_icons:burn,icon_size/>, <color=cold>Verkühlt</color> <img=stack_icons:chilled,icon_size/> oder <color=plague>Seuche</color> <img=stack_icons:plague,icon_size/> zufügen.",
+		de = "Herbeigerufene Kreaturen, die Magie <img=unit_icons:tag_magic,icon_size/>-Schaden verursachen und Stapel <color=highlight>Verbrennung</color> <img=stack_icons:burn,icon_size/>, <color=cold>Verkühlt</color> <img=stack_icons:chilled,icon_size/> oder or<color=plague>Seuche</color> <img=stack_icons:plague,icon_size/> zufügen.",
 		en = "Призванные существа, наносящие магический урон <img=unit_icons:tag_magic,icon_size/> и накладывающие <color=highlight>Горение</color> <img=stack_icons:burn,icon_size/>, <color=cold>Озноб</color> <img=stack_icons:chilled,icon_size/> или <color=plague>Чуму</color> <img=stack_icons:plague,icon_size/>.",
 		es = "Criaturas invocadas que infligen daño mágico <img=unit_icons:tag_magic,icon_size/> y acumulaciones de <color=highlight>quemadura</color> <img=stack_icons:burn,icon_size/>, <color=cold>enfriamiento</color> <img=stack_icons:chilled,icon_size/> o <color=plague>plaga</color> <img=stack_icons:plague,icon_size/>.",
 		fr = "Créatures conjurées infligeant des dégâts de Magie <img=unit_icons:tag_magic,icon_size/> ainsi que des cumuls de <color=highlight>Brûlure</color> <img=stack_icons:burn,icon_size/>, <color=cold>Engourdissement</color> <img=stack_icons:chilled,icon_size/>, ou <color=plague>Peste</color> <img=stack_icons:plague,icon_size/>.",
 		ja = "魔法<img=unit_icons:tag_magic,icon_size/>ダメージに加え、 <color=highlight>火傷</color> <img=stack_icons:burn,icon_size/>、 <color=cold>冷気</color> <img=stack_icons:chilled,icon_size/>、 <color=plague>疫病</color> <img=stack_icons:plague,icon_size/>のうちのどれかのスタックを与える生き物。 ",
-		ko = "마법 <img=unit_icons:tag_magic,icon_size/> 대미지와 <color=highlight>화상</color> <img=stack_icons:burn,icon_size/>, <color=cold>냉기</color> <img=stack_icons:chilled,icon_size/> 또는 <color=plague>전염병</color> <img=stack_icons:plague,icon_size/> 스택을 누적시키는 소환수입니다.",
+		ko = "마법 <img=unit_icons:tag_magic,icon_size/> 대미지와 <color=highlight>화상</color> <img=stack_icons:burn,icon_size/>, <color=cold>냉기</color> <img=stack_icons:chilled,icon_size/> 또는 <color=plague>전염병</color> <img=stack_icons:plague,icon_size/> 스택을 부여하는 소환수입니다.",
 		pl = "Przyzywane istoty zadające magiczne obrażenia <img=unit_icons:tag_magic,icon_size/> i punkty efektu <color=highlight>oparzenie</color> <img=stack_icons:burn,icon_size/>, <color=cold>wychłodzenie</color> <img=stack_icons:chilled,icon_size/>, lub <color=plague>zaraza</color> <img=stack_icons:plague,icon_size/>.",
 		ptBR = "São criaturas conjuradas que causam dano Mágico <img=unit_icons:tag_magic,icon_size/> e pontos acumulativos de <color=highlight>Queimação</color> <img=stack_icons:burn,icon_size/>, <color=cold>Refrigerado</color> <img=stack_icons:chilled,icon_size/> ou <color=plague>Peste</color> <img=stack_icons:plague,icon_size/>.",
 		zhCN = "魔法生物， 造成魔法 <img=unit_icons:tag_magic,icon_size/> 伤害， 并施加<color=highlight>烧伤</color> <img=stack_icons:burn,icon_size/>、 <color=cold>寒气</color> <img=stack_icons:chilled,icon_size/>或<color=plague>瘟疫</color> <img=stack_icons:plague,icon_size/> 效果。 "
 	},
 	stat_name_performance_enabled = {
-		de = "Ensemble <img=unit_icons:tag_troupe,icon_size/>-Einheiten erhalten für jeden Krit. <img=damage_icon:icon_crit,icon_size/>, jedes Ausweichen <img=damage_icon:icon_dodge,icon_size/> und jede <color=highlight>Tötung</color> einen Stapel <color=TROUPE1>Darbietung</color> <img=stack_icons:performance,icon_size/>.",
+		de = "Ensemble <img=unit_icons:tag_troupe,icon_size/>-Einheiten erhalten bei jedem Krit. <img=damage_icon:icon_crit,icon_size/>, Ausweichen <img=damage_icon:icon_dodge,icon_size/> und <color=highlight>Kill</color> einen Stapel <color=TROUPE1>Performance</color> <img=stack_icons:performance,icon_size/>.",
 		en = "Юниты <img=unit_icons:tag_troupe,icon_size/> Труппы получают один эффект <color=TROUPE1>Выступления</color> <img=stack_icons:performance,icon_size/> за каждый крит <img=damage_icon:icon_crit,icon_size/>, уклонение <img=damage_icon:icon_dodge,icon_size/> и <color=highlight>убийство</color>.",
 		es = "Las unidades de tropa <img=unit_icons:tag_troupe,icon_size/> obtienen una acumulación de <color=TROUPE1>rendimiento</color> <img=stack_icons:performance,icon_size/> por cada crítico <img=damage_icon:icon_crit,icon_size/>, esquiva <img=damage_icon:icon_dodge,icon_size/> y <color=highlight>asesinato</color>.",
 		fr = "Les unités de type Piétaille <img=unit_icons:tag_troupe,icon_size/> gagnent un cumul de <color=TROUPE1>Performance</color> <img=stack_icons:performance,icon_size/> à chaque coup critique <img=damage_icon:icon_crit,icon_size/>, esquive <img=damage_icon:icon_dodge,icon_size/> et <color=highlight>élimination</color>.",
 		ja = "劇団員<img=unit_icons:tag_troupe,icon_size/>ユニットはクリティカル<img=damage_icon:icon_crit,icon_size/>、 回避<img=damage_icon:icon_dodge,icon_size/>、 <color=highlight>キル</color>ごとに<color=TROUPE1>演奏</color> <img=stack_icons:performance,icon_size/>を1スタック獲得する。 ",
-		ko = "극단 <img=unit_icons:tag_troupe,icon_size/> 유닛은 치명타 <img=damage_icon:icon_crit,icon_size/> , 회피 <img=damage_icon:icon_dodge,icon_size/> , <color=highlight>처치</color> 시마다 <color=TROUPE1>퍼포먼스</color> <img=stack_icons:performance,icon_size/> 중첩을 얻습니다.",
+		ko = "트룹 <img=unit_icons:tag_troupe,icon_size/> 유닛은 치명타 <img=damage_icon:icon_crit,icon_size/> , 회피 <img=damage_icon:icon_dodge,icon_size/> , <color=highlight>처치</color> 시마다 <color=TROUPE1>퍼포먼스</color> <img=stack_icons:performance,icon_size/> 중첩을 얻습니다.",
 		pl = "Jednostki trupy <img=unit_icons:tag_troupe,icon_size/> zyskują punkt efektu  <color=TROUPE1>występ</color> <img=stack_icons:performance,icon_size/> za każdy cios kryt. <img=damage_icon:icon_crit,icon_size/>, unik <img=damage_icon:icon_dodge,icon_size/> i <color=highlight>zabicie</color>.",
 		ptBR = "As unidades de Trupe <img=unit_icons:tag_troupe,icon_size/> ganham um ponto de acúmulo de <color=TROUPE1>Performance</color> <img=stack_icons:performance,icon_size/> para cada crítico <img=damage_icon:icon_crit,icon_size/>, esquiva <img=damage_icon:icon_dodge,icon_size/> e <color=highlight>abate</color>. ",
 		zhCN = "剧团 <img=unit_icons:tag_troupe,icon_size/> 单位在每次暴击 <img=damage_icon:icon_crit,icon_size/>、 闪避 <img=damage_icon:icon_dodge,icon_size/> 和 <color=highlight>击杀</color> 时， 叠加1层 <color=TROUPE1>演出</color> <img=stack_icons:performance,icon_size/>状态。 "
 	},
 	stat_name_performance = {
-		de = "Darbietung <img=stack_icons:performance,icon_size/>",
+		de = "Performance <img=stack_icons:performance,icon_size/>",
 		en = "Выступление <img=stack_icons:performance,icon_size/>",
 		es = "Rendimiento <img=stack_icons:performance,icon_size/>",
 		fr = "Performance <img=stack_icons:performance,icon_size/>",
@@ -6542,7 +6649,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		zhCN = "演出 <img=stack_icons:performance,icon_size/>"
 	},
 	stat_description_performance = {
-		de = "Bei 20 Stapeln <color=TROUPE1>Darbietung</color> <img=stack_icons:performance,icon_size/> wird ein <color=highlight>Crescendo</color> ausgelöst. Die Einheit entfesselt Musiknoten, die umherspringen und Gegnern in der Nähe Schaden zufügen.",
+		de = "Bei 20 Stapeln <color=TROUPE1>Performance</color> <img=stack_icons:performance,icon_size/> wird ein <color=highlight>Crescendo</color> ausgelöst. Die Einheit entfesselt Musiknoten, die umherspringen und Gegnern in der Nähe Schaden zufügen.",
 		en = "При накоплении 20 эффектов <color=TROUPE1>Выступления</color> <img=stack_icons:performance,icon_size/> срабатывает <color=highlight>Крещендо</color>. Юнит выпускает музыкальные ноты, которые отскакивают вокруг и наносят урон ближайшим врагам.",
 		es = "Al alcanzar 20 acumulaciones de <color=TROUPE1>rendimiento</color> <img=stack_icons:performance,icon_size/>, se activa un <color=highlight>crescendo</color>. La unidad lanza notas musicales que rebotan e infligen daño a los enemigos cercanos.",
 		fr = "Atteindre 20 cumuls de <color=TROUPE1>Performance</color> <img=stack_icons:performance,icon_size/> déclenche un <color=highlight>Crescendo</color>. L’unité libère alors des notes de musique qui ricochent et infligent des dégâts aux ennemis proches.",
@@ -6602,18 +6709,18 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Desenfreno <img=stack_icons:rampage,icon_size/>",
 		fr = "Folie furieuse <img=stack_icons:rampage,icon_size/>",
 		ja = "暴走<img=stack_icons:rampage,icon_size/>",
-		ko = "광란<img=stack_icons:rampage,icon_size/>",
+		ko = "광폭<img=stack_icons:rampage,icon_size/>",
 		pl = "Szał <img=stack_icons:rampage,icon_size/>",
 		ptBR = "Fúria <img=stack_icons:rampage,icon_size/>",
 		zhCN = "狂暴<img=stack_icons:rampage,icon_size/>"
 	},
 	stat_description_rampage = {
-		de = "Einheit erhält pro Tötung 2 % mehr Schaden. Bei einer Tötung erleidet sie pro Stapel von Wüten <img=stack_icons:rampage,icon_size/> 0,5 % ihrer maximalen Gesundheit als Schaden (durch Rüstung vermindert).",
+		de = "Einheit erhält pro Kill 2 % mehr Schaden. Beim Töten erleidet sie pro Stapel von Wüten <img=stack_icons:rampage,icon_size/> 0,5 % ihrer maximalen Gesundheit als Schaden (durch Rüstung minimiert).",
 		en = "Юнит получает 2% урона за каждое убийство. При убийстве он получает урон, равный 0,5% от максимального здоровья за каждый эффект Неистовства <img=stack_icons:rampage,icon_size/> (уменьшается бронёй).",
 		es = "La unidad obtiene un 2 % de daño por asesinato. Al matar, la unidad sufre daño igual al 0,5 % de su salud máxima (mitigada por la armadura) por cada acumulación de desenfreno <img=stack_icons:rampage,icon_size/>.",
 		fr = "L’unité gagne 2 % de dégâts par ennemi tué. À chaque élimination, elle subit des dégâts équivalents à 0,5 % de ses PV max. (atténués par l’armure) par cumul de Folie furieuse <img=stack_icons:rampage,icon_size/>.",
 		ja = "敵を倒すたびにダメージが2%増加する。 キル時、 暴走<img=stack_icons:rampage,icon_size/>のスタックごとに最大HPの0.5%に等しいダメージ（アーマーで軽減される）を受ける。 ",
-		ko = "유닛이 적을 처치할 때마다 공격력이 2% 증가합니다. 적 처치 시 광란<img=stack_icons:rampage,icon_size/> 스택 1개당 최대 체력의 0.5%에 해당하는 피해를 받습니다 (방어력으로 경감 가능).",
+		ko = "유닛이 적을 처치할 때마다 공격력이 2% 증가합니다. 적 처치 시 광폭<img=stack_icons:rampage,icon_size/> 스택 1개당 최대 체력의 0.5%에 해당하는 대미지를 받습니다 (방어력으로 경감 가능).",
 		pl = "Jednostka zyskuje 2% obrażeń za każde zabicie. Przy zabiciu otrzymuje obrażenia równe 0,5% maksymalnego zdrowia (redukowane przez pancerz) za każdy punkt efektu szał <img=stack_icons:rampage,icon_size/>.",
 		ptBR = "A unidade ganha 2% de dano por abate. Em cada abate, a unidade recebe dano igual a 0.5% da saúde máxima (atenuada pela armadura) por cada acúmulo de Fúria <img=stack_icons:rampage,icon_size/>.",
 		zhCN = "每次击杀时， 单位提升2%伤害。 击杀时， 每层狂暴 <img=stack_icons:rampage,icon_size/> 状态会对单位造成其最大生命值0.5%的伤害（可被护甲减免）。 "
@@ -6745,7 +6852,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "La unidad sufre una cantidad de daño igual a un 0,25 % de su <color=highlight>salud máxima</color> por cada acumulación de <color=plague>plaga</color> por tick. En el tick, la <color=plague>plaga</color> se contagia a dos unidades cercanas.",
 		fr = "L’unité subit des dégâts équivalents à 0,25 % de ses <color=highlight>PV max</color> pour chaque cumul de <color=plague>Peste</color> par tick. À chaque tick, la <color=plague>Peste</color> se propage à deux unités proches.",
 		ja = "発動するたび、 <color=plague>疫病</color>のスタックごとにユニットが<color=highlight>最大HP</color>の0.25%に等しいダメージを受ける。 発動時、 <color=plague>疫病</color>が近くの2体のユニットに蔓延する。 ",
-		ko = "<color=plague>전염병</color> 스택 1개당 틱마다 <color=highlight>최대 체력</color>의 0.25%에 해당하는 대미지를 입습니다. 틱 발동시, <color=plague>전염병</color>은 근처의 2개 유닛에게 전염됩니다.",
+		ko = "<color=plague>전염병</color> 스택 1개당 틱마다 <color=highlight>최대 체력</color>의 0.25%에 해당하는 대미지를 입습니다. 틱 발동 시, <color=plague>전염병</color>은 근처의 2개 유닛에게 전염됩니다.",
 		pl = "Co określoną ilość czasu jednostka otrzymuje obrażenia równe 0,25% <color=highlight>maks. zdrowia</color> za każdy punkt efektu <color=plague>zaraza</color>. Gdy to się dzieje, <color=plague>Zaraza</color> przenosi się na dwie kolejne pobliskie jednostki.",
 		ptBR = "As unidades recebem dano igual a 0.25% da <color=highlight>saúde máxima</color> por cada ponto acumulado de <color=plague>Peste</color> por cada tique. A cada tique, a <color=plague>Peste</color> é propagada para duas unidades nas proximidades.",
 		zhCN = "每次结算时， 每层<color=plague>瘟疫</color>会对单位造成等同于其最大生命值0.25%的伤害。 每次结算时， <color=plague>瘟疫</color>会传染给附近的两个单位。 "
@@ -6767,7 +6874,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Disminuye en un 2 % la frecuencia de ataque y en un 5 % la velocidad de movimiento por cada acumulación de <color=cold>enfriamiento</color>. 20 acumulaciones de <color=cold>enfriamiento</color> se convierten en 1 acumulación de <color=cold>congelación</color> <img=stack_icons:frozen,icon_size/>.",
 		fr = "Diminue la vitesse d’attaque de 2 % et la vitesse de déplacement de 5 % par cumul d’<color=cold>Engourdissement</color>. 20 cumuls d’<color=cold>Engourdissement</color> sont convertis en un cumul de <color=cold>Gel</color> <img=stack_icons:frozen,icon_size/>.",
 		ja = "<color=cold>冷気</color>のスタックごとに攻撃速度が2%、 移動速度が5%減少する。 <color=cold>冷気</color>が20スタックに達すると、 <color=cold>凍結</color> <img=stack_icons:frozen,icon_size/>1スタックに変換される。 ",
-		ko = "<color=cold>냉기</color> 스택 1개당 이동속도 5%, 공격속도 2%가 감소합니다. <color=cold>냉기</color> 스택이 20개 쌓일때마다 <color=cold>빙결</color> <img=stack_icons:frozen,icon_size/> 스택 1개로 전환됩니다.",
+		ko = "<color=cold>냉기</color> 스택 1개당 이동속도 5%, 공격속도 2%가 감소합니다. <color=cold>냉기</color> 스택이 20개 쌓일 때마다 <color=cold>빙결</color> <img=stack_icons:frenzy,icon_size/> 스택 1개로 전환됩니다.",
 		pl = "Zmniejsza prędkość ataku o 2%, a prędkość poruszania się o 5% za każdy punkt <color=cold>wychłodzenia</color>. 20 punktów <color=cold>wychłodzenia</color> zamienia się w 1 punkt <color=cold>zamarznięcia</color> <img=stack_icons:frozen,icon_size/>.",
 		ptBR = "Reduz a frequência de ataque em 2% e a velocidade de movimento em 5% por cada ponto acumulado de <color=cold>Refrigerado</color>. 20 pontos acumulados de <color=cold>Refrigerado</color> são convertidos para um ponto acumulado de <color=cold>Congelado</color> <img=stack_icons:frozen,icon_size/>",
 		zhCN = "每叠加一层<color=cold>寒气</color>， 攻击速度降低2%， 移动速度降低5%。 20层<color=cold>寒气</color>会转化为1层<color=cold>霜冻</color> <img=stack_icons:frozen,icon_size/>。 "
@@ -6778,7 +6885,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Congelación <img=stack_icons:frozen,icon_size/>",
 		fr = "Gel <img=stack_icons:frozen,icon_size/>",
 		ja = "凍結<img=stack_icons:frozen,icon_size/>",
-		ko = "빙결 <img=stack_icons:frozen,icon_size/>",
+		ko = "빙결 <img=stack_icons:frenzy,icon_size/>",
 		pl = "Zamarznięcie <img=stack_icons:frozen,icon_size/>",
 		ptBR = "Congelado <img=stack_icons:frozen,icon_size/>",
 		zhCN = "霜冻 <img=stack_icons:frozen,icon_size/>"
@@ -6998,7 +7105,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Al morir, la unidad aliada más cercana tiene un 50 % de probabilidad de obtener una acumulación de <color=highlight>invulnerabilidad</color> <img=stack_icons:invulnerability,icon_size/>.",
 		fr = "Lorsqu’une de vos unités meurt, l’unité alliée la plus proche a 50 % de probabilité d’obtenir un cumul d’<color=highlight>Invulnérabilité</color> <img=stack_icons:invulnerability,icon_size/>.",
 		ja = "死亡時、 最も近くの味方ユニットが50%の確率で<color=highlight>無敵</color> <img=stack_icons:invulnerability,icon_size/>を1スタック獲得する。 ",
-		ko = "사망시, 가장 가까이에 위치한 아군 유닛이 50% 확률로 <color=highlight>무적</color> <img=stack_icons:invulnerability,icon_size/> 스택 1개를 획득합니다.",
+		ko = "사망 시, 가장 가까이에 위치한 아군 유닛이 50% 확률로 <color=highlight>무적</color> <img=stack_icons:invulnerability,icon_size/> 스택 1개를 획득합니다.",
 		pl = "Gdy jednostka ginie, najbliższa jednostka sojusznicza ma 50% szans na otrzymanie 1 pkt efektu <color=highlight>niewrażliwość</color> <img=stack_icons:invulnerability,icon_size/>",
 		ptBR = "Na morte, a unidade aliada mais próxima terá 50% de chance de ganhar um ponto de acúmulo de <color=highlight>Invulnerabilidade</color> <img=stack_icons:invulnerability,icon_size/>",
 		zhCN = "死亡时， 最近的友方单位有50%几率叠加1层<color=highlight>无敌</color> <img=stack_icons:invulnerability,icon_size/> 状态。 "
@@ -7009,7 +7116,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Al morir un enemigo, la mitad de las acumulaciones de <color=highlight>arraigo</color> <img=stack_icons:rooted,icon_size/> se transfieren al enemigo más cercano.",
 		fr = "Lorsqu’une unité ennemie meurt, la moitié des cumuls d’<color=highlight>Immobilisation</color> <img=stack_icons:rooted,icon_size/> sont transférés à l’unité ennemie la plus proche.",
 		ja = "敵の死亡時、 <color=highlight>拘束</color> <img=stack_icons:rooted,icon_size/>のスタックの半分を最も近くの敵ユニットに移す。 ",
-		ko = "적 유닛이 사망시, 가장 가까이에 있는 적에게 <color=highlight>속박</color> <img=stack_icons:rooted,icon_size/> 스택 절반이 전이됩니다.",
+		ko = "적 유닛이 사망 시, 가장 가까이에 있는 적에게 <color=highlight>속박</color> <img=stack_icons:rooted,icon_size/> 스택 절반이 전이됩니다.",
 		pl = "Gdy wróg ginie, połowa jego punktów efektu <color=highlight>zakorzenienie</color> <img=stack_icons:rooted,icon_size/> przechodzi na najbliższą inną wrogą jednostkę.",
 		ptBR = "Na morte, a metade dos pontos acumulados de <color=highlight>Enraizado</color> <img=stack_icons:rooted,icon_size/> serão transferidos para a unidade inimiga mais próxima.",
 		zhCN = "敌方死亡时， <color=highlight>定身</color> <img=stack_icons:rooted,icon_size/> 叠加层数的一半将转移到最近的敌方单位身上。 "
@@ -7020,7 +7127,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Al morir un enemigo, la mitad de las acumulaciones de <color=highlight>quemadura</color> <img=stack_icons:burn,icon_size/> se transfieren al enemigo más cercano.",
 		fr = "Lorsqu’une unité ennemie meurt, la moitié des cumuls de <color=highlight>Brûlure</color> <img=stack_icons:burn,icon_size/> sont transférés à l’unité ennemie la plus proche.",
 		ja = "敵の死亡時、 <color=highlight>火傷</color> <img=stack_icons:burn,icon_size/>のスタックの半分を最も近くの敵ユニットに移す。 ",
-		ko = "적 유닛이 사망시, 가장 가까이에 있는 적에게 <color=highlight>화상</color> <img=stack_icons:burn,icon_size/> 스택 절반이 전이됩니다.",
+		ko = "적 유닛이 사망 시, 가장 가까이에 있는 적에게 <color=highlight>화상</color> <img=stack_icons:burn,icon_size/> 스택 절반이 전이됩니다.",
 		pl = "Gdy wróg ginie, połowa jego punktów efektu <color=highlight>oparzenie</color> <img=stack_icons:burn,icon_size/> przechodzi na najbliższą inną wrogą jednostkę.",
 		ptBR = "Na morte, a metade dos pontos acumulados de <color=highlight>Queimação</color> <img=stack_icons:burn,icon_size/> serão transferidos para a unidade inimiga mais próxima.",
 		zhCN = "敌方死亡时， <color=highlight>烧伤</color> <img=stack_icons:burn,icon_size/> 叠加层数的一半将转移到最近的敌方单位身上。 "
@@ -7058,13 +7165,35 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		ptBR = "Quando uma unidade fosse ser morta por um ataque, o ataque agora realizará uma <color=highlight>esquiva</color> <img=damage_icon:icon_dodge,icon_size/> e a unidade irá curar em 25% de sua saúde máxima, além de ganhar 5 acúmulos de <color=highlight>Fracote</color> <img=stack_icons:feeble,icon_size/>. Limite de uma vez por cada vida da unidade.",
 		zhCN = "当单位遭到致命一击时， 该攻击将被<color=highlight>闪避</color> <img=damage_icon:icon_dodge,icon_size/>， 且该单位恢复其最大生命值的25%， 并叠加5层<color=highlight>虚弱</color> <img=stack_icons:feeble,icon_size/>状态 单位每条生命中最多触发1次。 "
 	},
+	stat_name_dodging_killing_blow_weakens_attacker = {
+		de = "Wenn eine Einheit einem tödlichen Schlag <color=highlight>ausweicht</color> <img=damage_icon:icon_dodge,icon_size/>, erleidet der Angreifer 3 Stapel <color=highlight>Furcht</color> <img=stack_icons:fear,icon_size/> und <color=highlight>Schwäche</color> <img=stack_icons:feeble,icon_size/>.",
+		en = "Смертельный удар, которого удалось избежать, ослабляет атакующего",
+		es = "Si una unidad <color=highlight>esquiva</color> <img=damage_icon:icon_dodge,icon_size/> un golpe mortal, el atacante sufre 3 acumulaciones de <color=highlight>Miedo</color> <img=stack_icons:fear,icon_size/> y <color=highlight>debilidad</color> <img=stack_icons:feeble,icon_size/>.",
+		fr = "Si une unité <color=highlight>esquive</color> <img=damage_icon:icon_dodge,icon_size/> un coup fatal, l’attaquant subit 3 cumuls de <color=highlight>Frayeur</color> <img=stack_icons:fear,icon_size/> et de <color=highlight>Faiblesse</color> <img=stack_icons:feeble,icon_size/>.",
+		ja = "ユニットが致命打を<color=highlight>回避</color> <img=damage_icon:icon_dodge,icon_size/>した場合、 攻撃者は<color=highlight>恐怖</color> <img=stack_icons:fear,icon_size/>と<color=highlight>非力</color> <img=stack_icons:feeble,icon_size/>を3スタック受ける。 ",
+		ko = "유닛이 치명타를 <color=highlight>회피</color> <img=damage_icon:icon_dodge,icon_size/>하면, 공격자는 <color=highlight>공포</color> <img=stack_icons:fear,icon_size/> 및 <color=highlight>취약</color> <img=stack_icons:feeble,icon_size/> 중첩 3개를 받습니다.",
+		pl = "Jeśli jednostka <color=highlight>unika</color> <img=damage_icon:icon_dodge,icon_size/> śmiertelnego ciosu, atakujący otrzymuje 3 pkt <color=highlight>Strachu</color> <img=stack_icons:fear,icon_size/> oraz <color=highlight>bezsilności</color> <img=stack_icons:feeble,icon_size/>.",
+		ptBR = "Se uma unidade <color=highlight>esquiva</color> <img=damage_icon:icon_dodge,icon_size/> um golpe fatal, o atacante sofre 3 acúmulos de <color=highlight>Amedrontado</color> <img=stack_icons:fear,icon_size/> e <color=highlight>Fracote</color> <img=stack_icons:feeble,icon_size/>.",
+		zhCN = "如果单位<color=highlight>闪避</color> <img=damage_icon:icon_dodge,icon_size/>了致命一击， 攻击者将承受3层<color=highlight>恐惧</color> <img=stack_icons:fear,icon_size/>和<color=highlight>虚弱</color> <img=stack_icons:feeble,icon_size/>。 "
+	},
+	stat_name_bonus_evasion_if_low_health = {
+		de = "Der Ausweichwert <img=damage_icon:icon_dodge,icon_size/> der Einheit steigt mit fehlendem Leben (bis zu +50 %)",
+		en = "Дополнительное уклонение при низком здоровье",
+		es = "La Evasión <img=damage_icon:icon_dodge,icon_size/> de la unidad aumenta cuando le falta salud (hasta +50 %).",
+		fr = "L’Évasion <img=damage_icon:icon_dodge,icon_size/> de l’unité augmente proportionnellement à ses PV manquants (jusqu’à +50 %).",
+		ja = "ユニットの回避性能<img=damage_icon:icon_dodge,icon_size/>が、 失ったHPに応じて増加する（最大+50%）",
+		ko = "잃어버린 체력에 따라 유닛의 회피 성능 <img=damage_icon:icon_dodge,icon_size/>이 증가합니다. (최대 +50%)",
+		pl = "Ewazja <img=damage_icon:icon_dodge,icon_size/> jednostki rośnie wraz z utratą zdrowia (do +50%)",
+		ptBR = "A Evasão <img=damage_icon:icon_dodge,icon_size/> da unidade aumenta com a saúde em falta (até +50%)",
+		zhCN = "单位闪避值 <img=damage_icon:icon_dodge,icon_size/> 随生命值降低而提高（最高+50%）"
+	},
 	stat_name_siege_deal_brittle = {
 		de = "Bei Treffern fügen Einheiten mit <color=highlight>Belagerung</color> <img=unit_icons:tag_siege,icon_size/> einen Stapel <color=highlight>Brüchig</color> <img=stack_icons:brittle,icon_size/> zu",
 		en = "При попадании юниты класса <color=highlight>Осадный</color> <img=unit_icons:tag_siege,icon_size/> накладывают один эффект <color=highlight>Хрупкости</color> <img=stack_icons:brittle,icon_size/>",
 		es = "Al golpear, las unidades <color=highlight>asaltantes</color> <img=unit_icons:tag_siege,icon_size/> infligen una acumulación de <color=highlight>fragilidad</color> <img=stack_icons:brittle,icon_size/>.",
 		fr = "Lorsqu’elles touchent un ennemi, les unités de <color=highlight>Siège</color> <img=unit_icons:tag_siege,icon_size/> infligent un cumul de <color=highlight>Fragilité</color> <img=stack_icons:brittle,icon_size/>.",
 		ja = "命中時、 <color=highlight>包囲</color> <img=unit_icons:tag_siege,icon_size/>ユニットが<color=highlight>脆弱</color> <img=stack_icons:brittle,icon_size/>を1スタック与える。 ",
-		ko = "공격시, <color=highlight>포위</color> <img=unit_icons:tag_siege,icon_size/> 유닛들은 <color=highlight>불안정</color> <img=stack_icons:brittle,icon_size/> 스택 1개를 적용합니다.",
+		ko = "공격 시, <color=highlight>시즈</color> <img=unit_icons:tag_siege,icon_size/> 유닛들은 <color=highlight>불안정</color> <img=stack_icons:brittle,icon_size/> 스택 1개를 적용합니다.",
 		pl = "Przy trafieniu jednostki typu <color=highlight>oblężenie</color> <img=unit_icons:tag_siege,icon_size/> zadają jeden pkt efektu <color=highlight>osłabienie</color> <img=stack_icons:brittle,icon_size/>",
 		ptBR = "Ao acertar, as unidades de <color=highlight>Cerco</color> <img=unit_icons:tag_siege,icon_size/> causarão um ponto de acúmulo de <color=highlight>Frágil</color> <img=stack_icons:brittle,icon_size/>",
 		zhCN = "命中时， <color=highlight>围攻</color> <img=unit_icons:tag_siege,icon_size/> 单位施加1层<color=highlight>脆弱</color> <img=stack_icons:brittle,icon_size/> 状态。 "
@@ -7141,7 +7270,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Infliges un 50 % más de daño si todo tu pelotón está vivo.",
 		fr = "Vos unités infligent 50 % de dégâts supplémentaires si la totalité de votre escouade est en vie.",
 		ja = "部隊全員が生存している場合、 ダメージが50%増加する。 ",
-		ko = "부대 구성원이 모두 생존한 경우 50%의 추가 대미지를 줍니다.",
+		ko = "분대 구성원이 모두 생존한 경우 50%의 추가 대미지를 줍니다.",
 		pl = "Zadajesz 50% więcej obrażeń, jeśli cały twój oddział żyje.",
 		ptBR = "Causa 50% de dano adicional se toda a sua equipe estiver viva.",
 		zhCN = "如果战队全员存活， 则伤害提高50%。 "
@@ -7152,7 +7281,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Obtienes un 50 % más de armadura si todo tu pelotón está vivo.",
 		fr = "Vos unités obtiennent 50 % d’armure supplémentaire si la totalité de votre escouade est en vie.",
 		ja = "部隊全員が生存している場合、 アーマーが50%増加する。 ",
-		ko = "부대 구성원이 모두 생존한 경우 50%의 추가 방어력을 획득합니다.",
+		ko = "분대 구성원이 모두 생존한 경우 50%의 추가 방어력을 획득합니다.",
 		pl = "Otrzymujesz 50% więcej pancerza, jeśli cały twój oddział żyje.",
 		ptBR = "Ganha 50% de armadura adicional se toda a sua equipe estiver viva.",
 		zhCN = "如果战队全员存活， 则护甲提高50%。 "
@@ -7207,13 +7336,13 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Al matar, las unidades asesinas <img=unit_icons:tag_slayer,icon_size/> reducen su recarga de ataque a 0.",
 		fr = "Les unités de type Exécuteur <img=unit_icons:tag_slayer,icon_size/> réinitialisent leur temps de recharge d’attaque à 0 après avoir éliminé un ennemi.",
 		ja = "キル時、 惨殺者<img=unit_icons:tag_slayer,icon_size/>ユニットの攻撃クールダウンが0に減少する。 ",
-		ko = "슬레이어<img=unit_icons:tag_slayer,icon_size/> 유닛은 적 처치 시 공격 쿨다운이 0으로 초기화됩니다.",
+		ko = "슬레이어<img=unit_icons:tag_slayer, icon_size/> 유닛은 적 처치 시 공격 쿨 다운이 0으로 초기화됩니다.",
 		pl = "Czas odnowienia ataku jednostek z tagiem zabójca <img=unit_icons:tag_slayer,icon_size/> zeruje się po zabiciu wroga.",
 		ptBR = "Ao abater, as unidades do tipo Carrasco <img=unit_icons:tag_slayer,icon_size/> reduzem o tempo de recarga de seus ataques para 0.",
 		zhCN = "击杀时， 屠杀者 <img=unit_icons:tag_slayer,icon_size/> 单位将攻击冷却时间重置为0。 "
 	},
 	stat_name_all_units_can_do_performance = {
-		de = "Alle verbündeten Einheiten können <color=TROUPE1>Darbietung</color> <img=stack_icons:performance,icon_size/> erhalten.",
+		de = "Alle verbündeten Einheiten können <color=TROUPE1>Performance</color> <img=stack_icons:performance,icon_size/> erhalten.",
 		en = "Все союзные юниты могут накапливать Выступление <img=stack_icons:performance,icon_size/>",
 		es = "Todas las unidades aliadas pueden obtener rendimiento <img=stack_icons:performance,icon_size/>.",
 		fr = "Toutes les unités alliées peuvent gagner <color=TROUPE1>Performance</color> <img=stack_icons:performance,icon_size/>.",
@@ -7268,7 +7397,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		zhCN = "地图可视范围大幅增加。 "
 	},
 	stat_name_bonus_run_xp = {
-		de = "Bonus-EP",
+		de = "Bonus-XP",
 		en = "Бонусный опыт",
 		es = "Bonificación de XP",
 		fr = "EXP bonus",
@@ -7279,23 +7408,23 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		zhCN = "额外经验"
 	},
 	stat_description_bonus_run_xp = {
-		de = "Zusätzliche EP, die am Ende des Laufs hinzugefügt werden. Wird von EP-Multiplikatoren beeinflusst.",
+		de = "Zusätzliche XP, die am Ende des Laufs hinzugefügt werden. Wird von XP-Multiplikatoren beeinflusst.",
 		en = "Дополнительный опыт, начисляемый в конце забега. На него влияют множители опыта.",
 		es = "Los XP adicionales se añaden al final de la partida; se ve afectada por los multiplicadores de XP.",
 		fr = "EXP supplémentaire ajoutée à la fin de la partie. Affecté par les multiplicateurs d’EXP.",
 		ja = "ラン終了時に追加される追加XP。 XP倍率の影響を受ける。 ",
-		ko = "이번 플레이 종료시 추가 XP를 획득합니다. XP 배율에 영향을 받습니다.",
+		ko = "이번 플레이 종료 시 추가 XP를 획득합니다. XP 배율에 영향을 받습니다.",
 		pl = "Po zakończeniu rozgrywki otrzymujesz dodatkowe PD. Wpływają na nie mnożniki PD.",
 		ptBR = "EXP adicional é adicionada no final da partida. Ela é afetada pelos multiplicadores de experiência.",
 		zhCN = "每局游戏结束后获得的额外经验。 该数值受经验加成影响。 "
 	},
 	stat_name_performance_spreads_on_death = {
-		de = "Beim Tod überträgt die Einheit alle Stapel von <color=TROUPE1>Darbietung</color> <img=stack_icons:performance,icon_size/> auf die nächstgelegene verbündete Einheit.",
+		de = "Beim Tod überträgt die Einheit alle Stapel von Performance <img=stack_icons:performance,icon_size/> auf die nächstgelegene verbündete Einheit.",
 		en = "При смерти юниты передают все эффекты Выступления <img=stack_icons:performance,icon_size/> ближайшему союзному юниту.",
 		es = "Al morir, las unidades transfieren una acumulación de rendimiento <img=stack_icons:performance,icon_size/> al aliado más cercano.",
 		fr = "Lorsqu’elles meurent, les unités transfèrent tous leurs cumuls de Performance <img=stack_icons:performance,icon_size/> à l’unité alliée la plus proche.",
 		ja = "死亡時、 ユニットが持っている演奏<img=stack_icons:performance,icon_size/>のスタックがすべて最も近くにいる味方ユニットに移る。 ",
-		ko = "사망시, 유닛들이 모든 퍼포먼스 <img=stack_icons:performance,icon_size/> 스택을 가장 가까이에 위치한 아군에게 전달합니다.",
+		ko = "사망 시, 유닛들이 모든 퍼포먼스 <img=stack_icons:performance,icon_size/> 스택을 가장 가까이에 위치한 아군에게 전달합니다.",
 		pl = "Ginące jednostki przekazują wszystkie punkty efektu występ <img=stack_icons:performance,icon_size/> najbliższej sojuszniczej jednostce.",
 		ptBR = "Ao morrer, as unidades transferem todos os pontos acumulados de Performance <img=stack_icons:performance,icon_size/> para a unidade aliada mais próxima.",
 		zhCN = "死亡时， 演出 <img=stack_icons:performance,icon_size/> 叠加层数的一半将转移到最近的友方单位身上。 "
@@ -7317,7 +7446,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Determina la cantidad de notas musicales que se generan cuando se activa un <color=highlight>crescendo</color>.",
 		fr = "Détermine le nombre de notes de musique créées lorsqu’un <color=highlight>Crescendo</color> est déclenché.",
 		ja = "<color=highlight>クレッシェンド</color>の発動時に放たれる音符の数。 ",
-		ko = "<color=highlight>크레센도</color> 발동 시 생성되는 음표의 갯수입니다.",
+		ko = "<color=highlight>크레센도</color> 발동 시 생성되는 음표의 개수입니다.",
 		pl = "Ile pojawia się nut, gdy aktywowane zostaje <color=highlight>crescendo</color>.",
 		ptBR = "A quantidade de notas musicais criadas quando <color=highlight>Crescendo</color> for desencadeado.",
 		zhCN = "<color=highlight>渐强</color>触发时产生的音符数量。 "
@@ -7449,7 +7578,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Cuando una unidad aliada muere por <color=rot>podredumbre</color> <img=stack_icons:rot,icon_size/>, explota e inflige un <color=highlight>25 % de su salud máxima</color> como <color=highlight>daño de área</color> <img=unit_icons:tag_aoe,icon_size/>.",
 		fr = "Lorsqu’une unité alliée meurt à cause de la <color=rot>Putréfaction</color> <img=stack_icons:rot,icon_size/>, elle explose et inflige des dégâts de <color=highlight>zone</color> <img=unit_icons:tag_aoe,icon_size/> équivalents à <color=highlight>25 % de son maximum de PV</color>.",
 		ja = "味方ユニットは<color=rot>腐敗</color> <img=stack_icons:rot,icon_size/>で死亡すると爆発し、 <color=highlight>最大HPの25%</color>を<color=highlight>範囲攻撃</color> <img=unit_icons:tag_aoe,icon_size/>ダメージとして与える。 ",
-		ko = "<color=rot>부패</color> <img=stack_icons:rot,icon_size/> 스택으로 아군 유닛이 사망하면, 해당 유닛은 폭발하여, <color=highlight>최대 체력의 25%</color>에 해당하는 <color=highlight>범위 피해</color> <img=unit_icons:tag_aoe,icon_size/> 를 줍니다.",
+		ko = "<color=rot>부패</color> <img=stack_icons:rot,icon_size/> 스택으로 아군 유닛이 사망하면, 해당 유닛은 폭발하여, <color=highlight>최대 체력의 25%</color>에 해당하는 <color=highlight>범위 대미지</color> <img=unit_icons:tag_aoe,icon_size/> 를 줍니다.",
 		pl = "Gdy sojusznicza jednostka umiera z powodu <color=rot>rozkładu</color> <img=stack_icons:rot,icon_size/>, wybucha i zadaje obrażenia <color=highlight>obszarowe</color> <img=unit_icons:tag_aoe,icon_size/> równe <color=highlight>25% jej maks. zdrowia</color>.",
 		ptBR = "Quando uma unidade aliada morre devido a <color=rot>Putrefação</color> <img=stack_icons:rot,icon_size/>, ela explode e causa <color=highlight>25% de sua vida máxima</color> como dano em <color=highlight>Área de Efeito</color> <img=unit_icons:tag_aoe,icon_size/>.",
 		zhCN = "友方单位因<color=rot>腐烂</color> <img=stack_icons:rot,icon_size/> 而死亡时， 尸体将会爆炸， 并造成相当于其<color=highlight>最大生命值25%</color>的<color=highlight>范围</color> <img=unit_icons:tag_aoe,icon_size/> 伤害。 "
@@ -7482,7 +7611,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Cuando una unidad aliada muere por <color=rot>podredumbre</color> <img=stack_icons:rot,icon_size/>, todos los aliados cercanos pierden un 50 % de su <color=rot>podredumbre</color> <img=stack_icons:rot,icon_size/>. No se aplica a los enemigos reanimados.",
 		fr = "Lorsqu’une unité alliée meurt de la <color=rot>Putréfaction</color> <img=stack_icons:rot,icon_size/>, toutes les unités alliées proches perdent 50 % de leurs cumuls de <color=rot>Putréfaction</color> <img=stack_icons:rot,icon_size/>. Ne s’applique pas aux ennemis réanimés.",
 		ja = "味方ユニットが<color=rot>腐敗</color> <img=stack_icons:rot,icon_size/>で死亡すると、 近くの味方ユニット全員が、 自身の<color=rot>腐敗</color> <img=stack_icons:rot,icon_size/>の50%を失う。 再生した敵には適用されない。 ",
-		ko = "<color=rot>부패</color> <img=stack_icons:rot,icon_size/> 스택으로 아군 유닛이 사망하면, 주변 모든 아군 유닛의 <color=rot>부패</color> <img=stack_icons:rot,icon_size/> 스택이 50% 감소합니다. 고무된 적에겐 적용되지 않습니다.",
+		ko = "<color=rot>부패</color> <img=stack_icons:rot,icon_size/> 스택으로 아군 유닛이 사망하면, 주변 모든 아군 유닛의 <color=rot>부패</color> <img=stack_icons:rot,icon_size/> 스택이 50% 감소합니다. 부활시킨 적에겐 적용되지 않습니다.",
 		pl = "Gdy sojusznicza jednostka umiera przez <color=rot>rozkład</color> <img=stack_icons:rot,icon_size/>, wszystkie pobliskie jednostki sojusznicze tracą 50% swoich punktów <color=rot>rozkładu</color> <img=stack_icons:rot,icon_size/>. Nie dotyczy ożywionych wrogów.",
 		ptBR = "Quando uma unidade aliada morre de <color=rot>Putrefação</color> <img=stack_icons:rot,icon_size/>, todas as unidades aliadas próximas perdem 50% de sua <color=rot>Putrefação</color> <img=stack_icons:rot,icon_size/>. Não é aplicado aos inimigos reanimados.",
 		zhCN = "友方单位因<color=rot>腐烂</color> <img=stack_icons:rot,icon_size/> 而死亡时， 附近全体友方单位的<color=rot>腐烂</color> <img=stack_icons:rot,icon_size/> 层数减少50%。 对受到征召的敌方单位无效。 "
@@ -7493,7 +7622,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Las unidades aliadas infligen <color=rot>podredumbre</color> <img=stack_icons:rot,icon_size/> al golpear a enemigos que no sufren ya <color=rot>podredumbre</color> <img=stack_icons:rot,icon_size/>.",
 		fr = "Les unités alliées appliquent <color=rot>Putréfaction</color> <img=stack_icons:rot,icon_size/> lorsqu’elles touchent des ennemis qui n’en sont pas déjà affectés.",
 		ja = "味方ユニットが、 命中時まだ<color=rot>腐敗</color> <img=stack_icons:rot,icon_size/>の影響を受けていない敵に、 <color=rot>腐敗</color> <img=stack_icons:rot,icon_size/>を付与する。 ",
-		ko = "아군 유닛은 <color=rot>부패</color> <img=stack_icons:rot,icon_size/> 스택이 없는 적들을 공격시 <color=rot>부패</color> <img=stack_icons:rot,icon_size/> 대미지를 줍니다.",
+		ko = "아군 유닛은 <color=rot>부패</color> <img=stack_icons:rot,icon_size/> 스택이 없는 적들을 공격 시 <color=rot>부패</color> <img=stack_icons:rot,icon_size/> 대미지를 줍니다.",
 		pl = "Sojusznicze jednostki zadają efekt <color=rot>rozkład</color> <img=stack_icons:rot,icon_size/> <color=highlight>przy trafieniu</color> wrogów, którzy nie są jeszcze dotknięci <color=rot>rozkładem</color> <img=stack_icons:rot,icon_size/>.",
 		ptBR = "As unidades aliadas aplicam a <color=rot>Putrefação</color> <img=stack_icons:rot,icon_size/> ao acertar os inimigos que ainda não estejam afligidos pela <color=rot>Putrefação</color> <img=stack_icons:rot,icon_size/>.",
 		zhCN = "友方单位命中时， 对尚未感染<color=rot>腐烂</color> <img=stack_icons:rot,icon_size/> 的敌人施加<color=rot>腐烂</color> <img=stack_icons:rot,icon_size/> 状态。 "
@@ -7504,7 +7633,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Al morir, las unidades enemigas tienen una probabilidad del 0,75% por cada acumulación de <color=rot>podredumbre</color> <img=stack_icons:rot,icon_size/> de resucitar y luchar en tu bando.",
 		fr = "Lorsqu’elles meurent, les unités ennemies ont 0,75 % de probabilités par cumul de <color=rot>Putréfaction</color> <img=stack_icons:rot,icon_size/> de se relever et de combattre à vos côtés.",
 		ja = "死亡時、 敵ユニットが<color=rot>腐敗</color> <img=stack_icons:rot,icon_size/>1スタックにつき0.75%の確率で復活し、 味方として戦う。 ",
-		ko = "사망시, 적 유닛들은 <color=rot>부패</color> <img=stack_icons:rot,icon_size/> 스택 1개당 0.75% 확률로 아군이 되어 부활합니다.",
+		ko = "사망 시, 적 유닛들은 <color=rot>부패</color> <img=stack_icons:rot,icon_size/> 스택 1개당 0.75% 확률로 아군이 되어 부활합니다.",
 		pl = "Po śmierci jednostki wroga mają za każdy punkt <color=rot>rozkładu</color> <img=stack_icons:rot,icon_size/> 0,75% szansy na ożycie i dołączenie do walki po twojej stronie.",
 		ptBR = "Ao morrerem, as unidades inimigas têm 0.75% de chance por cada ponto acumulado de <color=rot>Putrefação</color> <img=stack_icons:rot,icon_size/> de se erguerem novamente e lutarem ao seu lado.",
 		zhCN = "每叠加一层 <color=rot>腐烂</color> <img=stack_icons:rot,icon_size/>， 敌方单位死亡时有0.75的几率复活， 并为你而战。 "
@@ -7515,7 +7644,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Los <color=rot>enemigos reanimados</color> infligen 1 de <color=rot>podredumbre</color> <img=stack_icons:rot,icon_size/> al golpear a los enemigos.",
 		fr = "Les <color=rot>ennemis ranimés</color> appliquent 1 cumul de <color=rot>Putréfaction</color> <img=stack_icons:rot,icon_size/> lorsqu’ils touchent un ennemi.",
 		ja = "<color=rot>再生した敵</color>の攻撃が命中すると、 <color=rot>腐敗</color> <img=stack_icons:rot,icon_size/>を1スタック付与する。 ",
-		ko = "<color=rot>부활한 적들은</color> 적 공격시 1 <color=rot>부패</color> <img=stack_icons:rot,icon_size/> 대미지를 줍니다.",
+		ko = "<color=rot>부활한 적들은</color> 적 공격 시 1 <color=rot>부패</color> <img=stack_icons:rot,icon_size/> 대미지를 줍니다.",
 		pl = "<color=rot>Ożywieni wrogowie</color> zadają przy trafieniu 1 punkty efektu <color=rot>rozkład</color> <img=stack_icons:rot,icon_size/>.",
 		ptBR = "Os <color=rot>inimigos reanimados</color> aplicam 1 pontos de <color=rot>Putrefação</color> <img=stack_icons:rot,icon_size/> ao atingirem.",
 		zhCN = "<color=rot>受到征召的敌方单位</color>命中时对敌人施加1层<color=rot>腐烂</color> <img=stack_icons:rot,icon_size/> 状态。 "
@@ -7537,7 +7666,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Cada 100 acumulaciones de <color=rot>podredumbre</color> <img=stack_icons:rot,icon_size/> infligidas por el <color=highlight>jugador</color> generan un <color=rot>enjambre de moscas</color>.",
 		fr = "Chaque tranche de 100 cumuls de <color=rot>Putréfaction</color> <img=stack_icons:rot,icon_size/> appliqués par le <color=highlight>joueur</color> fait apparaître un <color=rot>essaim de mouches</color>.",
 		ja = "<color=highlight>プレイヤー</color>が<color=rot>腐敗</color> <img=stack_icons:rot,icon_size/>を100スタック付与するたびに、 <color=rot>ハエの群れ</color>が出現する。 ",
-		ko = "<color=highlight>플레이어</color>가 <color=rot>부패</color> <img=stack_icons:rot,icon_size/> 스택을 100개 쌓을때마다, <color=rot>파리 군단</color>을 소환합니다.",
+		ko = "<color=highlight>플레이어</color>가 <color=rot>부패</color> <img=stack_icons:rot,icon_size/> 스택을 100개 쌓을 때마다, <color=rot>파리 군단</color>을 소환합니다.",
 		pl = "Co każde 100 punktów efektu <color=rot>rozkład</color> <img=stack_icons:rot,icon_size/> zadanych przez <color=highlight>gracza</color> pojawia się <color=rot>Rój much</color>.",
 		ptBR = "A cada 100 pontos acumulados de <color=rot>Putrefação</color> <img=stack_icons:rot,icon_size/> causados pelo <color=highlight>jogador</color>, uma <color=rot>nuvem de moscas</color> é gerada",
 		zhCN = "<color=highlight>玩家</color>每施加100层<color=rot>腐烂</color> <img=stack_icons:rot,icon_size/>， 会引来1片<color=rot>蝇群</color>。 "
@@ -7603,7 +7732,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Obtener acumulación con encadenamiento",
 		fr = "Obtention de cumuls lorsque enchaîné",
 		ja = "束縛状態でのスタック獲得",
-		ko = "구속 상태시 스택 누적",
+		ko = "구속 상태 시 스택 누적",
 		pl = "Efekt zdobywany podczas skucia",
 		ptBR = "Ganho de acúmulo ao ser Acorrentada",
 		zhCN = "束缚单位获得叠加状态"
@@ -7625,7 +7754,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Infligir acumulación al golpear al jugador",
 		fr = "Application de cumul lorsque le joueur est touché",
 		ja = "被命中時のスタック付与",
-		ko = "플레이어가 공격 받을시 공격력 스택",
+		ko = "플레이어가 공격 받을시 스택 부여",
 		pl = "Efekt zadawany przy trafieniu gracza",
 		ptBR = "Ganho de acúmulo ao atingir o jogador",
 		zhCN = "玩家被击中时施加叠加状态"
@@ -7680,7 +7809,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Al ser golpeado, el jugador inflige un porcentaje del daño que sufriría en forma de <color=highlight>espinas</color> <img=stack_icons:thorns,icon_size/>.",
 		fr = "Lorsqu’il subit une attaque, le personnage du joueur inflige un pourcentage des dégâts subis sous forme de dégâts d’<color=highlight>Épines</color> <img=stack_icons:thorns,icon_size/>.",
 		ja = "攻撃された時、 受けたダメージの一定割合を<color=highlight>トゲ</color> <img=stack_icons:thorns,icon_size/>ダメージとして与える。 ",
-		ko = "플레이어가 공격받을때 받는 대미지의 일부를 <color=highlight>가시</color> <img=stack_icons:thorns,icon_size/> 대미지로 적에게 되돌려줍니다.",
+		ko = "플레이어가 공격받을 때 받는 대미지의 일부를 <color=highlight>가시</color> <img=stack_icons:thorns,icon_size/> 대미지로 적에게 되돌려줍니다.",
 		pl = "Gracz zadaje pewien procent otrzymywanych obrażeń <color=highlight>kolcami</color> <img=stack_icons:thorns,icon_size/>, gdy zostaje trafiony. ",
 		ptBR = "O jogador causa uma porcentagem do dano iminente como dano de <color=highlight>Espinhos</color> <img=stack_icons:thorns,icon_size/> ao atingir.",
 		zhCN = "被击中时， 玩家会将一定比例的所受伤害转换的<color=highlight>荆棘</color> 伤害。 "
@@ -7702,7 +7831,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Cuando los enemigos infligen daño al jugador, sufren retroceso.",
 		fr = "Les ennemis sont repoussés lorsqu’ils infligent des dégâts au joueur.",
 		ja = "プレイヤーにダメージを与えた敵がノックバックされる。 ",
-		ko = "적들이 플레이어를 공격시 뒤로 밀려납니다.",
+		ko = "적들이 플레이어를 공격 시 뒤로 밀려납니다.",
 		pl = "Wrogowie są odrzucani do tyłu, gdy zadają graczowi obrażenia.",
 		ptBR = "Os inimigos são afastados por um empurrão quando causarem dano ao jogador.",
 		zhCN = "敌方伤害玩家时会被击退。 "
@@ -7773,6 +7902,28 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		ptBR = "Aumenta o dano causado pelas unidades <color=highlight>Acorrentadas</color>, afetando o dano base e com aumento no dano fixo.",
 		zhCN = "提高<color=highlight>束缚</color>单位造成的伤害。 影响基础伤害和固定伤害加值。 "
 	},
+	stat_name_chained_max_health_multiplier = {
+		de = "Gekettet max. Lebensmultiplikator",
+		en = "Множитель здоровья в цепи",
+		es = "Multiplicador de salud máxima de encadenamiento",
+		fr = "Multiplicateur de PV max. (unités enchaînées)",
+		ja = "束縛状態での最大HP倍率",
+		ko = "구속 최대 체력 배율",
+		pl = "Mnożnik maks. zdrowia skutych",
+		ptBR = "Multiplicador de saúde máxima Acorrentado",
+		zhCN = "束缚单位最大生命值加成"
+	},
+	stat_description_chained_max_health_multiplier = {
+		de = "Erhöht das max. Leben von <color=highlight>Geketteten</color> Einheiten durch Multiplikation von Basisleben mit allen festen Lebensboni.",
+		en = "Повышает максимальное здоровье, пока юнит находится в цепи с союзниками.",
+		es = "Aumenta la salud máxima de las unidades con <color=highlight>encadenamiento</color>. Afecta tanto a la salud base como a los aumentos de salud.",
+		fr = "Augmente les PV max. des unités <color=highlight>enchaînées</color>, multipliant les PV de base et les ajouts de PV fixes.",
+		ja = "<color=highlight>束縛</color>状態のユニットの最大HPが、 基礎HPとHPの固定増加分を足した値と掛けて増加する。 ",
+		ko = "<color=highlight>구속</color> 상태인 유닛의 최대 체력이 증가하며, 증가량은 기본 체력 및 고정 체력 증가폭을 곱해서 적용됩니다.",
+		pl = "Zwiększa maks. zdrowie <color=highlight>skutych</color> jednostek, mnożąc bazowe zdrowie i dodaną wartość.",
+		ptBR = "Aumenta a saúde máxima das unidades <color=highlight>Acorrentadas</color>, multiplicando a saúde base mais as adições de saúde fixas.",
+		zhCN = "提高<color=highlight>束缚</color>单位的最大生命值。 计算方法是成倍增加基础生命值和固定生命加值。 "
+	},
 	stat_name_chained_attack_rate_multiplier = {
 		de = "Gekettet Angriffsrate-Multiplikator",
 		en = "Множитель скорости атаки скованных юнитов",
@@ -7790,7 +7941,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Reduce el tiempo que pasa entre ataques y otras acciones de las unidades con <color=highlight>encadenamiento</color>.",
 		fr = "Raccourcit le délai séparant les attaques et les autres actions des unités <color=highlight>enchaînées</color>.",
 		ja = "<color=highlight>束縛</color>状態のユニットが攻撃などの行動を行う間隔が減少する。 ",
-		ko = "<color=highlight>구속</color> 상태의 유닛이 공격 및 다른 행동을 수행하는데에 걸리는 시간이 감소합니다.",
+		ko = "<color=highlight>구속</color> 상태의 유닛이 공격 및 다른 행동을 수행하는 데에 걸리는 시간이 감소합니다.",
 		pl = "Skraca czas między atakami i innymi akcjami <color=highlight>skutych</color> jednostek.",
 		ptBR = "Reduz o tempo gasto entre os ataques e outras ações para as unidades <color=highlight>Acorrentadas</color>.",
 		zhCN = "缩短<color=highlight>束缚</color>单位的攻击和其他操作的间隔时间。 "
@@ -7801,7 +7952,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Aumento de probabilidad de crítico con encadenamiento <img=damage_icon:icon_crit,icon_size/>",
 		fr = "Augmentation proportionnelle de la probabilité de coup critique <img=damage_icon:icon_crit,icon_size/> (unités enchaînées)",
 		ja = "束縛状態でのクリティカル率<img=damage_icon:icon_crit,icon_size/>調整",
-		ko = "구속 치명 확률 <img=damage_icon:icon_crit,icon_size/> 조정",
+		ko = "구속 치명 확률 <img=damage_icon:icon_crit,icon_size/> 증감치 조정",
 		pl = "Skalowanie się szansy na cios kryt. <img=damage_icon:icon_crit,icon_size/> skutych jednostek",
 		ptBR = "Escala de chance crítica <img=damage_icon:icon_crit,icon_size/> de Acorrentado",
 		zhCN = "束缚单位暴击率 <img=damage_icon:icon_crit,icon_size/> 增幅"
@@ -7878,7 +8029,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Las unidades con <color=highlight>encadenamiento</color> explotan al morir e infligen un 25 % de su salud máxima como <color=highlight>daño de área</color> <img=unit_icons:tag_aoe,icon_size/>.",
 		fr = "Les unités <color=highlight>enchaînées</color> explosent lorsqu’elles meurent, infligeant 25 % de leur maximum de PV sous forme de dégâts de <color=highlight>zone d’effet</color> <img=unit_icons:tag_aoe,icon_size/>.",
 		ja = "<color=highlight>束縛</color>状態のユニットが死亡時に爆発し、 最大HPの25%を<color=highlight>範囲</color> <img=unit_icons:tag_aoe,icon_size/>ダメージとして与える。 ",
-		ko = "<color=highlight>구속</color> 상태의 유닛은 사망시 폭발합니다. 최대 체력의 25%에 달하는 <color=highlight>범위</color> <img=unit_icons:tag_aoe,icon_size/> 대미지를 줍니다.",
+		ko = "<color=highlight>구속</color> 상태의 유닛은 사망 시 폭발합니다. 최대 체력의 25%에 달하는 <color=highlight>범위</color> <img=unit_icons:tag_aoe,icon_size/> 대미지를 줍니다.",
 		pl = "<color=highlight>Skute</color> jednostki wybuchają, gdy giną, zadając 25% swojego maks. zdrowia jako obrażenia <color=highlight>obszarowe</color> <img=unit_icons:tag_aoe,icon_size/>",
 		ptBR = "As unidades <color=highlight>Acorrentadas</color> explodem ao morrerem, causando 25% de sua saúde máxima como dano na <color=highlight>Área de Efeito</color> <img=unit_icons:tag_aoe,icon_size/>.",
 		zhCN = "<color=highlight>束缚</color>单位在死亡时爆炸， 造成最大生命值25%的<color=highlight>范围</color> <img=unit_icons:tag_aoe,icon_size/> 伤害。 "
@@ -7889,7 +8040,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Recarga de habilidad activa al golpear a jugador (en segundos)",
 		fr = "Délai de recharge de la capacité active lorsque le joueur est touché (en secondes)",
 		ja = "被命中時のアクティブアビリティのクールダウン（秒）",
-		ko = "플레이어 피격시 액티브 스킬 쿨다운 (초)",
+		ko = "플레이어 피격 시 액티브 스킬 쿨 다운 (초)",
 		pl = "Czas odnowienia aktywnej umiejętności przy trafieniu gracza (w sekundach)",
 		ptBR = "Tempo de recarga da habilidade ativa quando o jogador é atingido (segundos)",
 		zhCN = "玩家被命中时的主动技能冷却时间（秒）"
@@ -7900,7 +8051,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "La recarga de la habilidad activa del jugador se reduce (en segundos) cada vez que sufre un golpe.",
 		fr = "Le temps de recharge de la capacité active du joueur est réduit de quelques secondes à chaque fois que celui-ci est touché.",
 		ja = "プレイヤーが攻撃を受けるたびに、 アクティブアビリティのクールダウンが数秒減少する。 ",
-		ko = "플레이어가 피격당할때마다 액티브 스킬의 쿨다운이 감소합니다.",
+		ko = "플레이어가 피격당할 때마다 액티브 스킬의 쿨 다운이 감소합니다.",
 		pl = "Czas odnowienia aktywnej umiejętności gracza jest skrócony o kilka sekund za każdym razem, gdy gracz zostanie trafiony.",
 		ptBR = "O tempo de recarga da habilidade ativa do jogador é reduzido por um certo número de segundos a cada vez que o jogador é atingido.",
 		zhCN = "玩家被命中时， 玩家的主动技能冷却时间缩短的时长。 "
@@ -7911,7 +8062,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Las unidades cuerpo a cuerpo <img=unit_icons:tag_melee,icon_size/> infligen <color=cold>enfriamiento</color> <img=stack_icons:chilled,icon_size/> <color=highlight>al golpear</color>. Este efecto puede ocurrir una vez cada 0,25 s.",
 		fr = "Les unités de type Corps-à-corps <img=unit_icons:tag_melee,icon_size/> appliquent <color=cold>Engourdissement</color> <img=stack_icons:chilled,icon_size/> <color=highlight>à l’impact</color>. Cet effet ne peut se produire qu’une fois toutes les 0,25 s.",
 		ja = "<color=highlight>命中時</color>、 近接<img=unit_icons:tag_melee,icon_size/>ユニットが<color=cold>冷気</color> <img=stack_icons:chilled,icon_size/>を与える。 この効果は0.25秒に1回発生する。 ",
-		ko = "근접 공격 <img=unit_icons:tag_melee,icon_size/> 유닛들은 <color=highlight>공격시</color> <color=cold>냉기</color> <img=stack_icons:chilled,icon_size/> 대미지를 줍니다. 이 효과는 0.25초당 1회 발동합니다.",
+		ko = "근접 공격 <img=unit_icons:tag_melee,icon_size/> 유닛들은 <color=highlight>공격 시</color> <color=cold>냉기</color> <img=stack_icons:chilled,icon_size/> 대미지를 줍니다. 이 효과는 0.25초당 1회 발동합니다.",
 		pl = "Jednostki walczące wręcz <img=unit_icons:tag_melee,icon_size/> zadają <color=cold>wychłodzenie</color> <img=stack_icons:chilled,icon_size/> <color=highlight>przy trafieniu</color>. Może się to wydarzyć raz na 0,25 s.",
 		ptBR = "As unidades corpo a corpo <img=unit_icons:tag_melee,icon_size/> aplicam a condição <color=cold>Refrigerado</color> <img=stack_icons:chilled,icon_size/> <color=highlight>ao atingirem</color>. Este efeito só pode acontecer uma vez a cada 0.25 segundo.",
 		zhCN = "近战 <img=unit_icons:tag_melee,icon_size/> 单位<color=highlight>命中时</color>对敌人施加<color=cold>寒气</color> <img=stack_icons:chilled,icon_size/> 状态。 该效果每0.25秒触发一次。 "
@@ -7944,7 +8095,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Cuando una unidad aliada muere, todos los enemigos cercanos obtienen 3 acumulaciones de <color=cold>enfriamiento</color> <img=stack_icons:chilled,icon_size/>. Este efecto solo puede ocurrir una vez por segundo.",
 		fr = "Lorsqu’une unité alliée meurt, toutes les unités ennemies proches obtiennent 3 cumuls d’<color=cold>Engourdissement</color> <img=stack_icons:chilled,icon_size/>. Cet effet ne peut se produire qu’une fois par seconde.",
 		ja = "味方ユニットが死亡すると、 近くの敵ユニット全員が<color=cold>冷気</color> <img=stack_icons:chilled,icon_size/>を3スタック獲得する。 この効果は1秒に1回発生する。 ",
-		ko = "아군 유닛이 사망시, 근처의 모든 적 유닛들에게 <color=cold>냉기</color> <img=stack_icons:chilled,icon_size/> 3스택이 쌓입니다. 이 효과는 초당 1회 발동합니다.",
+		ko = "아군 유닛이 사망 시, 근처의 모든 적 유닛들에게 <color=cold>냉기</color> <img=stack_icons:chilled,icon_size/> 3스택이 쌓입니다. 이 효과는 초당 1회 발동합니다.",
 		pl = "Gdy sojusznicza jednostka ginie, wszyscy pobliscy wrogowie otrzymują 3 punkty efektu <color=cold>wychłodzenie</color> <img=stack_icons:chilled,icon_size/>. Może to się wydarzyć raz na sekundę.",
 		ptBR = "Quando uma unidade aliada morre, todas as unidades inimigas nas proximidades recebem 3 pontos acumulados de <color=cold>Refrigerado</color> <img=stack_icons:chilled,icon_size/>. Este efeito pode ocorrer uma vez por segundo.",
 		zhCN = "友方单位死亡时， 附近敌方单位均获得3层<color=cold>寒气</color> <img=stack_icons:chilled,icon_size/> 状态。 该效果每秒最多触发一次。 "
@@ -7955,7 +8106,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Al matar a un enemigo, cada tercera acumulación de <color=cold>enfriamiento</color> <img=stack_icons:chilled,icon_size/> se convierte en un <color=highlight>fragmento de granizo</color> que marca como objetivo a enemigos cercanos e inflige una acumulación de <color=cold>enfriamiento</color> <img=stack_icons:chilled,icon_size/> al golpear.",
 		fr = "Lorsqu’un ennemi est tué, chaque troisième cumul d’<color=cold>Engourdissement</color> <img=stack_icons:chilled,icon_size/> est converti en un <color=highlight>éclat de grêle</color> qui cible les ennemis proches et applique 1 cumul d’<color=cold>Engourdissement</color> <img=stack_icons:chilled,icon_size/> à l’impact.",
 		ja = "敵が倒されると、 <color=cold>冷気</color> <img=stack_icons:chilled,icon_size/>の3スタックごとに1つが<color=highlight>あられの欠片</color>に変換され、 近くの敵を狙って飛び、 命中時に<color=cold>冷気</color> <img=stack_icons:chilled,icon_size/>を1スタック与える。 ",
-		ko = "적 처치시, 매 <color=cold>냉기</color> <img=stack_icons:chilled,icon_size/> 3개 스택이 <color=highlight>해일 조각</color>으로 전환됩니다. 해일 조각은 근처의 적들을 공격해 <color=cold>냉기</color> <img=stack_icons:chilled,icon_size/> 대미지를 줍니다.",
+		ko = "적 처치 시, 매 <color=cold>냉기</color> <img=stack_icons:chilled,icon_size/> 3개 스택이 <color=highlight>해일 조각</color>으로 전환됩니다. 해일 조각은 근처의 적들을 공격해 <color=cold>냉기</color> <img=stack_icons:chilled,icon_size/> 대미지를 줍니다.",
 		pl = "Gdy wróg zostaje zabity, co trzeci punkt <color=cold>wychłodzenia</color> <img=stack_icons:chilled,icon_size/> zamienia się w <color=highlight>okruch gradu</color>, który namierza pobliskich wrogów i przy trafieniu zadaje 1 punkt <color=cold>wychłodzenia</color> <img=stack_icons:chilled,icon_size/>.",
 		ptBR = "Quando um inimigo for abatido, a cada terceiro ponto acumulado de <color=cold>Refrigerado</color> <img=stack_icons:chilled,icon_size/>, um é convertido em um <color=highlight>estilhaço de granizo</color> que mira em inimigos nas proximidades e aplica 1 acúmulo de <color=cold>Refrigerado</color> <img=stack_icons:chilled,icon_size/> ao atingir.",
 		zhCN = "敌人被击杀时， 其拥有的<color=cold>寒气</color> <img=stack_icons:chilled,icon_size/> 状态每3层转化为1片<color=highlight>冰雹碎片</color>， 锁定附近敌人， 并在命中时施加1层<color=cold>寒气</color> <img=stack_icons:chilled,icon_size/> 状态。 "
@@ -7966,7 +8117,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Las veces de <color=highlight>reaparición</color> aumentan sin parar con el tamaño de la cola. Cuando no hay unidades esperando a reaparecer, las reapariciones se generan un <color=bad_red>20 % más despacio</color>. A medida que la cola se llena, las reapariciones van acelerándose y se generan hasta un <color=good_green>40 % más deprisa</color>.",
 		fr = "Les temps de <color=highlight>réapparition</color> évoluent de façon continue en fonction de la taille de la file. S’il n’y a aucune unité en attente, la progression des réapparitions est <color=bad_red>20 % plus lente</color>. À mesure que la file se remplit, le temps de réapparition peut être <color=good_green>accéléré de jusqu’à 40 %</color>.",
 		ja = "<color=highlight>リスポーン</color>時間はキューの規模に応じて連続的に変化する。 待機中のユニットがいなければ、 リスポーンの進行は<color=bad_red>20%遅く</color>なり、 キューが埋まるほど最大<color=good_green>40%速く</color>なる。 ",
-		ko = "<color=highlight>부활</color> 시간은 대기열의 크기에 따라 지속적으로 증가합니다. 부활 대기중인 유닛이 없으면, 부활 발동이 <color=bad_red>20% 느려집니다</color>. 대기열이 가득 차면, 부활 발동이 <color=good_green>40%까지 빨라집니다</color>.",
+		ko = "<color=highlight>부활</color> 시간은 대기열의 크기에 따라 지속적으로 조정됩니다. 부활 대기중인 유닛이 없으면, 부활 발동이 <color=bad_red>20% 느려집니다</color>. 대기열이 가득 차면, 부활 발동이 <color=good_green>40%까지 빨라집니다</color>.",
 		pl = "Czas <color=highlight>odradzania się</color> skaluje się wraz z rozmiarem kolejki odradzania. Gdy żadna jednostka nie czeka na wskrzeszenie, tempo odradzania się jest <color=bad_red>o 20% wolniejsze</color>. Gdy kolejka się wydłuża, tempo może być nawet <color=good_green>o 40% szybsze</color>.",
 		ptBR = "Os tempos de <color=highlight>renascimento</color> escalam continuamente com o tamanho da fila. Quando não há unidades aguardando para serem revividas, o avanço do renascimento fica <color=bad_red>20% mais lento</color>. Conforme a fila enche, o avanço pode chegar a <color=good_green>40% mais rápido</color>.",
 		zhCN = "<color=highlight>复活</color>事件会随着复活队列规模而持续变化。 若没有单位等待复活， 则复活速度<color=bad_red>减慢20%</color>。 随着队伍规模扩大， 复活速度<color=good_green>加快40%</color>。 "
@@ -7988,7 +8139,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Cuando una unidad aliada muere, todos los <color=highlight>clérigos</color> obtienen 3 acumulaciones de frenesí <img=stack_icons:frenzy,icon_size/> y de incisión <img=stack_icons:incisive,icon_size/>.",
 		fr = "Lorsqu’une unité alliée meurt, tous les <color=highlight>Clercs</color> obtiennent 3 cumuls de Frénésie <img=stack_icons:frenzy,icon_size/> et Incisif <img=stack_icons:incisive,icon_size/>.",
 		ja = "味方ユニットが死亡すると、 すべての<color=highlight>聖職者</color>が狂乱<img=stack_icons:frenzy,icon_size/>と鋭敏<img=stack_icons:incisive,icon_size/>を3スタック獲得する。 ",
-		ko = "아군 유닛이 사망시, 모든 <color=highlight>성직자</color> 유닛들은 분노 <img=stack_icons:frenzy,icon_size/> 와 예리함 <img=stack_icons:incisive,icon_size/> 스택 3개를 획득합니다.",
+		ko = "아군 유닛이 사망시, 모든 <color=highlight>성직자</color> 유닛들은 광란 <img=stack_icons:frenzy,icon_size/> 과 예리 <img=stack_icons:incisive,icon_size/> 스택 3개를 획득합니다.",
 		pl = "Gdy sojusznicza jednostka ginie, wszyscy <color=highlight>Klerycy</color> zyskują 3 punkty efektów szał <img=stack_icons:frenzy,icon_size/> i celność <img=stack_icons:incisive,icon_size/>.",
 		ptBR = "Quando uma unidade aliada morrer, todos os <color=highlight>Clérigos</color> ganham 3 pontos acumulados de Frenesi <img=stack_icons:frenzy,icon_size/> e Incisivo <img=stack_icons:incisive,icon_size/>.",
 		zhCN = "友方单位死亡时， 所有<color=highlight>祭司</color>均获得3层狂乱 <img=stack_icons:frenzy,icon_size/> 状态 和洞察 <img=stack_icons:incisive,icon_size/> 状态。 "
@@ -8021,7 +8172,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Es un ataque con <color=highlight>área de efecto</color> <img=unit_icons:tag_aoe,icon_size/> que inflige un 25 % del daño base de la unidad.",
 		fr = "Attaque à <color=highlight>effet de zone</color> <img=unit_icons:tag_aoe,icon_size/> infligeant 25 % des dégâts de base de l’unité.",
 		ja = "ユニットの基礎ダメージの25%を与える、 <color=highlight>範囲攻撃</color> <img=unit_icons:tag_aoe,icon_size/>。 ",
-		ko = "유닛의 기본 공격력의 25% 피해를 주는 <color=highlight>범위 피해</color> <img=unit_icons:tag_aoe,icon_size/> 공격입니다.",
+		ko = "유닛의 기본 공격력의 25%에 달하는 <color=highlight>범위 대미지</color> <img=unit_icons:tag_aoe,icon_size/> 를 줍니다..",
 		pl = "Atak obszarowy <img=unit_icons:tag_aoe,icon_size/> zadający 25% bazowych obrażeń jednostki.",
 		ptBR = "É o ataque na <color=highlight>Área de Efeito</color> <img=unit_icons:tag_aoe,icon_size/> que causará 25% do dano base da unidade.",
 		zhCN = "<color=highlight>范围</color> <img=unit_icons:tag_aoe,icon_size/> 攻击， 伤害量是该单位基础伤害的25%。 "
@@ -8032,7 +8183,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Cuando se rompe un <color=highlight>destruible</color>, hay un 30 % de probabilidad de que se genere una <color=highlight>rata de hueso</color> aliada.",
 		fr = "Détruire un <color=highlight>élément destructible</color> accorde 30 % de probabilité de faire apparaître un <color=highlight>rat d’ossements</color> allié.",
 		ja = "<color=highlight>破壊可能</color>なオブジェクトを壊すと、 30%の確率で味方の<color=highlight>骨ネズミ</color>が出現する。 ",
-		ko = "파괴 가능한 <color=highlight>물체</color>를 부수면 30% 확률로 아군 <color=highlight>해골쥐</color>가 소환됩니다.",
+		ko = "파괴 가능한 <color=highlight>물체</color>를 부수면 30% 확률로 아군 <color=highlight>해골 쥐</color>가 소환됩니다.",
 		pl = "Gdy niszczysz coś, co <color=highlight>można zniszczyć</color> masz 30% szans, że pojawi się <color=highlight>kościany szczur</color>.",
 		ptBR = "Ao quebrar um <color=highlight>destrutível</color>, existe 30% de chance de um <color=highlight>Rato Esquelético</color> aparecer.",
 		zhCN = "破坏<color=highlight>可破坏物</color>时， 有30%的几率制造一只友方<color=highlight>骨鼠</color>。 "
@@ -8054,7 +8205,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Devora automáticamente los cadáveres cercanos para obtener botín adicional.",
 		fr = "Dévore automatiquement les cadavres proches avec la probabilité de trouver du butin supplémentaire.",
 		ja = "近くの死体を自動的に喰らうことで、 一定確率で追加の戦利品を獲得する。 ",
-		ko = "주변의 시체들을 자동으로 먹어치워 확률적으로 추가 전리품을 획득합니다",
+		ko = "주변의 시체들을 자동으로 먹어 치워 확률적으로 추가 전리품을 획득합니다",
 		pl = "Automatycznie pożera pobliskie ciała, co daje szansę na dodatkowe łupy.",
 		ptBR = "Devora os cadáveres nas proximidades automaticamente por uma chance adicional de encontrar saques.",
 		zhCN = "自动吞噬附近的尸体， 有机会获得额外的战利品。 "
@@ -8076,7 +8227,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Aumenta la velocidad a la que vuelve a estar disponible tu <color=highlight>habilidad activa</color> tras usarla.",
 		fr = "Augmente la vitesse de récupération de votre <color=highlight>capacité active</color> après utilisation.",
 		ja = "<color=highlight>アクティブアビリティ</color>の使用後、 再び使用できるようになるまでの時間が早くなる。 ",
-		ko = "<color=highlight>액티브 능력</color> 사용 후 재사용까지의 쿨타임이 감소합니다.",
+		ko = "<color=highlight>액티브 능력</color> 사용 후 재사용까지의 쿨 타임이 감소합니다.",
 		pl = "Zwiększa szybkość, z jaką <color=highlight>aktywna umiejętność</color> staje się ponownie dostępna po użyciu.",
 		ptBR = "Aumenta a velocidade com que a sua <color=highlight>habilidade ativa</color> fica disponível após o seu uso.",
 		zhCN = "提高使用<color=highlight>主动技能</color>后的冷却频率。 "
@@ -8219,7 +8370,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Infligir daño de área con ataque del jugador",
 		fr = "Les attaques du joueur infligent des dégâts de zone.",
 		ja = "プレイヤーの攻撃が範囲ダメージを与える。 ",
-		ko = "플레이어의 공격이 광역 피해를 입힙니다",
+		ko = "플레이어의 공격이 범위 대미지를 줍니다.",
 		pl = "Ataki gracza zadają obrażenia obszarowe",
 		ptBR = "Os ataques do jogador causam dano em área.",
 		zhCN = "玩家攻击造成范围伤害"
@@ -8230,7 +8381,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "El ataque del jugador genera un <color=highlight>tornado de fuego</color> con cada tercer golpe al mismo enemigo.",
 		fr = "L’attaque du joueur génère une <color=highlight>Tornade enflammée</color> à chaque troisième impact sur un même ennemi.",
 		ja = "プレイヤーの攻撃が同じ敵に3回命中するごとに、 <color=highlight>炎の旋風</color>が発生する。 ",
-		ko = "플레이어가 동일 적에게 세번 공격할때마다 <color=highlight>화염 토네이도</color>가 소환됩니다.",
+		ko = "플레이어가 동일 적에게 세번 공격할 때마다 <color=highlight>화염 토네이도</color>가 소환됩니다.",
 		pl = "Po trzech trafieniach w tego samego wroga ataki gracza przywołują <color=highlight>ogniste tornado</color>.",
 		ptBR = "O ataque do jogador gera um <color=highlight>tornado ígneo</color> a cada terceiro acerto no mesmo inimigo.",
 		zhCN = "玩家每命中同一个敌人3次， 掀起1股<color=highlight>火龙卷</color>。 "
@@ -8263,7 +8414,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "La <color=highlight>habilidad</color> del jugador se activa automáticamente (si se puede) cuando queda con vida una unidad del pelotón.",
 		fr = "Lorsqu’il ne reste qu’une unité d’escouade en vie, la <color=highlight>capacité</color> du joueur se déclenche automatiquement (si possible).",
 		ja = "部隊ユニットが1体だけ生存しているとき、 プレイヤーの<color=highlight>アビリティ</color>が（可能なら）自動で発動する。 ",
-		ko = "플레이어의 <color=highlight>능력은</color> 분대 유닛중 하나라도 생존해 있다면 자동으로 발동됩니다. (조건 충족시)",
+		ko = "플레이어의 <color=highlight>능력은</color> 분대 유닛 중 하나라도 생존해 있다면 자동으로 발동됩니다. (조건 충족 시)",
 		pl = "Gdy przy życiu pozostaje tylko jedna jednostka oddziału, <color=highlight>umiejętność</color> gracza aktywuje się automatycznie (jeśli to możliwe).",
 		ptBR = "A <color=highlight>habilidade</color> do jogador é ativada automaticamente (se possível) quando um membro da equipe estiver vivo.",
 		zhCN = "仅剩一个战队存活时， 玩家<color=highlight>能力</color>会在可用时自动触发。 "
@@ -8285,7 +8436,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Multiplicador de daño del jugador por unidad en la cola de reaparición",
 		fr = "Multiplicateur de dégâts du joueur par unité dans la file de réapparition",
 		ja = "リスポーンキュー内のユニット1体ごとのプレイヤーダメージ倍率",
-		ko = "대기열 유닛당 플레이어 공격력 배율",
+		ko = "대기열 유닛 한기 당 플레이어 공격력 배율",
 		pl = "Mnożnik obrażeń gracza za każdą jednostkę w kolejce odrodzenia",
 		ptBR = "Multiplicador de dano do jogador por unidade na fila de renascimento",
 		zhCN = "复活队列中的每个单位提供的玩家伤害加成"
@@ -8296,7 +8447,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Multiplicador de frecuencia de ataque del jugador por unidad en la cola de reaparición",
 		fr = "Multiplicateur de vitesse d’attaque du joueur par unité dans la file de réapparition",
 		ja = "リスポーンキュー内のユニット1体ごとのプレイヤー攻撃速度倍率",
-		ko = "대기열 유닛당 플레이어 공격 속도 배율",
+		ko = "대기열 유닛 한기 당 플레이어 공격 속도 배율",
 		pl = "Mnożnik prędkości ataku gracza za każdą jednostkę w kolejce odrodzenia",
 		ptBR = "Multiplicador de frequência de ataque do jogador por unidade na fila de renascimento",
 		zhCN = "复活队列中的每个单位提供的玩家攻击速度加成"
@@ -8307,7 +8458,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Ataques del jugador adicionales generados por muerte de unidad",
 		fr = "Attaques supplémentaires du joueur générées par mort d’unité",
 		ja = "ユニットの死亡1回あたりに発生する追加のプレイヤー攻撃",
-		ko = "사망한 유닛당 추가 생성되는 플레이어 공격",
+		ko = "사망한 유닛 한기 당 추가 생성되는 플레이어 공격",
 		pl = "Dodatkowe ataki gracza wykonywane po śmierci jednostki",
 		ptBR = "Ataques adicionais do jogador gerados por morte de unidade",
 		zhCN = "每个单位死亡时提供的额外玩家攻击次数"
@@ -8318,7 +8469,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Cuerpo a cuerpo <img=unit_icons:tag_melee,icon_size/>",
 		fr = "Corps-à-corps <img=unit_icons:tag_melee,icon_size/>",
 		ja = "近接<img=unit_icons:tag_melee,icon_size/>",
-		ko = "근접 공격 <img=unit_icons:tag_melee,icon_size/>",
+		ko = "근접 <img=unit_icons:tag_melee,icon_size/>",
 		pl = "Walka wręcz <img=unit_icons:tag_melee,icon_size/>",
 		ptBR = "Corpo a Corpo <img=unit_icons:tag_melee,icon_size/>",
 		zhCN = "近战 <img=unit_icons:tag_melee,icon_size/>"
@@ -8329,7 +8480,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Ataca a los enemigos cercanos. Es vulnerable a los ataques, pero mantiene a los enemigos ocupados.",
 		fr = "Attaque les ennemis au corps-à-corps. Cela les rend vulnérables aux attaques, mais présente l’avantage de maintenir les unités ennemies occupées.",
 		ja = "敵に接近して交戦する。 攻撃を受けやすくなるが、 敵を引き付けることができる。 ",
-		ko = "적과 근접하여 전투를 벌입니다. 적의 공격에 취약해지지만, 계속해서 적을 잡아둘 수 있습니다.",
+		ko = "적과 근접하여 전투를 벌입니다. 적의 공격에 취약해지지만, 계속해서 적을 잡아 둘 수 있습니다.",
 		pl = "Walczą z wrogami z bliska. To sprawia, że są bardzo narażeni na atak, ale z drugiej strony, odwracają uwagę wroga.",
 		ptBR = "Ataca os inimigos de perto. Isso os deixará vulneráveis ao ataque, mas manterá os inimigos ocupados.",
 		zhCN = "与敌人近距离战斗。 更容易遭到攻击， 但能牵制敌方。 "
@@ -8340,7 +8491,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "A distancia <img=unit_icons:tag_ranged,icon_size/>",
 		fr = "À distance <img=unit_icons:tag_ranged,icon_size/>",
 		ja = "遠隔<img=unit_icons:tag_ranged,icon_size/>",
-		ko = "원거리 공격 <img=unit_icons:tag_ranged,icon_size/>",
+		ko = "원거리 <img=unit_icons:tag_ranged,icon_size/>",
 		pl = "Dystansowa <img=unit_icons:tag_ranged,icon_size/>",
 		ptBR = "À Distância <img=unit_icons:tag_ranged,icon_size/>",
 		zhCN = "远程 <img=unit_icons:tag_ranged,icon_size/>"
@@ -8362,7 +8513,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Área de efecto <img=unit_icons:tag_aoe,icon_size/>",
 		fr = "Zone d’effet <img=unit_icons:tag_aoe,icon_size/>",
 		ja = "範囲攻撃<img=unit_icons:tag_aoe,icon_size/>",
-		ko = "범위 공격 <img=unit_icons:tag_aoe,icon_size/>",
+		ko = "범위 <img=unit_icons:tag_aoe,icon_size/>",
 		pl = "Ataki obszarowe <img=unit_icons:tag_aoe,icon_size/>",
 		ptBR = "Área de Efeito <img=unit_icons:tag_aoe,icon_size/>",
 		zhCN = "范围 <img=unit_icons:tag_aoe,icon_size/>"
@@ -8373,7 +8524,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Inflige daño a varios enemigos a la vez. Es más efectiva contra enjambres o grupos.",
 		fr = "Inflige des dégâts à plusieurs ennemis simultanément. Particulièrement efficace contre les ennemis groupés.",
 		ja = "一度に複数の敵にダメージを与える。 密集している敵や群れをなす敵に最も効果的。 ",
-		ko = "동시에 다수의 적을 공격합니다. 무리지어 접근하는 적들을 상대하는데 가장 효과적입니다.",
+		ko = "동시에 다수의 적을 공격합니다. 무리 지어 접근하는 적들을 상대하는데 가장 효과적입니다.",
 		pl = "Zadają obrażenia wielu wrogom naraz. Najskuteczniejsze przeciwko wrogom zbitym razem lub atakującym całą chmarą.",
 		ptBR = "Danifica diversos inimigos de uma vez. É mais eficaz contra inimigos agrupados ou contra um grande grupo deles.",
 		zhCN = "一次伤害多个敌人。 对付成群结队的敌人效果最佳。 "
@@ -8384,7 +8535,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Magia <img=unit_icons:tag_magic,icon_size/>",
 		fr = "Magie <img=unit_icons:tag_magic,icon_size/>",
 		ja = "魔法<img=unit_icons:tag_magic,icon_size/>",
-		ko = "마법 공격 <img=unit_icons:tag_magic,icon_size/>",
+		ko = "마법 <img=unit_icons:tag_magic,icon_size/>",
 		pl = "Magia <img=unit_icons:tag_magic,icon_size/>",
 		ptBR = "Magia <img=unit_icons:tag_magic,icon_size/>",
 		zhCN = "魔法 <img=unit_icons:tag_magic,icon_size/>"
@@ -8483,7 +8634,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Estos verdugos despiadados han sido creados para atacar a objetivos prioritarios. Son perfectos para cazar a unidades de élite.",
 		fr = "Spécialement entraînés pour éliminer des cibles prioritaires, ces bourreaux impitoyables sont extrêmement efficaces contre les ennemis d’élite.",
 		ja = "優先度の高い標的を仕留めるために作られた、 冷酷な処刑人。 精鋭の敵を追跡して仕留めることに長けている。 ",
-		ko = "우선 순위 목표를 노리는 냉혹한 집행자. 정예 몬스터를 추적하는 데 특화되어 있습니다.",
+		ko = "우선 순위 목표를 노리는 냉혹한 집행자. 엘리트 몬스터를 추적하는 데 특화되어 있습니다.",
 		pl = "Bezlitośni mordercy specjalizujący się w eliminowaniu priorytetowych celów. Świetnie radzą sobie z elitarnymi wrogami.",
 		ptBR = "Assassinos implacáveis que visam alvos de alta prioridade. Se sobressaem ao caçarem os inimigos elite.",
 		zhCN = "为解决目标而生的残忍处刑人。 擅长追猎精英敌人。 "
@@ -8500,7 +8651,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		zhCN = "剧团 <img=unit_icons:tag_troupe,icon_size/>"
 	},
 	stat_description_tag_troupe = {
-		de = "Effektvoll choreografierte Darbietung der Gewalt.",
+		de = "Effektvoll choreografierte Performance der Gewalt.",
 		en = "Слаженные исполнители насилия.",
 		es = "Artistas de la violencia con una coordinación perfecta.",
 		fr = "Exécutants coordonnés de la violence.",
@@ -8516,7 +8667,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Vanguardia <img=unit_icons:tag_vanguard,icon_size/>",
 		fr = "Avant-garde <img=unit_icons:tag_vanguard,icon_size/>",
 		ja = "先鋒<img=unit_icons:tag_vanguard,icon_size/>",
-		ko = "선봉 <img=unit_icons:tag_vanguard,icon_size/>",
+		ko = "뱅가드 <img=unit_icons:tag_vanguard,icon_size/>",
 		pl = "Straż przednia <img=unit_icons:tag_vanguard,icon_size/>",
 		ptBR = "Vanguarda <img=unit_icons:tag_vanguard,icon_size/>",
 		zhCN = "先锋 <img=unit_icons:tag_vanguard,icon_size/>"
@@ -8527,7 +8678,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Una unidad resistente de primera línea, siempre lista para saltar a la batalla y anclar tu formación.",
 		fr = "Toujours prêts à se jeter au combat, ces unités de première ligne sont des combattants résistants qui formeront l’ossature de votre formation.",
 		ja = "耐久性に優れ、 部隊の陣形を支える前線兵士。 いつでも戦いに身を投じる準備ができている。 ",
-		ko = "언제라도 전선에 뛰어들 준비가 되어있으며, 진형을 유지할수 있는 강력한 병력들입니다.",
+		ko = "언제라도 전선에 뛰어들 준비가 되어있으며, 진형을 유지할 수 있는 강력한 병력들입니다.",
 		pl = "Ci wytrzymali wojownicy są zawsze gotowi rzucić się do walki i stanowią podstawę twojego oddziału.",
 		ptBR = "Sempre prontos para mergulharem na batalha, eles ficam na linha de frente e são duráveis, onde moldam a sua formação.",
 		zhCN = "皮糙肉厚的前线战士， 随时准备投身战斗， 是支撑战队的骨架。 "
@@ -8538,7 +8689,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Asaltante <img=unit_icons:tag_siege,icon_size/>",
 		fr = "Siège <img=unit_icons:tag_siege,icon_size/>",
 		ja = "包囲<img=unit_icons:tag_siege,icon_size/>",
-		ko = "포위 <img=unit_icons:tag_siege,icon_size/>",
+		ko = "시즈 <img=unit_icons:tag_siege,icon_size/>",
 		pl = "Oblężenie <img=unit_icons:tag_siege,icon_size/>",
 		ptBR = "Cerco <img=unit_icons:tag_siege,icon_size/>",
 		zhCN = "围攻 <img=unit_icons:tag_siege,icon_size/>"
@@ -8582,7 +8733,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Guarda <img=unit_icons:tag_warden,icon_size/>",
 		fr = "Gardien <img=unit_icons:tag_warden,icon_size/>",
 		ja = "番人<img=unit_icons:tag_warden,icon_size/>",
-		ko = "관리인 <img=unit_icons:tag_warden,icon_size/>",
+		ko = "워든 <img=unit_icons:tag_warden,icon_size/>",
 		pl = "Strażnik <img=unit_icons:tag_warden,icon_size/>",
 		ptBR = "Vigilante <img=unit_icons:tag_warden,icon_size/>",
 		zhCN = "看守 <img=unit_icons:tag_warden,icon_size/>"
@@ -8593,7 +8744,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Una unidad de apoyo que ayuda a los aliados a desatar el caos.",
 		fr = "Unités de soutien qui renforcent les unités alliées afin qu’elles sèment le chaos à leur place.",
 		ja = "味方を強化し、 代わりに破滅をもたらす支援ユニット。 ",
-		ko = "아군이 자신을 대신해 전투에 나설수 있도록 지원하는 유닛입니다.",
+		ko = "아군이 자신을 대신해 전투에 나설 수 있도록 지원하는 유닛입니다.",
 		pl = "Jednostki wspierające, które wzmacniają sojuszników, pozwalając im wyniszczać wrogów.",
 		ptBR = "Unidades de apoio que empoderam os aliados para causarem estragos em seus nomes.",
 		zhCN = "辅助单位， 强化盟友能力， 助力他们大杀四方。 "
@@ -8626,7 +8777,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Reduce el tiempo de reaparición. Es más fuerte sobre unidades con tiempos de reaparición largos.",
 		fr = "Réduit le temps de réapparition. Plus efficace sur les unités à temps de réapparition long.",
 		ja = "リスポーン時間を短縮する。 リスポーン時間が長いユニットほど効果が高い。 ",
-		ko = "부활 시간이 감소합니다. 부활 시간이 긴 유닛일수록 더 강해집니다.",
+		ko = "부활 시간이 감소합니다. 부활 시간이 긴 유닛일수록 더 효과적입니다.",
 		pl = "Skraca czas odradzania się. Działa mocniej na jednostkach z długim czasem odradzania się.",
 		ptBR = "Reduz o tempo de renascimento. É mais forte em unidades com renascimentos longos.",
 		zhCN = "缩短复活时间。 对复活时间长的单位效果更佳。 "
@@ -8637,7 +8788,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Reduce el tiempo de reaparición. Es más fuerte sobre unidades con tiempos de reaparición cortos.",
 		fr = "Réduit le temps de réapparition. Plus efficace sur les unités à temps de réapparition court.",
 		ja = "リスポーン時間を短縮する。 リスポーン時間が短いユニットほど効果が高い。 ",
-		ko = "부활 시간이 감소합니다. 부활 시간이 짧은 유닛일수록 더 강해집니다.",
+		ko = "부활 시간이 감소합니다. 부활 시간이 짧은 유닛일수록 더 효과적입니다.",
 		pl = "Skraca czas odradzania się. Działa mocniej na jednostkach z krótkim czasem odradzania się.",
 		ptBR = "Reduz o tempo de renascimento. É mais forte em unidades com renascimentos curtos.",
 		zhCN = "缩短复活时间。 对复活时间短的单位效果更佳。 "
@@ -8681,7 +8832,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Área de efecto",
 		fr = "Zone d’effet",
 		ja = "範囲攻撃",
-		ko = "효과 범위",
+		ko = "범위 공격",
 		pl = "Ataki obszarowe",
 		ptBR = "Área de Efeito",
 		zhCN = "范围"
@@ -8736,7 +8887,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Tropa",
 		fr = "Piétaille",
 		ja = "劇団員",
-		ko = "극단",
+		ko = "트룹",
 		pl = "Trupa",
 		ptBR = "Trupe",
 		zhCN = "剧团"
@@ -8758,7 +8909,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Asaltante",
 		fr = "Siège",
 		ja = "包囲",
-		ko = "포위",
+		ko = "시즈",
 		pl = "Oblężenie",
 		ptBR = "Cerco",
 		zhCN = "围攻"
@@ -8780,7 +8931,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Guarda",
 		fr = "Gardien",
 		ja = "番人",
-		ko = "관리인",
+		ko = "워든",
 		pl = "Strażnik",
 		ptBR = "Vigilante",
 		zhCN = "看守"
@@ -8791,7 +8942,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Horda",
 		fr = "Horde",
 		ja = "大群",
-		ko = "무리",
+		ko = "호드",
 		pl = "Horda",
 		ptBR = "Horda",
 		zhCN = "部队"
@@ -8824,7 +8975,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Las pociones son potenciadores consumibles que se pueden aplicar antes de una partida.\nEsta no afectará a tu partida actual.",
 		fr = "Les potions sont des bonus à usage unique que vous pouvez appliquer avant une partie.\nCette potion n’affectera pas votre partie actuelle.",
 		ja = "ポーションは、 プレイ前に使用できる消耗型のバフだ。 \nこのポーションは現在のランには影響しない。 ",
-		ko = "포션은 실행 전에 사용할 수 있는 소모형 버프입니다. \n이 포션은 현재 진행 중인 게임에 영향을 주지 않습니다.",
+		ko = "포션은 회차를 시작하기 전에 사용할 수 있는 소모형 버프입니다. \n이 포션은 현재 진행 중인 게임에 영향을 주지 않습니다.",
 		pl = "Mikstury to zużywalne wzmocnienia, które można zastosować przed rozpoczęciem podejścia.\nTa mikstura nie wpłynie na twoje obecne podejście.",
 		ptBR = "As poções são efeitos positivos consumíveis que poderão ser aplicados antes de uma partida.\nEsta poção não afetará a sua partida atual.",
 		zhCN = "药水是一种可消耗的增益物品， 可以在每局游戏开始前使用。 \n该药水不会影响本局游戏。 "
@@ -9011,7 +9162,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Sable",
 		fr = "Épée large",
 		ja = "広刃剣",
-		ko = "브로드소드",
+		ko = "브로드 소드",
 		pl = "Pałasz",
 		ptBR = "Espada Larga",
 		zhCN = "阔剑"
@@ -9022,7 +9173,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Entrenamiento profesional",
 		fr = "Entraînement professionnel",
 		ja = "本格訓練",
-		ko = "프로페셔널 트레이닝",
+		ko = "전문 트레이닝",
 		pl = "Fachowy trening",
 		ptBR = "Treinamento Profissional",
 		zhCN = "专业训练"
@@ -9033,7 +9184,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Estrategia de pelotón",
 		fr = "Tactiques d’escouade",
 		ja = "部隊の戦術",
-		ko = "부대 전략",
+		ko = "분대 전략",
 		pl = "Strategia oddziału",
 		ptBR = "Táticas da Equipe",
 		zhCN = "战队策略"
@@ -9203,6 +9354,17 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		ptBR = "Sais Estimulantes",
 		zhCN = "嗅盐"
 	},
+	item_smoke = {
+		de = "Geräusch",
+		en = "Дым",
+		es = "Humo",
+		fr = "Fumée",
+		ja = "煙",
+		ko = "연기",
+		pl = "Dym",
+		ptBR = "Fumaça",
+		zhCN = "烟雾"
+	},
 	item_mace = {
 		de = "Streitkolben",
 		en = "Булава",
@@ -9319,7 +9481,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Trofeo espeluznante",
 		fr = "Trophée macabre",
 		ja = "不気味な戦利品",
-		ko = "소름끼치는 전리품",
+		ko = "소름 끼치는 전리품",
 		pl = "Makabryczne trofeum",
 		ptBR = "Troféu Horripilante",
 		zhCN = "诡异战利品"
@@ -9352,7 +9514,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Pluma sangrienta",
 		fr = "Plume ensanglantée",
 		ja = "血まみれの羽ペン",
-		ko = "피묻은 깃펜",
+		ko = "피 묻은 깃펜",
 		pl = "Krwawe pióro",
 		ptBR = "Pena Sangrenta",
 		zhCN = "染血羽毛笔"
@@ -10012,7 +10174,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Ajetreo séptico",
 		fr = "Frappe septique",
 		ja = "汚染の猛進",
-		ko = "패혈성 러시",
+		ko = "패혈 폭주",
 		pl = "Nagła infekcja",
 		ptBR = "Investida Séptica",
 		zhCN = "脓毒冲刺"
@@ -10177,7 +10339,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Sed de sangre",
 		fr = "Soif de sang",
 		ja = "血の渇き",
-		ko = "강한 충동",
+		ko = "피의 굶주림",
 		pl = "Żądza krwi",
 		ptBR = "Sede de Sangue",
 		zhCN = "嗜血"
@@ -10237,13 +10399,35 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		ptBR = "Enganando a Morte",
 		zhCN = "濒死佯攻"
 	},
+	item_frayed_noose = {
+		de = "Ausgefranste Schlinge",
+		en = "Изношенная петля",
+		es = "Soga raída",
+		fr = "Nœud coulant effiloché",
+		ja = "ほつれた首縄",
+		ko = "해진 올가미",
+		pl = "Postrzępiona pętla",
+		ptBR = "Laço desgastado",
+		zhCN = "磨损的绞索"
+	},
+	item_slippery = {
+		de = "Glattschlüpfrig",
+		en = "Скользкий",
+		es = "Resbaladizo",
+		fr = "Glissant",
+		ja = "すべりやすい",
+		ko = "미끄러운",
+		pl = "Śliski",
+		ptBR = "Escorregadio",
+		zhCN = "滑溜的"
+	},
 	item_splinterthorns = {
 		de = "Splitterdornen",
 		en = "Осколочные шипы",
 		es = "Espinas astilladas",
 		fr = "Épines osseuses",
 		ja = "トゲの破片",
-		ko = "질주하는 가시",
+		ko = "뼈 가시 파편",
 		pl = "Ciernie",
 		ptBR = "Lascas de Espinhos",
 		zhCN = "破碎荆棘"
@@ -10298,7 +10482,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Púas de rencor",
 		fr = "Barbelures mortelles",
 		ja = "怨念の矛先",
-		ko = "가시돋힌 말",
+		ko = "가시 돋친 말",
 		pl = "Kolce urazy",
 		ptBR = "Farpas de Ódio",
 		zhCN = "冷嘲热讽"
@@ -10496,7 +10680,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Juramento de lo salvaje",
 		fr = "Serment du Sauvage",
 		ja = "野性の誓い",
-		ko = "야만인의 맹세",
+		ko = "야생의 맹세",
 		pl = "Przysięga Dziczy",
 		ptBR = "Juramento da Natureza",
 		zhCN = "荒野之誓"
@@ -10584,7 +10768,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Unidad cuerpo a cuerpo de largo alcance con mucho retroceso. Al golpear, añade una acumulación de <color=highlight>arraigo</color> <img=stack_icons:rooted,icon_size/>.",
 		fr = "Unité au corps-à-corps à longue portée infligeant un recul important. À l’impact, ajoute un cumul d’<color=highlight>Immobilisation</color> <img=stack_icons:rooted,icon_size/>.",
 		ja = "高いノックバック能力を持つ、 長距離の近接ユニット。 命中時、 <color=highlight>拘束</color> <img=stack_icons:rooted,icon_size/>のスタックを追加する。 ",
-		ko = "원거리에서 싸우는 근접 공격 유닛이며 높은 넉백효과를 갖고 있습니다. 공격시, <color=highlight>속박</color> <img=stack_icons:rooted,icon_size/> 스택이 추가됩니다.",
+		ko = "원거리에서 싸우는 근접 공격 유닛이며 높은 넉백효과를 갖고 있습니다. 공격 시, <color=highlight>속박</color> <img=stack_icons:rooted,icon_size/> 스택이 추가됩니다.",
 		pl = "Dalekozasięgowa jednostka walki wręcz o wysokim odrzucie. Przy trafieniu zadaje punkt efektu <color=highlight>zakorzenienie</color> <img=stack_icons:rooted,icon_size/>.",
 		ptBR = "Unidade corpo a corpo de longo alcance com um grande empurrão. Ao acertar, adiciona um ponto acumulado de <color=highlight>Enraizado</color> <img=stack_icons:rooted,icon_size/>.",
 		zhCN = "长距离近战单位， 高概率击退敌人。 命中时， 施加1层<color=highlight>定身</color> <img=stack_icons:rooted,icon_size/> 状态。 "
@@ -10606,7 +10790,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Unidad a distancia con poca armadura pero una alta probabilidad de esquiva. Al golpear, añade una acumulación de <color=highlight>arraigo</color> <img=stack_icons:rooted,icon_size/>.",
 		fr = "Unité à distance disposant de peu d’armure mais d’une probabilité d’esquive élevée. Lorsqu’il touche sa cible, applique un cumul d’<color=highlight>Immobilisation</color> <img=stack_icons:rooted,icon_size/>.",
 		ja = "アーマーは少ないが、 回避率に優れている遠隔ユニット。 命中時、 <color=highlight>拘束</color> <img=stack_icons:rooted,icon_size/>のスタックを追加する。 ",
-		ko = "낮은 방어력을 가진 원거리 유닛이지만 높은 회피 능력을 가졌습니다. 공격 명중시, <color=highlight>속박</color> <img=stack_icons:rooted,icon_size/> 스택이 추가됩니다.",
+		ko = "낮은 방어력을 가진 원거리 유닛이지만 높은 회피 능력을 가졌습니다. 공격 명중 시, <color=highlight>속박</color> <img=stack_icons:rooted,icon_size/> 스택이 추가됩니다.",
 		pl = "Jednostka dystansowa z niskim pancerzem, ale wysoką szansą na unik. Przy trafieniu zadaje punkt efektu <color=highlight>zakorzenienie</color> <img=stack_icons:rooted,icon_size/>.",
 		ptBR = "Unidade à distância com pouca armadura, mas com uma alta chance de esquiva. Ao acertar, adiciona um ponto de <color=highlight>Enraizado</color> <img=stack_icons:rooted,icon_size/>.",
 		zhCN = "远程单位， 低护甲， 但闪避率高。 命中时， 施加1层<color=highlight>定身</color> <img=stack_icons:rooted,icon_size/> 状态。 "
@@ -10617,7 +10801,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Unidad a distancia con poca armadura pero una alta probabilidad de esquiva. Al golpear, añade una acumulación de <color=highlight>arraigo</color> <img=stack_icons:rooted,icon_size/> y de <color=highlight>debilidad</color> <img=stack_icons:feeble,icon_size/>.",
 		fr = "Unité à distance disposant de peu d’armure mais d’une probabilité d’esquive élevée. Lorsqu’il touche sa cible, applique un cumul d’<color=highlight>Immobilisation</color> <img=stack_icons:rooted,icon_size/> et d’<color=highlight>Affaiblissement</color> <img=stack_icons:feeble,icon_size/>.",
 		ja = "アーマーは少ないが、 回避率に優れている遠隔ユニット。 命中時、 <color=highlight>拘束</color> <img=stack_icons:rooted,icon_size/>と<color=highlight>非力</color> <img=stack_icons:feeble,icon_size/>のスタックを追加する。 ",
-		ko = "낮은 방어력을 가진 원거리 유닛이지만 높은 회피 능력을 가졌습니다. 공격 명중시, <color=highlight>속박</color> <img=stack_icons:rooted,icon_size/> 및 <color=highlight>취약</color> <img=stack_icons:feeble,icon_size/> 스택이 추가됩니다.",
+		ko = "낮은 방어력을 가진 원거리 유닛이지만 높은 회피 능력을 가졌습니다. 공격 명중 시, <color=highlight>속박</color> <img=stack_icons:rooted,icon_size/> 및 <color=highlight>취약</color> <img=stack_icons:feeble,icon_size/> 스택이 추가됩니다.",
 		pl = "Jednostka dystansowa z niskim pancerzem, ale wysoką szansą na unik. Przy trafieniu zadaje punkt efektu <color=highlight>zakorzenienie</color> <img=stack_icons:rooted,icon_size/> i <color=highlight>bezsilność</color> <img=stack_icons:feeble,icon_size/>.",
 		ptBR = "Unidade à distância com pouca armadura, mas com uma alta chance de esquiva. Ao acertar, adiciona um ponto de <color=highlight>Enraizado</color> <img=stack_icons:rooted,icon_size/> e <color=highlight>Fracote</color> <img=stack_icons:feeble,icon_size/>.",
 		zhCN = "远程单位， 低护甲， 但闪避率高。 命中时， 施加1层<color=highlight>定身</color> <img=stack_icons:rooted,icon_size/> 和<color=highlight>虚弱</color> <img=stack_icons:feeble,icon_size/> 状态。 "
@@ -10639,7 +10823,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Cura al aliado herido más cercano. La cantidad de curación aumenta con el daño.",
 		fr = "Soigne l’unité alliée blessée la plus proche. La quantité de soins dépend des dégâts reçus.",
 		ja = "負傷した味方ユニットを回復する。 回復量はダメージに比例する。 ",
-		ko = "가장 가까이에 있는 부상당한 아군을 치료합니다. 치료하는 수치는 공격력에 비례합니다.",
+		ko = "가장 가까이에 있는 다친 아군을 치료합니다. 치료하는 수치는 공격력에 비례합니다.",
 		pl = "Leczy najbliższą ranną jednostkę. Stopień wyleczenia skaluje się wraz z obrażeniami.",
 		ptBR = "Cura a unidade aliada ferida mais próxima. A quantidade de cura se escala com o dano.",
 		zhCN = "治疗最近的受伤友军单位。 治疗量与伤害成正比。 "
@@ -10650,7 +10834,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Cura a varios aliados heridos cercanos. La cantidad de curación aumenta con el daño. Los <color=crit>críticos</color> <img=damage_icon:icon_crit,icon_size/> otorgan 1 acumulación de <color=highlight>invulnerabilidad</color> <img=stack_icons:invulnerability,icon_size/> a la unidad objetivo.",
 		fr = "Soigne plusieurs unités alliées blessées à proximité. La quantité de soins dépend des dégâts reçus. Les <color=crit>coups critiques</color> <img=damage_icon:icon_crit,icon_size/> confèrent 1 cumul d’<color=highlight>Invulnérabilité</color> <img=stack_icons:invulnerability,icon_size/> à l’unité ciblée.",
 		ja = "近くの味方ユニット複数体を回復する。 回復量はダメージに比例する。 <color=crit>クリティカル</color> <img=damage_icon:icon_crit,icon_size/>の場合、 対象のユニットに<color=highlight>無敵</color> <img=stack_icons:invulnerability,icon_size/>を1スタック与える。 ",
-		ko = "가장 가까이에 있는 복수의 부상당한 아군을 치료합니다. 치료하는 수치는 공격력에 비례합니다. <color=crit>치명</color> <img=damage_icon:icon_crit,icon_size/>은 대상 유닛에게 1개의 <color=highlight>취약</color> <img=stack_icons:invulnerability,icon_size/>스택을 부여합니다.",
+		ko = "가장 가까이에 있는 복수의 다친 아군을 치료합니다. 치료하는 수치는 공격력에 비례합니다. <color=crit>치명</color> <img=damage_icon:icon_crit,icon_size/>은 대상 유닛에게 1개의 <color=highlight>무적</color> <img=stack_icons:invulnerability,icon_size/>스택을 부여합니다.",
 		pl = "Leczy pobliskie jednostki sojusznicze. To, w jakim stopniu je uleczy, skaluje się wraz z obrażeniami. <color=crit>Ciosy kryt.</color> <img=damage_icon:icon_crit,icon_size/> dają 1 pkt efektu <color=highlight>niewrażliwość</color> <img=stack_icons:invulnerability,icon_size/> celowi.",
 		ptBR = "Cura diversas unidades aliadas nas proximidades. A quantidade de cura se escala com o dano. Os <color=crit>críticos</color> <img=damage_icon:icon_crit,icon_size/> concedem 1 ponto acumulado de <color=highlight>Invulnerabilidade</color> <img=stack_icons:invulnerability,icon_size/> para a unidade-alvo.",
 		zhCN = "治疗附近多个友方单位。 治疗量与伤害成正比。 <color=crit>暴击</color> <img=damage_icon:icon_crit,icon_size/> 向目标单位施加1层<color=highlight>无敌</color> <img=stack_icons:invulnerability,icon_size/> 状态。 "
@@ -10672,7 +10856,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Unidad cuerpo a cuerpo con mucha armadura. Inflige poco daño con el ataque de golpe con escudo.",
 		fr = "Unité au corps-à-corps lourdement blindée. Inflige des dégâts modérés en frappant avec son bouclier.",
 		ja = "重武装の近接ユニット。 盾を叩きつける攻撃で、 小ダメージを与える。 ",
-		ko = "중갑을 두른 근접유닛입니다. 방패를 휘둘러 낮은 대미지를 줍니다.",
+		ko = "중갑을 두른 근접 유닛입니다. 방패를 휘둘러 낮은 대미지를 줍니다.",
 		pl = "Jednostka walki wręcz w ciężkiej zbroi. Zadaje niskie obrażenia, uderzając tarczą.",
 		ptBR = "Unidade corpo a corpo muito blindada. Causa um baixo dano com um ataque de escudo.",
 		zhCN = "重甲近战单位。 用盾牌猛击敌人， 造成少量伤害。 "
@@ -10683,7 +10867,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Unidad cuerpo a cuerpo con mucha armadura. Inflige poco daño con el ataque de golpe con escudo. Al morir, otorga 3 acumulaciones de <color=highlight>escudo</color> <img=stack_icons:shielded,icon_size/> a todos los aliados.",
 		fr = "Unité au corps-à-corps lourdement blindée. Inflige des dégâts modérés en frappant avec son bouclier. Lorsqu’il meurt, confère 3 cumuls de <color=highlight>Protégé</color> <img=stack_icons:shielded,icon_size/> à toutes les unités alliées.",
 		ja = "重武装の近接ユニット。 盾を叩きつける攻撃で、 小ダメージを与える。 死亡時、 味方ユニット全員に<color=highlight>防護</color> <img=stack_icons:shielded,icon_size/>を3スタック与える。 ",
-		ko = "중갑을 두른 근접유닛입니다. 방패를 휘둘러 낮은 대미지를 줍니다. 사망시, 모든 아군 유닛에게 <color=highlight>보호막</color> <img=stack_icons:shielded,icon_size/> 3 스택을 부여합니다.",
+		ko = "중갑을 두른 근접 유닛입니다. 방패를 휘둘러 낮은 대미지를 줍니다. 사망 시, 모든 아군 유닛에게 <color=highlight>보호막</color> <img=stack_icons:shielded,icon_size/> 3 스택을 부여합니다.",
 		pl = "Jednostka walki wręcz w ciężkiej zbroi. Zadaje niskie obrażenia, uderzając tarczą. Gdy ginie, daje 3 pkt efektu <color=highlight>tarcza</color> <img=stack_icons:shielded,icon_size/> wszystkim jednostkom sojuszniczym.",
 		ptBR = "Unidade corpo a corpo muito blindada. Causa um baixo dano com um ataque de escudo. Ao morrer, concede 3 pontos acumulativos de <color=highlight>Blindado</color> <img=stack_icons:shielded,icon_size/> para todas as unidades aliadas.",
 		zhCN = "重甲近战单位。 用盾牌猛击敌人， 造成少量伤害。 死亡时， 向所有友方单位施加3层<color=highlight>防护</color> <img=stack_icons:shielded,icon_size/> 状态。 "
@@ -10716,7 +10900,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Ballestero",
 		fr = "Baliste",
 		ja = "バリスタ兵",
-		ko = "노포",
+		ko = "발리스타",
 		pl = "Balista",
 		ptBR = "Balista",
 		zhCN = "弩炮手"
@@ -10760,7 +10944,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Explota cuando está cerca de un enemigo e inflige daño de área.",
 		fr = "Explose à proximité d’un ennemi, infligeant des dégâts d’effet de zone.",
 		ja = "敵の近くで爆発し、 範囲ダメージを与える。 ",
-		ko = "적 근처에서 폭발하며, 범위 피해를 입힙니다.",
+		ko = "적 근처에서 폭발하며, 범위 대미지를 줍니다.",
 		pl = "Wybucha, gdy znajdzie się w pobliżu wroga, zadając obrażenia obszarowe.",
 		ptBR = "Explode quando se aproximar de um inimigo, causando dano em sua área de efeito.",
 		zhCN = "靠近敌方时爆炸， 造成范围伤害。 "
@@ -10771,7 +10955,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Explota cuando está cerca de un enemigo e inflige daño de área. Las unidades golpeadas sufren 1 acumulación de <color=highlight>quemadura</color> <img=stack_icons:burn,icon_size/>.",
 		fr = "Explose à proximité d’un ennemi, infligeant des dégâts d’effet de zone. Les unités touchées obtiennent 1 cumul de <color=highlight>Brûlure</color> <img=stack_icons:burn,icon_size/>.",
 		ja = "敵の近くで爆発し、 範囲ダメージを与える。 衝撃を受けたユニットは、 <color=highlight>火傷</color> <img=stack_icons:burn,icon_size/>を1スタック獲得する。 ",
-		ko = "적 근처에서 폭발하며, 범위 피해를 입힙니다. 폭발 범위에 있던 유닛들은 <color=highlight>화상</color> <img=stack_icons:burn,icon_size/> 스택이 1 추가됩니다.",
+		ko = "적 근처에서 폭발하며, 범위 대미지를 눕니다. 폭발 범위에 있던 유닛들은 <color=highlight>화상</color> <img=stack_icons:burn,icon_size/> 스택이 1 추가됩니다.",
 		pl = "Wybucha, gdy znajdzie się w pobliżu wroga, zadając obrażenia obszarowe. Dotknięte jednostki otrzymują 1 pkt efektu <color=highlight>oparzenie</color> <img=stack_icons:burn,icon_size/>",
 		ptBR = "Explode quando se aproximar de um inimigo, causando dano em sua área de efeito. As unidades impactadas ganham 1 ponto acumulativo de <color=highlight>Queimação</color> <img=stack_icons:burn,icon_size/>",
 		zhCN = "靠近敌方时爆炸， 造成范围伤害。 受到冲击的单位叠加1层<color=highlight>烧伤</color> <img=stack_icons:burn,icon_size/> 状态。 "
@@ -10826,7 +11010,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Unidad con mucha salud y mucho daño, pero con ataques muy lentos. Sus ataques infligen daño de área.",
 		fr = "PV et dégâts élevés, mais vitesse d’attaque très lente. Les attaques infligent des dégâts d’effet de zone.",
 		ja = "HPと与ダメージが多いが、 攻撃速度は非常に遅い。 範囲ダメージを与える。 ",
-		ko = "높은 체력과 높은 공격력을 가졌지만, 공격 속도가 느립니다. 일정 범위에 대미지를 줍니다.",
+		ko = "높은 체력과 높은 공격력을 가졌지만, 공격 속도가 느립니다. 범위 대미지를 줍니다..",
 		pl = "Ma dużo zdrowia i zadaje imponujące obrażenia, ale atakuje bardzo wolno. Jego ataki zadają obrażenia obszarowe.",
 		ptBR = "Saúde e dano são altos, mas tem uma frequência de ataque muito lenta. Os ataques causam dano na sua área de efeito.",
 		zhCN = "高生命值， 高伤害， 但攻击速度极慢。 攻击造成范围伤害。 "
@@ -10837,7 +11021,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Tambor de guerra",
 		fr = "Tambour de guerre",
 		ja = "戦の鼓手",
-		ko = "전장의 드러머",
+		ko = "전장의 고수",
 		pl = "Dobosz",
 		ptBR = "Tambor de Guerra",
 		zhCN = "战鼓手"
@@ -10848,7 +11032,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Realiza un único ataque de área cuerpo a cuerpo.",
 		fr = "Lance une attaque au corps-à-corps unique avec zone d’effet.",
 		ja = "近接範囲攻撃を1回行う。 ",
-		ko = "일정 범위에 단 한번의 근접 공격을 시전합니다.",
+		ko = "한번의 근접 범위 대미지 공격을 시전합니다.",
 		pl = "Wykonuje pojedynczy atak obszarowy walki wręcz.",
 		ptBR = "Realiza um ataque único em sua área de efeito.",
 		zhCN = "施加1次近战范围攻击。 "
@@ -10859,18 +11043,18 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Realiza una secuencia de 3 ataques de área cuerpo a cuerpo.",
 		fr = "Lance une série de trois attaques au corps-à-corps avec zone d’effet.",
 		ja = "近接範囲攻撃を3回連続で行う。 ",
-		ko = "일정 범위에 세번의 근접 공격을 시전합니다.",
+		ko = "세번의 근접 범위 대미지 공격을 시전합니다.",
 		pl = "Wykonuje sekwencję trzech ataków obszarowych walki wręcz.",
 		ptBR = "Realiza uma sequência de três ataques em sua área de efeito.",
 		zhCN = "连续施加3次近战范围攻击。 "
 	},
 	unit_description_war_drummer3 = {
-		de = "Führt eine Folge von drei Nahkampfangriffen mit Flächenschaden aus. Gewährt bei einer Tötung bis zu 3 Verbündeten in der Nähe 1 Stapel <color=highlight>Raserei</color> <img=stack_icons:frenzy,icon_size/>.",
+		de = "Führt eine Folge von drei Nahkampfangriffen mit Flächenschaden aus. Gewährt bei einem Kill 1 Stapel <color=highlight>Raserei</color> <img=stack_icons:frenzy,icon_size/> an bis zu 3 Verbündete in der Nähe.",
 		en = "Совершает серию из четырёх атак ближнего боя по площади. При убийстве дарует до 3 ближайшим союзникам 1 эффект <color=highlight>Ярости</color> <img=stack_icons:frenzy,icon_size/>.",
 		es = "Realiza una secuencia de 4 ataques de área cuerpo a cuerpo. Al matar, otorga 1 acumulación de <color=highlight>frenesí</color> <img=stack_icons:frenzy,icon_size/> hasta a 3 aliados cercanos.",
 		fr = "Lance une série de quatre attaques au corps-à-corps avec zone d’effet. Lorsque l’unité est tuée, confère 1 cumul de <color=highlight>Frénésie</color> <img=stack_icons:frenzy,icon_size/> à jusqu’à 3 unités alliées proches.",
 		ja = "近接範囲攻撃を4回連続で行う。 キル時、 近くの味方最大3体に<color=highlight>狂乱</color> <img=stack_icons:frenzy,icon_size/>を1スタック与える。 ",
-		ko = "일정 범위에 네번의 근접 공격을 시전합니다. 사망시, 최대 3명 아군 유닛에게 <color=highlight>광란</color> <img=stack_icons:frenzy,icon_size/> 1 스택을 부여합니다.",
+		ko = "일정 범위에 네 번의 근접 범위 공격을 시전합니다. 사망 시, 최대 3명 아군 유닛에게 <color=highlight>광란</color> <img=stack_icons:frenzy,icon_size/> 1 스택을 부여합니다.",
 		pl = "Wykonuje sekwencję czterech ataków obszarowych walki wręcz. Po zabiciu wroga daje 1 punkt efektu <color=highlight>szał</color> <img=stack_icons:frenzy,icon_size/> maks. 3 pobliskim jednostkom.",
 		ptBR = "Realiza uma sequência de quatro ataques em sua área de efeito. Ao morrer, concede 1 ponto acumulativo de <color=highlight>Frenesi</color> <img=stack_icons:frenzy,icon_size/> para até 3 aliados nas proximidades.",
 		zhCN = "连续施加4次近战范围攻击。 击杀敌方时， 向附近最多3个友方单位叠加1层<color=highlight>狂乱</color> <img=stack_icons:frenzy,icon_size/> 状态。 "
@@ -10942,7 +11126,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		zhCN = "施加一次低伤害的范围攻击， 使敌方身上的所有<color=bad_red>负面状态层数</color>增加1层。 "
 	},
 	unit_description_jester3 = {
-		de = "Führt einen schwachen Flächenangriff aus, der alle <color=bad_red>negativen Stapel</color> bei Gegnern um 1 erhöht. Bei einer Tötung werden die <color=good_green>positiven Stapel</color> aller verbündeten Einheiten in der Nähe um 1 erhöht.",
+		de = "Führt einen schwachen Flächenangriff aus, der alle <color=bad_red>negativen Stapel</color> bei Gegnern um 1 erhöht. Bei einem Kill werden die <color=good_green>positiven Stapel</color> aller verbündeten Einheiten in der Nähe um 1 erhöht.",
 		en = "Наносит слабый удар по площади, увеличивая все <color=bad_red>отрицательные эффекты</color> на врагах на 1. При убийстве все ближайшие союзники получают +1 ко всем своим <color=good_green>положительным эффектам</color>.",
 		es = "Inflige un ataque de área débil que aumenta en 1 todas las <color=bad_red>acumulaciones negativas</color> de los enemigos. Al matar, aumenta en 1 todas las <color=good_green>acumulaciones positivas</color> de las unidades aliadas cercanas.",
 		fr = "Lance une faible attaque de zone qui augmente de 1 tous les <color=bad_red>cumuls négatifs</color> sur les ennemis. Lors d’une élimination, toutes les unités alliées proches voient leurs <color=good_green>cumuls positifs</color> augmentés de 1.",
@@ -10969,7 +11153,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Lanza una granada que inflige daño de área.",
 		fr = "Lance une grenade infligeant des dégâts de zone.",
 		ja = "範囲ダメージを与える手榴弾を投げる。 ",
-		ko = "일정 범위에 대미지를 주는 수류탄을 던집니다.",
+		ko = "범위 대미지를 주는 수류탄을 던집니다.",
 		pl = "Rzuca granatem, który zadaje obrażenia obszarowe.",
 		ptBR = "Lança uma granada que causará dano em sua área de efeito.",
 		zhCN = "投掷1枚手榴弹， 造成范围伤害。 "
@@ -10980,7 +11164,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Lanza una granada que inflige daño de área y otorga 1 acumulación de <color=highlight>quemadura</color> <img=stack_icons:burn,icon_size/> al golpear.",
 		fr = "Lance une grenade infligeant des dégâts de zone et appliquant 1 cumul de <color=highlight>Brûlure</color> <img=stack_icons:burn,icon_size/> à l’impact.",
 		ja = "範囲ダメージを与える手榴弾を投げ、 命中時、 <color=highlight>火傷</color> <img=stack_icons:burn,icon_size/>を1スタック与える。 ",
-		ko = "일정 범위에 대미지를 주는 수류탄을 던지며, 적에게 명중시 <color=highlight>화상</color> <img=stack_icons:burn,icon_size/> 1 스택을 부여합니다.",
+		ko = "범위 대미지를 주는 수류탄을 던지며, 적에게 명중 시 <color=highlight>화상</color> <img=stack_icons:burn,icon_size/> 1 스택을 부여합니다.",
 		pl = "Rzuca granatem, który zadaje obrażenia obszarowe, zadając 1 pkt efektu <color=highlight>oparzenie</color> <img=stack_icons:burn,icon_size/> przy trafieniu.",
 		ptBR = "Lança uma granada que causará dano em sua área de efeito, aplicando 1 ponto acumulativo de <color=highlight>Queimação</color> <img=stack_icons:burn,icon_size/> ao atingir.",
 		zhCN = "投掷1枚手榴弹， 造成范围伤害。 命中时， 叠加1层<color=highlight>烧伤</color> <img=stack_icons:burn,icon_size/> 状态。 "
@@ -10991,7 +11175,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Lanza una granada que inflige daño de área y se divide en varias granadas más pequeñas. Todas otorgan 1 acumulación de <color=highlight>quemadura</color> <img=stack_icons:burn,icon_size/> al golpear.",
 		fr = "Lance une grenade infligeant des dégâts de zone et se divisant en plusieurs grenades de plus petite taille. Chacune applique 1 cumul de <color=highlight>Brûlure</color> <img=stack_icons:burn,icon_size/> à l’impact.",
 		ja = "範囲ダメージを与える手榴弾を投げ、 複数の手榴弾に分裂させる。 命中時、 すべてに<color=highlight>火傷</color> <img=stack_icons:burn,icon_size/>を1スタック与える。 ",
-		ko = "일정 범위에 대미지를 주는 수류탄을 던지며, 해당 수류탄은 작은 여러개의 수류탄으로 쪼개집니다. 폭발 범위에 있던 모든 유닛들은 <color=highlight>화상</color> <img=stack_icons:burn,icon_size/> 스택이 1 추가됩니다.",
+		ko = "범위 대미지를 주는 수류탄을 던지며, 해당 수류탄은 작은 여러 개의 수류탄으로 쪼개집니다. 폭발 범위에 있던 모든 유닛들은 <color=highlight>화상</color> <img=stack_icons:burn,icon_size/> 스택이 1 추가됩니다.",
 		pl = "Rzuca granatem, który zadaje obrażenia obszarowe i rozpada się na wiele mniejszych granatów. Każdy z nich zadaje 1 pkt efektu <color=highlight>oparzenie</color> <img=stack_icons:burn,icon_size/> przy trafieniu.",
 		ptBR = "Lança uma granada que causará dano em sua área de efeito, e se divide em múltiplas granadas pequenas. Todas aplicarão 1 ponto acumulativo de <color=highlight>Queimação</color> <img=stack_icons:burn,icon_size/> ao atingir.",
 		zhCN = "投掷1枚手榴弹， 造成范围伤害， 并分裂成多个小手榴弹。 每个手榴弹命中时， 均叠加1层<color=highlight>烧伤</color> <img=stack_icons:burn,icon_size/> 状态。 "
@@ -11024,7 +11208,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "<color=highlight>Inspira</color> a 3 unidades cercanas y les otorga 1 acumulación de poder <img=stack_icons:power,icon_size/> y de escudo <img=stack_icons:shielded,icon_size/>.",
 		fr = "<color=highlight>Inspire</color> trois unités proches, leur conférant un cumul de Puissance <img=stack_icons:power,icon_size/> et Protection <img=stack_icons:shielded,icon_size/>.",
 		ja = "近くのユニット3体を<color=highlight>鼓舞</color>し、 そのユニットに力<img=stack_icons:power,icon_size/>と防護<img=stack_icons:shielded,icon_size/>を1スタック与える。 ",
-		ko = "근처의 세개 유닛을 <color=highlight>고무</color>시키고, 힘 <img=stack_icons:power,icon_size/> 및 보호막 <img=stack_icons:shielded,icon_size/> 스택을 1개 부여합니다.",
+		ko = "근처의 세 개 유닛을 <color=highlight>고무</color>시키고, 힘 <img=stack_icons:power,icon_size/> 및 보호막 <img=stack_icons:shielded,icon_size/> 스택을 1개 부여합니다.",
 		pl = "<color=highlight>Inspiruje</color> trzy pobliskie jednostki, dając im punkt efektu potęga <img=stack_icons:power,icon_size/> i punkt efektu tarcza<img=stack_icons:shielded,icon_size/>",
 		ptBR = "<color=highlight>Inspira</color> três unidades nas proximidades, concedendo a elas um acúmulo de Força <img=stack_icons:power,icon_size/> e Blindado <img=stack_icons:shielded,icon_size/>",
 		zhCN = "<color=highlight>鼓舞</color>附近3个单位， 对其施加1层力量 <img=stack_icons:power,icon_size/> 和防护 <img=stack_icons:shielded,icon_size/> 状态。 "
@@ -11035,7 +11219,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "<color=highlight>Inspira</color> a 5 unidades cercanas y les otorga 1 acumulación de poder <img=stack_icons:power,icon_size/>, de escudo <img=stack_icons:shielded,icon_size/> y de frenesí <img=stack_icons:frenzy,icon_size/>. Al morir, <shakeletters>todas</shakeletters> las unidades aliadas obtienen estas acumulaciones.",
 		fr = "<color=highlight>Inspire</color> cinq unités proches, leur conférant un cumul de Puissance <img=stack_icons:power,icon_size/>, Protection <img=stack_icons:shielded,icon_size/> et Frénésie <img=stack_icons:frenzy,icon_size/>. Lorsque l’unité meurt, <shakeletters>toutes</shakeletters> les unités alliées gagnent ces bonus.",
 		ja = "近くのユニット5体を<color=highlight>鼓舞</color>し、 そのユニットに力<img=stack_icons:power,icon_size/>と防護<img=stack_icons:shielded,icon_size/>と狂乱<img=stack_icons:frenzy,icon_size/>を1スタック与える。 死亡時、 味方ユニット<shakeletters>全員</shakeletters>がこのスタックを獲得する。 ",
-		ko = "근처의 다섯개 유닛을 <color=highlight>고무</color>시키고, 힘 <img=stack_icons:power,icon_size/>, 보호막 <img=stack_icons:shielded,icon_size/> 및 광란 <img=stack_icons:frenzy,icon_size/> 스택을 1개 부여합니다. 사망하면 <shakeletters>모든</shakeletters> 아군 유닛들이 위의 버프들을 획득합니다.",
+		ko = "근처의 다섯 개 유닛을 <color=highlight>고무</color>시키고, 힘 <img=stack_icons:power,icon_size/>, 보호막 <img=stack_icons:shielded,icon_size/> 및 광란 <img=stack_icons:frenzy,icon_size/> 스택을 1개 부여합니다. 사망하면 <shakeletters>모든</shakeletters> 아군 유닛들이 위의 버프들을 획득합니다.",
 		pl = "<color=highlight>Inspiruje</color> pięć pobliskich jednostek, dając im po punkcie efektów potęga <img=stack_icons:power,icon_size/>, tarcza <img=stack_icons:shielded,icon_size/> i szał <img=stack_icons:frenzy,icon_size/>. Gdy ginie, <shakeletters>wszystkie</shakeletters> jednostki sojusznicze otrzymują te efekty.",
 		ptBR = "<color=highlight>Inspira</color> cinco unidades nas proximidades, concedendo a elas um acúmulo de Força <img=stack_icons:power,icon_size/>, Blindado <img=stack_icons:shielded,icon_size/> e Frenesi <img=stack_icons:frenzy,icon_size/>. Ao morrerem, <shakeletters>todas</shakeletters> as unidades aliadas recebem estes pontos acumulados.",
 		zhCN = "<color=highlight>鼓舞</color>附近5个单位， 对其施加1层力量 <img=stack_icons:power,icon_size/>、 防护 <img=stack_icons:shielded,icon_size/> 和狂乱 <img=stack_icons:frenzy,icon_size/> 状态。 死亡后， <shakeletters>全体</shakeletters>友方单位均获得上述状态。 "
@@ -11112,7 +11296,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Rata de hueso",
 		fr = "Rat d’ossements",
 		ja = "骨ネズミ",
-		ko = "해골쥐",
+		ko = "해골 쥐",
 		pl = "Kościany szczur",
 		ptBR = "Rato Esquelético",
 		zhCN = "骨鼠"
@@ -11134,7 +11318,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Pequeña y débil, pero con mucha velocidad de ataque. Al morir, se divide en <color=highlight>5 ratas de hueso</color>.",
 		fr = "Petit et faible, mais attaque rapidement. À la mort, se divise en <color=highlight>5 rats d’ossements</color>.",
 		ja = "小さくて弱いが、 攻撃速度が速い。 死亡時、 <color=highlight>骨ネズミ5体</color>に分裂する。 ",
-		ko = "작고 약하지만 공격 속도가 빠릅니다. 죽으면 <color=highlight>해골쥐 5마리</color>로 분열합니다.",
+		ko = "작고 약하지만 공격 속도가 빠릅니다. 죽으면 <color=highlight>해골 쥐 5마리</color>로 분열합니다.",
 		pl = "Mały i słaby, ale atakuje bardzo szybko. Po śmierci rozpada się na <color=highlight>5 kościanych szczurów</color>.",
 		ptBR = "Ele é pequeno e fraco, com uma velocidade de ataque rápida. Ao morrer, se divide em <color=highlight>5 Ratos Esqueléticos</color>.",
 		zhCN = "瘦小羸弱， 但攻击速度快。 死亡时， 分裂为<color=highlight>5只骨鼠</color>。 "
@@ -11151,7 +11335,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		zhCN = "扒手"
 	},
 	unit_description_cutpurse = {
-		de = "Hat <color=highlight>bei einer Tötung</color> eine 50%ige Chance, eine Dukate <img=HUD:money_icon,icon_size/> fallen zu lassen.",
+		de = "Hat <color=highlight>bei einem Kill</color> eine 50%ige Chance, eine Dukate <img=HUD:money_icon,icon_size/> fallen zu lassen.",
 		en = "С вероятностью 50% роняет дукат <img=HUD:money_icon,icon_size/> <color=highlight>при убийстве</color>.",
 		es = "<color=highlight>Al matar</color>, tiene un 50 % de probabilidad de soltar un ducado <img=HUD:money_icon,icon_size/>.",
 		fr = "A 50 % de probabilité de faire apparaître un ducat <img=HUD:money_icon,icon_size/> <color=highlight>lors d’une élimination</color>.",
@@ -11162,12 +11346,12 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		zhCN = "<color=highlight>击杀</color>时， 有50%几率掉落一枚达卡金币<img=HUD:money_icon,icon_size/>。 "
 	},
 	unit_description_cutpurse3 = {
-		de = "Hat <color=highlight>bei einer Tötung</color> und bei <color=highlight>Krit. Treffern</color> <img=damage_icon:icon_crit,icon_size/> eine 50%ige Chance, eine Dukate <img=HUD:money_icon,icon_size/> fallen zu lassen.",
+		de = "Hat <color=highlight>bei einem Kill</color> und <color=highlight>Krit. Treffer</color> <img=damage_icon:icon_crit,icon_size/> eine 50%ige Chance, eine Dukate <img=HUD:money_icon,icon_size/> fallen zu lassen.",
 		en = "С вероятностью 50% роняет дукат <img=HUD:money_icon,icon_size/> <color=highlight>при убийстве</color> и <color=highlight>при крите</color> <img=damage_icon:icon_crit,icon_size/>.",
 		es = "Tiene un 50 % de probabilidad de soltar un ducado <img=HUD:money_icon,icon_size/> <color=highlight>al matar</color> y <color=highlight>al infligir daño crítico</color> <img=damage_icon:icon_crit,icon_size/>.",
 		fr = "A 50 % de probabilité de faire apparaître un ducat<img=HUD:money_icon,icon_size/> <color=highlight>lors d’une élimination</color> ou d’un <color=highlight>coup critique</color> <img=damage_icon:icon_crit,icon_size/>.",
 		ja = "<color=highlight>キル</color>時と<color=highlight>クリティカル</color> <img=damage_icon:icon_crit,icon_size/>時、 50%の確率でダカット<img=HUD:money_icon,icon_size/>を1枚ドロップする。 ",
-		ko = "<color=highlight>처치</color> 및 <color=highlight>치명타</color> <img=damage_icon:icon_crit,icon_size/> 를 명중시카묜 50% 확률로 두카트<img=HUD:money_icon,icon_size/>를 떨어뜨립니다.",
+		ko = "<color=highlight>적 처치</color> 및 <color=highlight>치명타</color> <img=damage_icon:icon_crit,icon_size/> 를 적중시키면 50% 확률로 두카트<img=HUD:money_icon,icon_size/>를 드랍합니다.",
 		pl = "Ma 50% szansy na upuszczenie dukata <img=HUD:money_icon,icon_size/> <color=highlight>po zabiciu</color> i <color=highlight>przy trafieniu krytycznym</color> <img=damage_icon:icon_crit,icon_size/>.",
 		ptBR = "Tem 50% de chance de soltar um ducado <img=HUD:money_icon,icon_size/> <color=highlight>ao matar</color> e ao acertar um <color=highlight>crítico</color> <img=damage_icon:icon_crit,icon_size/>.",
 		zhCN = "<color=highlight>击杀</color>和<color=highlight>暴击</color> <img=damage_icon:icon_crit,icon_size/>时， 有50%几率掉落一枚达卡金币<img=HUD:money_icon,icon_size/>。 "
@@ -11195,7 +11379,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		zhCN = "对受伤的敌人造成更多伤害（根据敌方失去的生命值， 最多可提升400%伤害）。 "
 	},
 	unit_description_assassin3 = {
-		de = "Hat <color=highlight>bei einer Tötung</color> eine 50%ige Chance, ein Korpuskel <img=HUD:xp_icon,icon_size/> fallen zu lassen. Fügt verwundeten Gegnern mehr Schaden zu (bis zu +400 % je nach fehlender Gesundheit).",
+		de = "Hat <color=highlight>bei einem Kill</color> eine 50%ige Chance ein Korpuskel <img=HUD:xp_icon,icon_size/> fallen zu lassen. Fügt verwundeten Gegnern mehr Schaden zu (bis zu +400 % je nach fehlender Gesundheit).",
 		en = "С вероятностью 50% роняет корпускулу <img=HUD:xp_icon,icon_size/> <color=highlight>при убийстве</color>. Наносит больше урона раненым врагам, вплоть до +400% в зависимости от недостающего им здоровья.",
 		es = "<color=highlight>Al matar</color>, tiene un 50 % de probabilidad de soltar un corpúsculo <img=HUD:xp_icon,icon_size/>. Inflige más daño a los enemigos heridos (hasta un +400 % más en función de la salud que les falte).",
 		fr = "A 50 % de probabilité de faire apparaître un corpuscule <img=HUD:xp_icon,icon_size/> <color=highlight>lors d’une élimination</color>. Inflige davantage de dégâts aux ennemis blessés (jusqu’à +400 %, en fonction des PV manquants de l’ennemi).",
@@ -11222,7 +11406,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Lanza una bola de fuego que inflige quemadura <img=stack_icons:burn,icon_size/> al golpear.",
 		fr = "Lance une boule de feu qui inflige Brûlure <img=stack_icons:burn,icon_size/> à l’impact.",
 		ja = "火球を1つ投げ、 命中時に火傷<img=stack_icons:burn,icon_size/>を与える。 ",
-		ko = "화염구를 던지며 적에게 화상 <img=stack_icons:burn,icon_size/> 대미지를 입힙니다.",
+		ko = "파이어 볼을 던지며 적에게 화상 <img=stack_icons:burn,icon_size/> 대미지를 입힙니다.",
 		pl = "Rzuca kulą ognia, która zadaje oparzenie <img=stack_icons:burn,icon_size/> po trafieniu.",
 		ptBR = "Lança uma bola de fogo que causa a Queimação <img=stack_icons:burn,icon_size/> ao atingir.",
 		zhCN = "投掷1枚火球， 命中时造成烧伤 <img=stack_icons:burn,icon_size/> 状态。 "
@@ -11233,7 +11417,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Lanza 3 bolas de fuego que infligen quemadura <img=stack_icons:burn,icon_size/> al golpear.",
 		fr = "Lance 3 boules de feu qui infligent Brûlure <img=stack_icons:burn,icon_size/> à l’impact.",
 		ja = "火球を3つ投げ、 命中時に火傷<img=stack_icons:burn,icon_size/>を与える。 ",
-		ko = "화염구3개를 던져 적에게 화상 <img=stack_icons:burn,icon_size/> 대미지를 입힙니다.",
+		ko = "파이어 볼 3개를 던져 적에게 화상 <img=stack_icons:burn,icon_size/> 대미지를 입힙니다.",
 		pl = "Rzuca 3 kulami ognia, które zadają oparzenie <img=stack_icons:burn,icon_size/>, gdy trafiają.",
 		ptBR = "Lança 3 bolas de fogo que causam a Queimação <img=stack_icons:burn,icon_size/> ao atingir.",
 		zhCN = "投掷3枚火球， 命中时造成烧伤 <img=stack_icons:burn,icon_size/> 状态。 "
@@ -11266,7 +11450,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Lanza 1 fragmento de hielo que inflige <color=cold>enfriamiento</color> <img=stack_icons:chilled,icon_size/> al golpear.",
 		fr = "Lance un éclat de glace qui applique <color=cold>Engourdissement</color><img=stack_icons:chilled,icon_size/> à l’impact.",
 		ja = "氷の欠片を投げ、 命中時に<color=cold>冷気</color> <img=stack_icons:chilled,icon_size/>を与える。 ",
-		ko = "명중시 <color=cold>냉기</color> <img=stack_icons:chilled,icon_size/> 를 유발하는 얼음 조각을 발사합니다.",
+		ko = "명중 시 <color=cold>냉기</color> <img=stack_icons:chilled,icon_size/> 를 유발하는 얼음 조각을 발사합니다.",
 		pl = "Rzuca odłamkiem lodu, który przy trafieniu zadaje efekt <color=cold>wychłodzenie</color><img=stack_icons:chilled,icon_size/>.",
 		ptBR = "Arremessa um fragmento de gelo que aplica a condição <color=cold>Refrigerado</color><img=stack_icons:chilled,icon_size/> ao acertar.",
 		zhCN = "投掷1片冰晶， 命中时施加<color=cold>寒气</color> <img=stack_icons:chilled,icon_size/> 状态。 "
@@ -11277,7 +11461,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Lanza 3 fragmentos de hielo que infligen <color=cold>enfriamiento</color> <img=stack_icons:chilled,icon_size/> al golpear.",
 		fr = "Lance 3 éclats de glace qui appliquent <color=cold>Engourdissement</color><img=stack_icons:chilled,icon_size/> à l’impact.",
 		ja = "氷の欠片を3つ投げ、 命中時に<color=cold>冷気</color> <img=stack_icons:chilled,icon_size/>を与える。 ",
-		ko = "명중시 <color=cold>냉기</color> <img=stack_icons:chilled,icon_size/> 를 유발하는 얼음 조각 3개를 발사합니다.",
+		ko = "명중 시 <color=cold>냉기</color> <img=stack_icons:chilled,icon_size/> 를 유발하는 얼음 조각 3개를 발사합니다.",
 		pl = "Rzuca 3 odłamki lodu, które przy trafieniu zadają efekt <color=cold>wychłodzenie</color><img=stack_icons:chilled,icon_size/>.",
 		ptBR = "Arremessa 3 fragmentos de gelo que aplicam a condição <color=cold>Refrigerado</color><img=stack_icons:chilled,icon_size/> ao acertarem.",
 		zhCN = "投掷3片冰晶， 命中时施加<color=cold>寒气</color> <img=stack_icons:chilled,icon_size/> 状态。 "
@@ -11288,7 +11472,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Invoca un devastador <color=cold>rayo de hielo</color> que inflige <color=cold>enfriamiento</color> <img=stack_icons:chilled,icon_size/> al golpear.",
 		fr = "Conjure un <color=cold>rayon de glace</color> dévastateur qui applique <color=cold>Engourdissement</color><img=stack_icons:chilled,icon_size/> à l’impact.",
 		ja = "破壊的な<color=cold>氷のビーム</color>を放ち、 命中時に<color=cold>冷気</color> <img=stack_icons:chilled,icon_size/>を与える。 ",
-		ko = "명중시 <color=cold>냉기</color> <img=stack_icons:chilled,icon_size/> 를 유발하는 파괴적인 <color=cold>얼음 광선</color>을 만들어 냅니다.",
+		ko = "명중 시 <color=cold>냉기</color> <img=stack_icons:chilled,icon_size/> 를 유발하는 파괴적인 <color=cold>얼음 광선</color>을 만들어 냅니다.",
 		pl = "Przywołuje niszczycielski <color=cold>strumień lodu</color>, który przy trafieniu zadaje efekt <color=cold>wychłodzenie</color><img=stack_icons:chilled,icon_size/>.",
 		ptBR = "Conjura um <color=cold>feixe gélido</color> devastador que aplica a condição <color=cold>Refrigerado</color><img=stack_icons:chilled,icon_size/> ao acertar.",
 		zhCN = "召唤1道毁灭性的<color=cold>寒冰射线</color>， 命中时施加<color=cold>寒气</color> <img=stack_icons:chilled,icon_size/> 状态。 "
@@ -11310,7 +11494,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Lanza 1 bola de baba que inflige <color=plague>plaga</color> <img=stack_icons:plague,icon_size/> al golpear.",
 		fr = "Lance un projectile gluant qui applique <color=plague>Peste</color><img=stack_icons:plague,icon_size/> à l’impact.",
 		ja = "スライムの塊を投げ、 命中時に<color=plague>疫病</color> <img=stack_icons:plague,icon_size/>を与える。 ",
-		ko = "명중시 <color=plague>전염병</color> <img=stack_icons:plague,icon_size/> 을 유발하는 슬라임 방울을 발사합니다.",
+		ko = "명중 시 <color=plague>전염병</color> <img=stack_icons:plague,icon_size/> 을 유발하는 슬라임 방울을 발사합니다.",
 		pl = "Rzuca kulą śluzu, która przy trafieniu zadaje <color=plague>zarazę</color><img=stack_icons:plague,icon_size/>.",
 		ptBR = "Arremessa uma gosma que aplica a condição <color=plague>Peste</color><img=stack_icons:plague,icon_size/> ao acertar.",
 		zhCN = "投掷1团黏液， 命中时施加<color=cold>瘟疫</color> <img=stack_icons:chilled,icon_size/> 状态。 "
@@ -11321,7 +11505,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Lanza 3 bolas de baba que infligen <color=plague>plaga</color> <img=stack_icons:plague,icon_size/> al golpear.",
 		fr = "Lance 3 projectiles gluants qui appliquent <color=plague>Peste</color><img=stack_icons:plague,icon_size/> à l’impact.",
 		ja = "スライムの塊を3つ投げ、 命中時に<color=plague>疫病</color> <img=stack_icons:plague,icon_size/>を与える。 ",
-		ko = "명중시 <color=plague>전염병</color> <img=stack_icons:plague,icon_size/> 을 유발하는 슬라임 방울을 3개 발사합니다.",
+		ko = "명중 시 <color=plague>전염병</color> <img=stack_icons:plague,icon_size/> 을 유발하는 슬라임 방울을 3개 발사합니다.",
 		pl = "Rzuca 3 kule śluzu, które przy trafieniu zadają <color=plague>zarazę</color><img=stack_icons:plague,icon_size/>.",
 		ptBR = "Arremessa 3 gosmas que aplicam a condição <color=plague>Peste</color><img=stack_icons:plague,icon_size/> ao acertarem.",
 		zhCN = "投掷3团黏液， 命中时施加<color=plague>瘟疫</color> <img=stack_icons:plague,icon_size/> 状态。 "
@@ -11343,13 +11527,13 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Nigromante",
 		fr = "Nécromancien",
 		ja = "ネクロマンサー",
-		ko = "주술사",
+		ko = "네크로맨서",
 		pl = "Nekromanta",
 		ptBR = "Necromante",
 		zhCN = "亡灵法师"
 	},
 	unit_description_necromancer = {
-		de = "Bei einer Tötung: Erweckt ein mickriges Skelett zum Leben, das auf deiner Seite kämpft.",
+		de = "Bei Kill: Erweckt ein mickriges Skelett zum Leben, das auf deiner Seite kämpft.",
 		en = "При убийстве поднимает жалкого скелета, чтобы тот сражался на вашей стороне.",
 		es = "Al matar, reanima un esqueleto enclenque que lucha en tu bando.",
 		fr = "Lorsqu’il tue un ennemi, invoque un squelette chétif qui se bat à vos côtés.",
@@ -11360,12 +11544,12 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		zhCN = "击杀时， 召唤1只弱小的骷髅为你而战。 "
 	},
 	unit_description_necromancer3 = {
-		de = "Bei einer Tötung: Erweckt ein mickriges Skelett zum Leben, das auf deiner Seite kämpft. Spaltet sich beim Tod in drei Nekromanten der Stufe 1 auf.",
+		de = "Bei Kill: Erweckt ein mickriges Skelett zum Leben, das auf deiner Seite kämpft. Spaltet sich beim Tod in drei Nekromanten der Stufe 1 auf.",
 		en = "При убийстве поднимает жалкого скелета, чтобы тот сражался на вашей стороне. При смерти распадается на трёх некромантов 1 ранга.",
 		es = "Al matar, reanima un esqueleto enclenque que lucha en tu bando. Cuando muere, se descompone en 3 nigromantes de rango 1.",
 		fr = "Lorsqu’il tue un ennemi, invoque un squelette chétif qui se bat à vos côtés. Lorsqu’il meurt, se divise en trois Nécromanciens de niveau 1.",
 		ja = "キル時、 弱々しいガイコツを召喚し、 味方として戦わせる。 死亡時、 ティア1のネクロマンサー3体に分裂する。 ",
-		ko = "처치한 적을 아군 편에서 싸우는 약한 해골로 부활시킵니다 사망하면, 1티어 주술사 세명으로 나뉘어 집니다.",
+		ko = "처치한 적을 아군 편에서 싸우는 약한 해골로 부활시킵니다 사망하면, 1티어 네크로맨서 세명으로 나뉘어 집니다.",
 		pl = "Po zabiciu wroga przyzywa słaby szkielet, który będzie dla ciebie walczył. Gdy ginie, rozpada się na trzech nekromantów poziomu 1.",
 		ptBR = "Ao abater, levanta um esqueleto fracote para lutar ao seu lado. Ao morrer, se desfaz em três Necromantes de nível 1.",
 		zhCN = "击杀时， 召唤1只弱小的骷髅为你而战。 死亡时， 分裂成3个1级亡灵法师。 "
@@ -11393,12 +11577,12 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		zhCN = "攻击力强， 但防御力薄弱。 会追杀生命值最高的敌人。 "
 	},
 	unit_description_chopper3 = {
-		de = "Starker Angriff, aber schwache Verteidigung. Jagt den Gegner mit dem höchsten Leben. Bei einer Tötung entfesselt er einen <color=highlight>Spaltangriff</color>, der Gegnern in der Nähe schadet.",
+		de = "Starker Angriff, aber schwache Verteidigung. Jagt den Gegner mit dem höchsten Leben. Bei einem Kill entfesselt er einen <color=highlight>Spaltangriff</color>, der Gegnern in der Nähe schadet.",
 		en = "Бьёт сильно, но защищён слабо. Преследует врага с самым высоким здоровьем. При убийстве обрушивает <color=highlight>широкий удар</color>, ранящий ближайших врагов.",
 		es = "Tiene un ataque potente, pero poca defensa. Persigue al enemigo que tenga mayor salud. Al matar, lanza un ataque en <color=highlight>surco</color> que daña a los enemigos cercanos.",
 		fr = "Attaque puissante mais défense faible. Pourchasse l’ennemi ayant les PV les plus élevés. Lorsqu’il tue un ennemi, déclenche une attaque de type <color=highlight>coup circulaire</color> qui blesse les ennemis proches.",
 		ja = "攻撃力が高いが、 防御力は低い。 最もHPが多い敵を狩る。 キル時、 <color=highlight>薙ぎ払い</color>攻撃で近くの敵にダメージを与える。 ",
-		ko = "강한 공격력을 가졌지만, 방어력이 약합니다. 높은 체력으로 적들을 사냥합니다. 적 처치시, 근처의 적들에게 대미지를 주는 <color=highlight>가르기</color> 공격을 사용합니다.",
+		ko = "강한 공격력을 가졌지만, 방어력이 약합니다. 높은 체력으로 적들을 사냥합니다. 적 처치 시, 근처의 적들에게 대미지를 주는 <color=highlight>가르기</color> 공격을 사용합니다.",
 		pl = "Ma wysoki poziom ataku, ale niski poziom obrony. Ściga wroga, który ma najwięcej zdrowia. Gdy ginie, wykonuje <color=highlight>sieknięcie</color>, które rani pobliskich wrogów.",
 		ptBR = "Tem um ataque forte, com defesa fraca. Ela irá em busca do inimigo com maior saúde. Ao abater o inimigo, libera um ataque de <color=highlight>corte</color> que causa dano aos inimigos nas proximidades.",
 		zhCN = "攻击力强， 但防御力薄弱。 会追杀生命值最高的敌人。 击杀时， 进行1次<color=highlight>顺劈</color>攻击， 对附近敌人造成伤害。 "
@@ -11420,18 +11604,18 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Invoca <color=BEAST1>enredaderas</color> mágicas que infligen <color=highlight>arraigo</color> <img=stack_icons:rooted,icon_size/> al objetivo.",
 		fr = "Invoque des <color=BEAST1>lianes</color> magiques qui appliquent <color=highlight>Immobilisation</color><img=stack_icons:rooted,icon_size/> à la cible.",
 		ja = "魔法の<color=BEAST1>ツル</color>を召喚し、 対象に<color=highlight>拘束</color> <img=stack_icons:rooted,icon_size/>を与える。 ",
-		ko = "대상을 <color=highlight>구속</color> <img=stack_icons:rooted,icon_size/> 상태에 빠뜨리는 마법 <color=BEAST1>덩굴</color>을 소환합니다.",
+		ko = "대상을 <color=highlight>속박</color> <img=stack_icons:rooted,icon_size/> 상태에 빠뜨리는 마법 <color=BEAST1>덩굴</color>을 소환합니다.",
 		pl = "Przywołuje magiczne <color=BEAST1>pnącza</color>, które zadają celowi efekt <color=highlight>zakorzenienie</color><img=stack_icons:rooted,icon_size/>.",
 		ptBR = "Conjura as <color=BEAST1>vinhas</color> mágicas que aplicam a condição <color=highlight>Enraizado</color><img=stack_icons:rooted,icon_size/> ao alvo.",
 		zhCN = "召唤魔法<color=BEAST1>藤蔓</color>， 对目标施加<color=highlight>定身</color> <img=stack_icons:rooted,icon_size/> 状态。 "
 	},
 	unit_description_druid3 = {
-		de = "Beschwört magische <color=BEAST1>Ranken</color>, die dem Ziel <color=highlight>Verwurzelt</color><img=stack_icons:rooted,icon_size/> zufügen. Nach jeder dritten Tötung erschafft sie eine <color=BEAST1>fleischfressende Pflanze</color>, die Gegner in der Nähe angreift.",
+		de = "Beschwört magische <color=BEAST1>Ranken</color>, die dem Ziel <color=highlight>Verwurzelt</color><img=stack_icons:rooted,icon_size/> zufügen. Jeder dritte Kill erschafft eine <color=BEAST1>fleischfressende Pflanze</color>, die Gegner in der Nähe angreift.",
 		en = "Призывает магические <color=BEAST1>лозы</color>, накладывающие на цель <color=highlight>Обездвиживание</color> <img=stack_icons:rooted,icon_size/>. Каждое третье убийство порождает <color=BEAST1>плотоядное растение</color>, атакующее ближайших врагов.",
 		es = "Invoca <color=BEAST1>enredaderas</color> mágicas que infligen <color=highlight>arraigo</color> <img=stack_icons:rooted,icon_size/> al objetivo. Con cada tercer asesinato, se genera una <color=BEAST1>planta carnívora</color> que ataca a los enemigos cercanos.",
 		fr = "Invoque des <color=BEAST1>lianes</color> magiques qui appliquent <color=highlight>Immobilisation</color><img=stack_icons:rooted,icon_size/> à la cible. Tous les trois ennemis tués, une <color=BEAST1>plante carnivore</color> apparaît et attaque les ennemis proches.",
 		ja = "魔法の<color=BEAST1>ツル</color>を召喚し、 対象に<color=highlight>拘束</color> <img=stack_icons:rooted,icon_size/>を与える。 3回目のキルごとに、 近くの敵を攻撃する<color=BEAST1>肉食植物</color>を召喚する。 ",
-		ko = "대상을 <color=highlight>구속</color> <img=stack_icons:rooted,icon_size/> 상태에 빠뜨리는 마법 <color=BEAST1>덩굴</color>을 소환합니다. 적을 세마리 처치할때마다, 주변의 적을 공격하는 <color=BEAST1>육식 식물</color>을 소환합니다.",
+		ko = "대상을 <color=highlight>속박</color> <img=stack_icons:rooted,icon_size/> 상태에 빠뜨리는 마법 <color=BEAST1>덩굴</color>을 소환합니다. 적을 세 마리 처치할 때마다, 주변의 적을 공격하는 <color=BEAST1>육식 식물</color>을 소환합니다.",
 		pl = "Przywołuje magiczne <color=BEAST1>pnącza</color>, które zadają efekt <color=highlight>zakorzenienie</color><img=stack_icons:rooted,icon_size/>. Co trzy zabicia tworzy <color=BEAST1>mięsożerną roślinę</color> atakującą pobliskich wrogów.",
 		ptBR = "Conjura as <color=BEAST1>vinhas</color> mágicas que aplicam a condição <color=highlight>Enraizado</color><img=stack_icons:rooted,icon_size/> ao alvo. A cada terceira abate, uma <color=BEAST1>planta carnívora</color> aparece, atacando os inimigos nas proximidades.",
 		zhCN = "召唤魔法<color=BEAST1>藤蔓</color>， 对目标施加<color=highlight>定身</color> <img=stack_icons:rooted,icon_size/> 状态。 每击杀3个敌人， 种下1株<color=BEAST1>食肉植物</color>攻击附近的敌人。 "
@@ -11530,7 +11714,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Invocado de los vientos aullantes de la tundra astral. Inflige una acumulación de <color=cold>enfriamiento</color> <img=stack_icons:chilled,icon_size/> al golpear.",
 		fr = "Invoqué par les vents hurlants de la toundra astrale. Applique un cumul d’<color=cold>Engourdissement</color> <img=stack_icons:chilled,icon_size/> à l’impact.",
 		ja = "風が吹きすさぶ星界のツンドラから召喚された。 命中時、 <color=cold>冷気</color> <img=stack_icons:chilled,icon_size/>を1スタック与える。 ",
-		ko = "영계의 툰드라에서 울부짖는 바람으로부터 소환된 정령입니다. 적을 공격해 <color=cold>냉기</color> <img=stack_icons:chilled,icon_size/> 스택을 누적시킵니다. ",
+		ko = "영계의 툰드라에서 울부짖는 바람으로부터 소환된 정령입니다. 적을 공격해 <color=cold>냉기</color> <img=stack_icons:chilled,icon_size/> 스택을 누적시킵니다.",
 		pl = "Przywoływany spośród wyjącego wiatru astralnej tundry. Przy trafieniu zadaje punkt efektu <color=cold>wychłodzenie</color> <img=stack_icons:chilled,icon_size/>.",
 		ptBR = "É conjurado dos ventos uivantes da tundra astral. Causa um acúmulo de <color=cold>Refrigerado</color> <img=stack_icons:chilled,icon_size/> ao atingir.",
 		zhCN = "从星界苔原的狂风中召唤而来， 命中时叠加一层<color=cold>寒气</color> <img=stack_icons:chilled,icon_size/> 状态。 "
@@ -11585,7 +11769,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Zarza",
 		fr = "Ronce",
 		ja = "イバラ",
-		ko = "블랙베리",
+		ko = "가시덤불",
 		pl = "Ciernisty krzak",
 		ptBR = "Espinheiro",
 		zhCN = "荆棘丛"
@@ -11602,7 +11786,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		zhCN = "向随机敌人发射倒刺。 "
 	},
 	unit_name_unarmed = {
-		de = "Knecht",
+		de = "Peon",
 		en = "Холоп",
 		es = "Peón",
 		fr = "Sous-fifre",
@@ -11679,7 +11863,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		zhCN = "叠加状态"
 	},
 	tome_kills = {
-		de = "Tötungen:",
+		de = "Kills:",
 		en = "Убийства:",
 		es = "Asesinatos:",
 		fr = "Victimes :",
@@ -11688,6 +11872,17 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		pl = "Zabójstwa:",
 		ptBR = "Abates:",
 		zhCN = "击杀数： "
+	},
+	max_items = {
+		de = "Max.:",
+		en = "Макс:",
+		es = "Máx.:",
+		fr = "Max :",
+		ja = "最大： ",
+		ko = "최대:",
+		pl = "Maks.:",
+		ptBR = "Máx.:",
+		zhCN = "最大： "
 	},
 	max_stacks = {
 		de = "Max. Stapel:",
@@ -11750,7 +11945,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Tras una vida de penurias, pasa la eternidad llorando lágrimas de sangre. Otorga a los aliados cercanos acumulaciones de <color=highlight>poder</color> <img=stack_icons:power,icon_size/> y de <color=highlight>velo</color> <img=stack_icons:cloaked,icon_size/>.",
 		fr = "Après une vie de souffrances, il passe l’éternité à verser des larmes de sang. Applique des cumuls de <color=highlight>Puissance</color> <img=stack_icons:power,icon_size/> et <color=highlight>Camouflage</color> <img=stack_icons:cloaked,icon_size/> aux alliés proches.",
 		ja = "悲しみに満ちた人生を送り、 永遠に血の涙を流している。 近くの味方に<color=highlight>力</color> <img=stack_icons:power,icon_size/>と<color=highlight>隠密</color> <img=stack_icons:cloaked,icon_size/>のスタックを与える。 ",
-		ko = "슬픔이 가득한 삶을 보낸뒤, 피눈물을 흘리며 영생을 삽니다. 근처의 아군 유닛에게 <color=highlight>힘</color> <img=stack_icons:power,icon_size/> 과 <color=highlight>은신</color> <img=stack_icons:cloaked,icon_size/> 스택을 부여합니다.",
+		ko = "슬픔이 가득한 삶을 보낸 뒤, 피눈물을 흘리며 영생을 삽니다. 근처의 아군 유닛에게 <color=highlight>힘</color> <img=stack_icons:power,icon_size/> 과 <color=highlight>은신</color> <img=stack_icons:cloaked,icon_size/> 스택을 부여합니다.",
 		pl = "Po pełnym trudów życiu spędza teraz wieczność, płacząc krwawymi łzami. Wzmacnia pobliskich sojuszników punktami efektów <color=highlight>potęga</color> <img=stack_icons:power,icon_size/> i <color=highlight>osłona</color> <img=stack_icons:cloaked,icon_size/>",
 		ptBR = "Após uma vida de sofrimento, passa a eternidade chorando lágrimas de sangue. Imbui os aliados nas proximidades com acúmulos de <color=highlight>Força</color> <img=stack_icons:power,icon_size/> e <color=highlight>Encoberto</color> <img=stack_icons:cloaked,icon_size/>.",
 		zhCN = "在悲哀的人生终结之后， 无休无止地流淌着血泪。 向附近的友方单位施加<color=highlight>力量</color> <img=stack_icons:power,icon_size/> 和<color=highlight>隐蔽</color> <img=stack_icons:cloaked,icon_size/>状态。 "
@@ -11816,7 +12011,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Una muñeca mecánica que ha cobrado vida. Sueña terribles pesadillas que alimentan a las apariciones del cementerio. Sus gritos provocan <color=highlight>miedo</color> <img=stack_icons:fear,icon_size/> y es capaz de invocar prisioneros encerrados.",
 		fr = "Ce jouet mécanique ayant pris vie fait d’horribles cauchemars qui nourrissent les apparitions du Cimetière. Ses cris appliquent <color=highlight>Frayeur</color> <img=stack_icons:fear,icon_size/> et elle peut invoquer des Prisonniers décérébrés.",
 		ja = "命を吹き込まれた、 機械仕掛けのおもちゃ。 墓地の亡霊たちの栄養となる、 恐ろしい悪夢を見る。 悲鳴で<color=highlight>恐怖</color> <img=stack_icons:fear,icon_size/>を引き起こし、 捕らわれの囚人を召喚することができる。 ",
-		ko = "살아움직이는 기계식 장난감입니다. 묘지의 유령들에게 먹이가 되는 끔찍한 꿈을 꿉니다. 아고네스의 비명은 <color=highlight>두려움</color> <img=stack_icons:fear,icon_size/>을 유발하고 잡아먹힌 자를 소환합니다.",
+		ko = "살아 움직이는 기계식 장난감입니다. 묘지의 유령들에게 먹이가 되는 끔찍한 꿈을 꿉니다. 아고네스의 비명은 <color=highlight>공포</color> <img=stack_icons:fear,icon_size/>를 유발하고 잡아먹힌 자를 소환합니다.",
 		pl = "Mechaniczna zabawka, która ożyła. Tworzy straszliwe senne koszmary, które karmią zjawy na cmentarzu. Jej krzyki wywołują <color=highlight>strach</color> <img=stack_icons:fear,icon_size/> i mogą przywoływać opętanych więźniów.",
 		ptBR = "Um brinquedo mecânico trazido à vida. Gera terríveis pesadelos que alimentam as aparições do Cemitério. O seu grito causa <color=highlight>Medo</color> <img=stack_icons:fear,icon_size/>, e é capaz de conjurar Prisioneiros Ocos.",
 		zhCN = "获得生命的机械玩具， 做着可怖的噩梦， 为墓地的幽灵提供精神食粮。 其尖叫声会引起<color=highlight>恐惧</color> <img=stack_icons:fear,icon_size/> 状态。 它还能召唤出被寄生的囚犯。 "
@@ -11855,7 +12050,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		zhCN = "血肉巨人"
 	},
 	enemy_description_flesh_behemoth = {
-		de = "Führt Klauenhiebe mit Flächenwirkung aus. Bei einer Tötung: Erhält einen Stapel <color=highlight>Raserei</color> <img=stack_icons:frenzy,icon_size/>.",
+		de = "Führt Klauenhiebe mit Flächenwirkung aus. Bei Kill: Erhält einen Stapel <color=highlight>Raserei</color> <img=stack_icons:frenzy,icon_size/>.",
 		en = "Размашисто полосует когтями, нанося урон по площади. При убийстве получает 1 эффект <color=highlight>Ярости</color> <img=stack_icons:frenzy,icon_size/>.",
 		es = "Realiza golpes de garras con área de efecto. Al matar, obtiene una acumulación de <color=highlight>frenesí</color> <img=stack_icons:frenzy,icon_size/>.",
 		fr = "Réalise des frappes à effet de zone. Obtient un cumul de <color=highlight>Frénésie</color> <img=stack_icons:frenzy,icon_size/> lorsqu’il tue un ennemi.",
@@ -11871,7 +12066,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Bastión de carne",
 		fr = "Rempart de chair",
 		ja = "肉の防護兵",
-		ko = "수호자의 육신",
+		ko = "중갑병의 육신",
 		pl = "Bastion ciała",
 		ptBR = "Baluarte de Carne",
 		zhCN = "血肉盾兵"
@@ -11893,7 +12088,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Patán de carne",
 		fr = "Sabreur de chair",
 		ja = "肉の暴漢",
-		ko = "건달의 육신",
+		ko = "졸병의 육신",
 		pl = "Kmiotek ciała",
 		ptBR = "Vilão de Carne",
 		zhCN = "血肉暴民"
@@ -11926,7 +12121,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Una abominación horrible de carne crecida para remplazar la poderosa calavera. Muerde, grita (lo que inflige <color=highlight>miedo</color> <img=stack_icons:fear,icon_size/>) y genera varias monstruosidades carnosas.",
 		fr = "De la chair flasque a poussé pour remplacer le crâne de cette abomination répugnante. Il mord, hurle (ce qui applique <color=highlight>Frayeur</color> <img=stack_icons:fear,icon_size/>) et invoque une multitude de monstruosités de chair.",
 		ja = "強大な頭蓋骨に代わる垂れ下がった肉を持つ、 忌まわしい化け物。 噛みつき、 悲鳴で<color=highlight>恐怖</color> <img=stack_icons:fear,icon_size/>を引き起こし、 さまざまな肉の化け物を吐き出す。 ",
-		ko = "더럽고 혐오스러운 존재입니다. 거대한 해골을 대체하기 위해 축 늘어진 살덩어리가 자라났습니다. 허상은 물어뜯고 비명을 지르며 (<color=highlight>두려움</color> <img=stack_icons:fear,icon_size/> 유발) 다양한 종류의 끔찍한 살덩어리들을 토해냅니다.",
+		ko = "더럽고 혐오스러운 존재입니다. 거대한 해골을 대체하기 위해 축 늘어진 살덩어리가 자라났습니다. 허상은 물어뜯고 비명을 지르며 (<color=highlight>공포</color> <img=stack_icons:fear,icon_size/> 유발) 다양한 종류의 끔찍한 살덩어리들을 토해냅니다.",
 		pl = "Parszywa abominacja, porośnięta obwisłą skórą, która ma zastąpić potężną czaszkę. Gryzie i krzyczy (zadając <color=highlight>strach</color> <img=stack_icons:fear,icon_size/>), a ponadto przywołuje rozmaite cielesne monstra. ",
 		ptBR = "Abominação desagradável, com uma carne flácida exposta para substituir o crânio poderoso. Ele morde, grita (causando <color=highlight>Medo</color> <img=stack_icons:fear,icon_size/>) e vomita uma variedade de monstruosidades carnudas.",
 		zhCN = "令人作呕的畸形生物。 本属于强大颅骨的位置， 如今被下垂的肉块取代。 空壳会啃咬、 尖叫（引发<color=highlight>恐惧</color> <img=stack_icons:fear,icon_size/>）并吐出各种肉体的怪物。 "
@@ -12097,12 +12292,12 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		zhCN = "盾卫"
 	},
 	enemy_description_gladiator_shield = {
-		de = "Schwere Rüstung. Bei einer Tötung: Erhält <color=highlight>Gepanzert</color> <img=stack_icons:shielded,icon_size/>.",
+		de = "Schwere Rüstung. Bei Kill: Erhält <color=highlight>Gepanzert</color> <img=stack_icons:shielded,icon_size/>.",
 		en = "Тяжело бронирован. При убийстве получает 1 эффект <color=highlight>Защиты</color> <img=stack_icons:shielded,icon_size/>.",
 		es = "Lleva mucha protección. Al matar, obtiene <color=highlight>escudo</color> <img=stack_icons:shielded,icon_size/>.",
 		fr = "Unité lourdement blindée. Obtient <color=highlight>Protection</color> <img=stack_icons:shielded,icon_size/> lorsqu’il tue un ennemi.",
 		ja = "重武装。 キル時、 <color=highlight>防護</color> <img=stack_icons:shielded,icon_size/>を獲得する。 ",
-		ko = "중무장한 유닛입니다. 처치시 <color=highlight>보호막</color> <img=stack_icons:shielded,icon_size/>을 획득합니다.",
+		ko = "중무장한 유닛입니다. 처치 시 <color=highlight>보호막</color> <img=stack_icons:shielded,icon_size/>을 획득합니다.",
 		pl = "Mocno opancerzony. Po zabiciu wroga otrzymuje punkt efektu <color=highlight>tarcza</color> <img=stack_icons:shielded,icon_size/> ",
 		ptBR = "Altamente blindado. Ganha <color=highlight>Blindado</color> <img=stack_icons:shielded,icon_size/> ao abater.",
 		zhCN = "重甲兵， 击杀时获得一层<color=highlight>防护</color> <img=stack_icons:shielded,icon_size/> 状态。 "
@@ -12124,7 +12319,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Arroja lanzas. Al golpear, inflige <color=highlight>fragilidad</color> <img=stack_icons:brittle,icon_size/>.",
 		fr = "Lanceur de lances. Applique <color=highlight>Fragilité</color> <img=stack_icons:brittle,icon_size/> à l’impact.",
 		ja = "槍投げ兵。 命中時、 <color=highlight>脆弱</color> <img=stack_icons:brittle,icon_size/>を与える。 ",
-		ko = "창을 던지는 유닛입니다. 적을 공격시 <color=highlight>불안정</color> <img=stack_icons:brittle,icon_size/>을 유발합니다.",
+		ko = "창을 던지는 유닛입니다. 적을 공격 시 <color=highlight>불안정</color> <img=stack_icons:brittle,icon_size/>을 유발합니다.",
 		pl = "Rzuca włócznią. Przy trafieniu zadaje efekt <color=highlight>osłabienie</color> <img=stack_icons:brittle,icon_size/>",
 		ptBR = "Lançador de lanças. Causa <color=highlight>Frágil</color> <img=stack_icons:brittle,icon_size/> ao atingir.",
 		zhCN = "投掷长矛， 命中时造成<color=highlight>脆弱</color> <img=stack_icons:brittle,icon_size/> 状态。 "
@@ -12141,12 +12336,12 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		zhCN = "角斗士"
 	},
 	enemy_description_gladiator_sword = {
-		de = "Gewöhnlicher Fleisch-Gladiator. Bei einer Tötung: Führt einen Spalt-Angriff aus.",
+		de = "Gewöhnlicher Fleisch-Gladiator. Bei Kill: Führt einen Spalt-Angriff aus.",
 		en = "Обычный плотяной гладиатор. При убийстве проводит размашистый удар.",
 		es = "Un gladiador de carne básico. Al matar, realiza un ataque en surco.",
 		fr = "Gladiateur de chair de base. Effectue une attaque de type coup circulaire lorsqu’il tue un ennemi.",
 		ja = "基本的な肉の剣闘士。 キル時、 薙ぎ払い攻撃をする。 ",
-		ko = "기본적인 육신 검투사 유닛입니다. 처치시 가르기 공격을 사용합니다.",
+		ko = "기본적인 육신 검투사 유닛입니다. 처치 시 가르기 공격을 사용합니다.",
 		pl = "Podstawowy gladiator. Po zabiciu wykonuje sieknięcie.",
 		ptBR = "Gladiador de carne básico. Faz um ataque de corte ao abater.",
 		zhCN = "初级的血肉角斗士， 击杀时造成顺劈攻击。 "
@@ -12168,7 +12363,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Inflige mucho daño de área con su martillo de guerra.",
 		fr = "Inflige d’importants dégâts de zone avec son marteau de guerre.",
 		ja = "戦槌で範囲大ダメージを与える。 ",
-		ko = "워해머를 사용해 광범위한 영역에 대미지를 줍니다.",
+		ko = "워해머를 사용해 강력한 범위 대미지를 줍니다.",
 		pl = "Zadaje duże obrażenia obszarowe swoim młotem bojowym.",
 		ptBR = "Causa grandes quantidades de dano na área de efeito com o seu martelo de guerra.",
 		zhCN = "挥动战锤， 造成大量范围伤害。 "
@@ -12201,7 +12396,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Chamán desollado",
 		fr = "Chaman écorché",
 		ja = "皮を剥がれたシャーマン",
-		ko = "가죽이 벗겨진 주술사",
+		ko = "가죽이 벗겨진 네크로맨서",
 		pl = "Oskórowany szaman",
 		ptBR = "Xamã Esfolado",
 		zhCN = "剥皮萨满"
@@ -12218,7 +12413,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		zhCN = "驱使附近的盟友进入<color=highlight>狂乱</color> <img=stack_icons:frenzy,icon_size/>状态。 "
 	},
 	enemy_name_gold_mimic = {
-		de = "Erz-Trugtruhe",
+		de = "Erz-Mimic",
 		en = "Архимимик",
 		es = "Archimimo",
 		fr = "Coffre archi-maudit",
@@ -12234,7 +12429,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Es difícil verlo y mucho más difícil sobrevivir para contarlo. Muerde e inflige muchísimo daño de área.",
 		fr = "Il est rare de l’apercevoir et encore plus rare d’en réchapper pour le raconter. Ses morsures infligent des dégâts de zone considérables.",
 		ja = "目撃されること自体珍しいが、 生き延びてその話を語る者はほとんどいない。 噛みついて範囲大ダメージを与える。 ",
-		ko = "발견하기도 어렵지만, 살아남아서 이야기를 전하는 경우는 더욱 드뭅니다 물어뜯기로 광범위한 영역에 대미지를 줍니다.",
+		ko = "발견하기도 어렵지만, 살아남아서 이야기를 전하는 경우는 더욱 드뭅니다 물어뜯기로 커다란 범위 대미지를 줍니다.",
 		pl = "Trudno go znaleźć, a jeszcze trudniej przeżyć starcie z nim. Jego ugryzienia to ataki obszarowe o olbrzymim zasięgu.",
 		ptBR = "Raro de ser avistado e ainda mais raro ficar vivo para contar a história. Morde, causando um grande dano na área de efeito.",
 		zhCN = "大宝箱怪本身就难得一见， 遇到它还能活下来的目击者更少见。 啃咬造成大范围的范围伤害。 "
@@ -12256,7 +12451,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Disfruta creando abominaciones carnosas. Inflige daño de área con la hoz y el cuchillo de carnicero. Genera cojeadores y arrastradores.",
 		fr = "Prend plaisir à créer des monstres de chair. Inflige des dégâts de zone avec son hachoir et sa faucille. Invoque des Boîteux et des Rampants.",
 		ja = "肉の化け物を楽しそうに作る。 鎌と大包丁で範囲ダメージを与える。 シャンブラーとクローラーを吐き出す。 ",
-		ko = "육신을 활용해 흉물을 만들기를 즐기는 자입니다. 낫과 커다란 식칼을 사용해 범위 대미지를 줍니다. 샴블러와 크롤러를 뱉어냅니다.",
+		ko = "살덩어리 흉물을 만들기를 즐기는 자입니다. 낫과 커다란 식칼을 사용해 범위 대미지를 줍니다. 샴블러와 크롤러를 뱉어냅니다.",
 		pl = "Lubi tworzyć z ciała koszmarne potworności. Zadaje obrażenia obszarowe, używając sierpu i tasaka. Przywołuje człapaczy i pełzacze.",
 		ptBR = "Gosta de criar abominações carnudas. Causa dano na área de efeito usando tanto a foice quanto o cutelo. Vomita Arrastados e Rastejadores.",
 		zhCN = "热衷于缝制扭曲的肉体怪物。 使用镰刀和砍刀， 造成范围伤害。 吐出行尸和蠕行者。 "
@@ -12300,7 +12495,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "La reina araña. Dispara telarañas que infligen <color=highlight>arraigo</color> <img=stack_icons:rooted,icon_size/>.",
 		fr = "Reine araignée. Lance des toiles qui appliquent <color=highlight>Immobilisation</color> <img=stack_icons:rooted,icon_size/>.",
 		ja = "クモの女王。 <color=highlight>拘束</color> <img=stack_icons:rooted,icon_size/>を与えるクモの巣を発射する。 ",
-		ko = "여왕 거미입니다. <color=highlight>구속</color> <img=stack_icons:rooted,icon_size/> 대미지를 주는 거미줄을 발사합니다.",
+		ko = "여왕 거미입니다. <color=highlight>속박</color> <img=stack_icons:rooted,icon_size/> 대미지를 주는 거미줄을 발사합니다.",
 		pl = "Królowa pająków. Strzela sieciami, które zadają efekt <color=highlight>zakorzenienie</color> <img=stack_icons:rooted,icon_size/>",
 		ptBR = "Aranha-rainha. Dispara teias que causam <color=highlight>Enraizado</color> <img=stack_icons:rooted,icon_size/>.",
 		zhCN = "蜘蛛女王， 喷吐蜘蛛网， 造成<color=highlight>定身</color> <img=stack_icons:rooted,icon_size/> 状态"
@@ -12344,13 +12539,13 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Es rápido como un demonio.",
 		fr = "Abominablement rapide.",
 		ja = "恐ろしいほど速い。 ",
-		ko = "지독할정도로 빠르게 움직입니다.",
+		ko = "지독할 정도로 빠르게 움직입니다.",
 		pl = "Nienaturalnie szybki.",
 		ptBR = "Absurdamente veloz.",
 		zhCN = "快得可怕。 "
 	},
 	enemy_name_mimic = {
-		de = "Trugtruhe",
+		de = "Mimic",
 		en = "Мимик",
 		es = "Mimo",
 		fr = "Coffre maudit",
@@ -12366,7 +12561,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Un cofre del tesoro con vida.",
 		fr = "Quand un coffre au trésor prend vie.",
 		ja = "命を吹き込まれた宝箱。 ",
-		ko = "살아움직이는 보물상자입니다.",
+		ko = "살아 움직이는 보물상자입니다.",
 		pl = "Żywa skrzynia ze skarbem.",
 		ptBR = "O baú do tesouro vem à vida.",
 		zhCN = "获得生命的宝箱。 "
@@ -12432,7 +12627,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Una flor venenosa que genera gas nocivo que inflige <color=highlight>fragilidad</color> <img=stack_icons:brittle,icon_size/> y <color=highlight>debilidad</color> <img=stack_icons:feeble,icon_size/>.",
 		fr = "Fleur empoisonnée produisant un gaz toxique qui applique <color=highlight>Fragilité</color> <img=stack_icons:brittle,icon_size/> et <color=highlight>Faiblesse</color> <img=stack_icons:feeble,icon_size/>.",
 		ja = "毒ガスを放出する、 有毒な花。 ガスは<color=highlight>脆弱</color> <img=stack_icons:brittle,icon_size/>と<color=highlight>非力</color> <img=stack_icons:feeble,icon_size/>を与える。 ",
-		ko = "유독 가스를 내뿜는 독초입니다. <color=highlight>취약</color> <img=stack_icons:brittle,icon_size/> , <color=highlight>약화</color> <img=stack_icons:feeble,icon_size/> 대미지를 줍니다.",
+		ko = "유독 가스를 내뿜는 독초입니다. <color=highlight>불안정</color> <img=stack_icons:brittle,icon_size/> , <color=highlight>약화</color> <img=stack_icons:feeble,icon_size/> 대미지를 줍니다.",
 		pl = "Toksyczny kwiat, który emituje trujący gaz zadający efekty <color=highlight>osłabienie</color> <img=stack_icons:brittle,icon_size/> i <color=highlight>bezsilność</color> <img=stack_icons:feeble,icon_size/>",
 		ptBR = "Uma flor venenosa que emite gás nocivo, que causa <color=highlight>Frágil</color> <img=stack_icons:brittle,icon_size/> e <color=highlight>Fracote</color> <img=stack_icons:feeble,icon_size/>.",
 		zhCN = "散发毒雾的有毒植物， 其毒雾会施加 <color=highlight>脆弱</color> <img=stack_icons:brittle,icon_size/> 和 <color=highlight>虚弱</color> <img=stack_icons:feeble,icon_size/> 状态。 "
@@ -12542,7 +12737,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Su ataque es débil, pero cuando se junta en hordas es muy peligroso.",
 		fr = "Sa morsure inflige de faibles dégâts. Dangereux lorsqu’ils sont en grand nombre.",
 		ja = "噛みつく力は弱いが、 集団となれば危険。 ",
-		ko = "위력이 낮은 물어뜯기 공격을합니다. 그렇지만 머릿수가 많아지면 위험합니다.",
+		ko = "위력이 낮은 물어뜯기 공격을 합니다. 그렇지만 머릿수가 많아지면 위험합니다.",
 		pl = "Ich ugryzienia nie są dokuczliwe, ale gdy jest ich dużo, stanowią zagrożenie.",
 		ptBR = "Mordida fraca. É perigosa em grandes números.",
 		zhCN = "咬合能力弱， 可一旦大规模聚集起来， 杀伤力不容小觑。 "
@@ -12619,7 +12814,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Amalgama de tesoros",
 		fr = "Amalgame de trésors",
 		ja = "宝の融合体",
-		ko = "보물 연합",
+		ko = "보물 융합체",
 		pl = "Bryła skarbów",
 		ptBR = "Amalgamação de Tesouro",
 		zhCN = "宝藏融合体"
@@ -12630,7 +12825,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Tesoros olvidados que han cobrado vida.",
 		fr = "Un trésor oublié qui reprend vie.",
 		ja = "忘れられてから、 命を吹き込まれたお宝。 ",
-		ko = "잊혀져있던 보물이 살아움직입니다.",
+		ko = "잊혀져 있던 보물이 살아 움직입니다.",
 		pl = "Zapomniany skarb, który ożył.",
 		ptBR = "Um tesouro esquecido que veio à vida.",
 		zhCN = "被遗忘的宝藏获得了生命。 "
@@ -12652,7 +12847,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Un alma torturada. Los ataques con las garras infligen daño de área y los gritos inhumanos infligen <color=highlight>miedo</color> <img=stack_icons:fear,icon_size/>.",
 		fr = "Âme torturée. Inflige des dégâts de zone avec ses coups de griffes et applique <color=highlight>Frayeur</color> <img=stack_icons:fear,icon_size/> avec ses hurlements inhumains.",
 		ja = "苦悩する魂。 爪で範囲ダメージを与え、 人間とは思えない悲鳴を上げて<color=highlight>恐怖</color> <img=stack_icons:fear,icon_size/>を与える。 ",
-		ko = "고문을 받다 사망한 영혼입니다. 발톱을 휘둘러 범위 공격을 하며, 잔혹한 비명으로 <color=highlight>두려움</color> <img=stack_icons:fear,icon_size/>을 유발합니다.",
+		ko = "고문을 받다 사망한 영혼입니다. 발톱을 휘둘러 범위 공격을 하며, 잔혹한 비명으로 <color=highlight>공포</color> <img=stack_icons:fear,icon_size/>를 유발합니다.",
 		pl = "Udręczona dusza. Zadaje obrażenia obszarowe zamaszystymi ciosami pazurami, a swoim nieludzkim krzykiem zadaje efekt <color=highlight>strach</color> <img=stack_icons:fear,icon_size/>.",
 		ptBR = "Uma alma torturada. Causa dano na área de efeito usando as garras e inspira <color=highlight>Medo</color> <img=stack_icons:fear,icon_size/> com os seus gritos desumanos.",
 		zhCN = "饱受折磨的灵魂。 挥动利爪造成范围伤害， 发出不似人类的尖叫声， 激发敌人的<color=highlight>恐惧</color> <img=stack_icons:fear,icon_size/>。 "
@@ -12685,7 +12880,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Espectro",
 		fr = "Spectre",
 		ja = "レイス",
-		ko = "유령",
+		ko = "망령",
 		pl = "Widmo",
 		ptBR = "Espectro",
 		zhCN = "幽魂"
@@ -12696,7 +12891,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Un no muerto. Inflige <color=highlight>miedo</color> <img=stack_icons:fear,icon_size/> al golpear y <color=highlight>fragilidad</color> <img=stack_icons:brittle,icon_size/> al realizar un ataque crítico.",
 		fr = "Mort-vivant. Applique <color=highlight>Frayeur</color> <img=stack_icons:fear,icon_size/> à l’impact et <color=highlight>Fragilité</color> <img=stack_icons:brittle,icon_size/> lors d’un coup critique.",
 		ja = "不死者。 命中時に<color=highlight>恐怖</color> <img=stack_icons:fear,icon_size/>を与え、 クリティカル時に<color=highlight>脆弱</color> <img=stack_icons:brittle,icon_size/>を与える。 ",
-		ko = "언데드입니다. 공격시 <color=highlight>두려움</color> <img=stack_icons:fear,icon_size/>을 유발하고, 치명타 공격시 <color=highlight>불안정</color> <img=stack_icons:brittle,icon_size/>을 유발합니다.",
+		ko = "언데드입니다. 공격 시 <color=highlight>공포</color> <img=stack_icons:fear,icon_size/>를 유발하고, 치명타 공격시 <color=highlight>불안정</color> <img=stack_icons:brittle,icon_size/>을 유발합니다.",
 		pl = "Nieumarły. Przy trafieniu zadaje efekt <color=highlight>strach</color> <img=stack_icons:fear,icon_size/>, a przy ciosie kryt. również efekt <color=highlight>osłabienie</color> <img=stack_icons:brittle,icon_size/>.",
 		ptBR = "Morto-vivo. Causa <color=highlight>Medo</color> <img=stack_icons:fear,icon_size/> ao atingir e <color=highlight>Frágil</color> <img=stack_icons:brittle,icon_size/> ao acertar um crítico.",
 		zhCN = "不死者， 命中时施加<color=highlight>恐惧</color> <img=stack_icons:fear,icon_size/> 状态， 暴击时施加<color=highlight>脆弱</color> <img=stack_icons:brittle,icon_size/> 状态。 "
@@ -12960,7 +13155,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Disfruta el presente, sacrifica el futuro.<br/><br/>Aumenta permanentemente en un 5 % la frecuencia a la que se incrementa el nivel de <color=bad_red><shakeletters>amenaza de la mazmorra</shakeletters></color>.",
 		fr = "Vivez le présent, sacrifiez l’avenir.<br/><br/>Augmente de façon permanente la rapidité avec laquelle la <color=bad_red><shakeletters>dangerosité du donjon</shakeletters></color> augmente de 5 %.",
 		ja = "未来を犠牲に、 今を享受せよ。 <br/><br/><color=bad_red><shakeletters>ダンジョンの脅威</shakeletters></color>の上昇速度が永続的に5%増加する。 ",
-		ko = "지금 현재를 즐기고; 마래를 희생하십시오.<br/><br/><color=bad_red><shakeletters>던전 위험도</shakeletters></color>가 증가하는 속도가 영구히 5% 빨라집니다.",
+		ko = "지금 현재를 즐기고; 마래를 희생하십시오.<br/><br/><color=bad_red><shakeletters>던전 위험도</shakeletters></color>가 증가하는 속도가 영구적으로 5% 빨라집니다.",
 		pl = "Ciesz się teraźniejszością, poświęć przyszłość.<br/><br/>Na stałe zwiększa prędkość zwiększania się <color=bad_red><shakeletters>poziomu zagrożenia</shakeletters></color> o 5%.",
 		ptBR = "Desfrute do presente; sacrifique o futuro.<br/><br/>Aumenta permanentemente a taxa com que a <color=bad_red><shakeletters>ameaça da masmorra</shakeletters></color> aumenta em 5%.",
 		zhCN = "牺牲将来， 及时行乐。 <br/><br/>永久增加5%<color=bad_red><shakeletters>地城威胁值</shakeletters></color>上涨速度。 "
@@ -12982,7 +13177,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "El altar exige un sacrificio de carne, pero quizá baste con huesos.<br/><br/>Todas las unidades de tu pelotón <color=bad_red><shakeletters>sufren daño</shakeletters></color> igual al 75 % de su salud restante.",
 		fr = "L’autel exige une livre de chair, mais peut-être que des ossements suffiront...<br/><br/>Toutes les unités de votre escouade <color=bad_red><shakeletters>subissent des dégâts</shakeletters></color> à hauteur de 75 % de leurs PV restants.",
 		ja = "祭壇が要求しているのは肉の山だが、 骨でも十分だろう。 <br/><br/>部隊の全ユニットが、 残りHPの75%に等しい<color=bad_red><shakeletters>ダメージを受ける</shakeletters></color>。 ",
-		ko = "제단에는 1파운드의 살덩어리를 바쳐야 합니다만, 뼈를 바치는것도 문제없을겁니다.<br/><br/>부대의 모든 유닛들이 남은 체력의 75%에 해당하는 <color=bad_red><shakeletters>대미지를 입습니다</shakeletters></color>.",
+		ko = "제단에는 1파운드의 살덩어리를 바쳐야 합니다만, 뼈를 바치는 것도 문제없을 겁니다.<br/><br/>분대의 모든 유닛들이 남은 체력의 75%에 해당하는 <color=bad_red><shakeletters>대미지를 입습니다</shakeletters></color>.",
 		pl = "Ołtarz żąda funta ciała, ale może kość wystarczy.<br/><br/>Wszystkie jednostki w twoim oddziale <color=bad_red><shakeletters>otrzymają obrażenia</shakeletters></color> równe 75% obecnego zdrowia.",
 		ptBR = "O altar exige um quilo de carne, mas talvez ossos deem conta do recado.<br/><br/>Todas as unidades em sua equipe irão <color=bad_red><shakeletters>sofrer dano</shakeletters></color> equivalente a 75% de sua saúde restante.",
 		zhCN = "需要一磅血肉作为祭品， 不过只献上骨头应该也足够了。 <br/><br/>战队中所有单位将<color=bad_red><shakeletters>受到伤害</shakeletters></color>， 伤害等于其剩余生命值的75%。 "
@@ -13004,7 +13199,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Si pudieras volver atrás en el tiempo sabiendo lo que sabes ahora..., ¿lo harías?<br/><br/><br/>Vuelves al inicio de la planta anterior. Se mantiene el nivel de <color=bad_red><shakeletters>amenaza de la mazmorra</shakeletters></color> acumulado.",
 		fr = "Si vous pouviez retourner dans le passé avec ce que vous savez maintenant... Le feriez-vous ?<br/><br/><br/>Retournez au début du niveau précédent. La <color=bad_red><shakeletters>dangerosité du donjon</shakeletters></color> accumulée reste telle quelle.",
 		ja = "今の知識を持って過去に戻れるとしたら…… どうする？ <br/><br/><br/>蓄積された<color=bad_red><shakeletters>ダンジョンの脅威</shakeletters></color>はそのままで、 前のフロアのスタート地点に戻る。 ",
-		ko = "현재 알고 있는 것을 가지고 과거로 돌아갈수 있다면... 어떻게 하시겠습니까?<br/><br/><br/>이전층의 시작 지점으로 돌아갑니다. 누적된 <color=bad_red><shakeletters>던전 위험도</shakeletters></color>는 그대로 유지됩니다.",
+		ko = "현재 알고 있는 것을 가지고 과거로 돌아갈 수 있다면... 어떻게 하시겠습니까?<br/><br/><br/>이전층의 시작 지점으로 돌아갑니다. 누적된 <color=bad_red><shakeletters>던전 위험도</shakeletters></color>는 그대로 유지됩니다.",
 		pl = "Gdyby można było cofnąć czas, ale zachowując całą swoją obecną wiedzę... zdecydowałbyś się na to?<br/><br/><br/>Wróć na początek poprzedniego piętra. Zachowany zostanie aktualny <color=bad_red><shakeletters>poziom zagrożenia</shakeletters></color>.",
 		ptBR = "Se você pudesse voltar no tempo levando tudo o que você já sabe... Você voltaria?<br/><br/><br/>Volte ao início do andar anterior. Toda a <color=bad_red><shakeletters>ameaça acumulada da masmorra</shakeletters></color> permanecerá.",
 		zhCN = "如果能带着记忆回溯时间…… 你愿意吗？ <br/><br/><br/>回到上一楼层的起点。 累计的<color=bad_red><shakeletters>地城威胁值</shakeletters></color>保持不变。 "
@@ -13026,9 +13221,9 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Aumenta la moral y enfada a tus rivales.<br/><br/>Quédate dentro del área indicada hasta que se ice la bandera.",
 		fr = "Renforce le moral de vos troupes et provoque vos ennemis.<br/><br/>Restez dans la zone indiquée jusqu’à ce que l’étendard soit entièrement levé.",
 		ja = "士気を高め、 敵に対抗せよ。 <br/><br/>旗が掲げられるまで、 指定されたエリア内に留まれ。 ",
-		ko = "사기를 올려 적들을 물리치십시오.<br/><br/>깃발이 세워질때까지 표시된 영역에 머무르십시오.",
+		ko = "사기를 올려 적들을 물리치십시오.<br/><br/>깃발이 세워질 때까지 표시된 영역에 머무르십시오.",
 		pl = "Zwiększa morale - i drażni twoich wrogów.<br/><br/>Pozostań na wyznaczonym obszarze, aż sztandar zostanie wzniesiony.",
-		ptBR = "Aumento da moral - e hostilização de seus inimigos.<br/><br/>Fique dentro da área indicada até que a bandeira seja erguida.",
+		ptBR = "Aumento de moral - e hostilização de seus inimigos.<br/><br/>Fique dentro da área indicada até que a bandeira seja erguida.",
 		zhCN = "提振士气， 英勇杀敌。 <br/><br/>在所示范围圈內等待军旗升起。 "
 	},
 	challenge_title_nemesis = {
@@ -13037,7 +13232,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Némesis",
 		fr = "Némésis",
 		ja = "破滅",
-		ko = "천벌",
+		ko = "네메시스",
 		pl = "Nemezis",
 		ptBR = "Nêmesis",
 		zhCN = "附骨之疽"
@@ -13048,7 +13243,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Persigue <shakeletters>incansablemente</shakeletters> en una búsqueda desesperada de robustos huesos que puedan darle forma y fuerza.<br/><br/>Un poderoso enemigo te sigue durante el resto de la partida.",
 		fr = "Elle suit <shakeletters>sans répit</shakeletters>, cette chair molle cherchant désespérément des os puissants auxquels s’accrocher afin d’obtenir forme et robustesse.<br/><br/>Un puissant ennemi vous poursuivra pour le restant de la partie.",
 		ja = "ソレは<shakeletters>執拗</shakeletters>に追ってくる…… 垂れ下がった肉が、 形と丈夫さを求め、 骨の力にすがろうとするだろう。 <br/><br/>強力な敵が残りのランの間、 付いてくる。 ",
-		ko = "마스터를 <shakeletters>끈질기에</shakeletters> 쫓아옵니다; 축 늘어진 살갗은 자신에게 실체와 원기를 제공해줄 수 있는 강력한 뼈를 필사적으로 쫓아오기 때문입니다.<br/><br/>강력한 적이 남은 플레이동안 계속 쫓아오게 됩니다.",
+		ko = "<shakeletters>끈질기게</shakeletters> 쫓아옵니다; 축 늘어진 살덩이는 자신에게 형태와 골격을 줄 수 있는 강력한 뼈를 절실히 원하기 때문입니다.<br/><br/>강력한 적이 남은 플레이 동안 계속 쫓아오게 됩니다.",
 		pl = "<shakeletters>Nieustannie</shakeletters> podąża za potencjalną ofiarą - to nędzne ciało, które rozpaczliwie pożąda potęgi kości, by móc nadać sobie kształt i mieć się o co oprzeć.<br/><br/>Potężny wróg będzie podążał za tobą przez resztę rozgrywki.",
 		ptBR = "Seguirá <shakeletters>de forma implacável</shakeletters>; a carne flácida procurará desesperadamente pela força poderosa do osso para fornecer forma e robustez para se apoiar.<br/><br/>Um inimigo poderoso o perseguirá pelo resto da partida.",
 		zhCN = "<shakeletters>无休无止</shakeletters>， 如影随形。 松垮下垂的肉块， 歇斯底里地寻找着可供依附的坚实骨骼。 <br/><br/>在本局接下来的时间中， 一名强大的敌人将全程追在你身后。 "
@@ -13070,7 +13265,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "La mano <shakeletters>oprime</shakeletters>. Te indica que te detengas y rechaza la ofrenda. Continuar adelante sería un acto de irreverencia y transgresión.<br/><br/>Si aceptas, las unidades tardarán <color=bad_red>3 segundos más en reaparecer</color> durante 90 segundos.",
 		fr = "La main est <shakeletters>oppressante</shakeletters>. Elle vous invite à vous arrêter et à refuser le présent offert. Aller plus loin serait un acte d’irrévérence et de transgression.<br/><br/>Si vous acceptez, les unités mettront <color=bad_red>3 secondes de plus à réapparaître</color> pendant 90 secondes.",
 		ja = "<shakeletters>圧迫感</shakeletters>を放つ手が、 立ち止まり、 差し出された贈り物を拒めと合図している。 これ以上進むことは、 不敬なる行いだ。 <br/><br/>承認すれば、 90秒間ユニットの<color=bad_red>リスポーンが3秒遅くなる</color>。 ",
-		ko = "그 손은 <shakeletters>강압적</shakeletters>입니다. 그 손은 플레이어에게 멈추라고 손짓하며, 제안한 선물도 거절합니다. 더 앞으로 나아가는 것은 불경한 행위가 될것입니다.<br/><br/>만약 받아들인다면,90초동안 <color=bad_red>유닛들의 부활 속도가 3초 증가합니다</color>.",
+		ko = "그 손은 <shakeletters>강압적</shakeletters>입니다. 플레이어에게 멈추라고 손짓하며, 제안한 선물도 거절합니다. 더 앞으로 나아가는 것은 불경한 행위가 될 것입니다.<br/><br/>만약 받아들인다면,90초동안 <color=bad_red>유닛들의 부활 속도가 3초 증가합니다</color>.",
 		pl = "Dłoń jest <shakeletters>przytłaczająca</shakeletters>. Nakazuje, byś się zatrzymał i odrzucił oferowany dar. Pójście dalej byłoby aktem zuchwałej transgresji.<br/><br/>Jeśli jej posłuchasz, przez 90 sekund jednostki będą odradzać się o <color=bad_red>3 sekundy dłużej</color>.",
 		ptBR = "A mão é <shakeletters>opressiva</shakeletters>. Ela acena para que você pare e recuse a oferenda. Prosseguir seria considerado um ato de transgressão irreverente.<br/><br/>Se você aceitar, as unidades levarão <color=bad_red>3 segundos a mais para renascerem</color> durante 90 segundos.",
 		zhCN = "这只手<shakeletters>压迫感十足</shakeletters>。 它要求你拒绝馈赠， 在此止步。 若继续前行， 便会被视作对它领地的亵渎。 <br/><br/>如果你接受这份馈赠， 在接下来的90秒内， 单位<color=bad_red>复活时间延长3秒</color>。 "
@@ -13092,7 +13287,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Un objeto <color=tier3>legendario</color>.",
 		fr = "Un artefact <color=tier3>Légendaire</color>",
 		ja = "<color=tier3>レジェンダリー</color>アイテムを1つ獲得する。 ",
-		ko = "<color=tier3>전설 등급</color> 아이템 1개",
+		ko = "<color=tier3>전설</color> 아이템 1개",
 		pl = "Jeden <color=tier3>legendarny</color> przedmiot",
 		ptBR = "Um item <color=tier3>Lendário</color>",
 		zhCN = "1个<color=tier3>传奇</color>物品"
@@ -13219,7 +13414,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		zhCN = "角色完成度"
 	},
 	dungeon_xp_title = {
-		de = "EP-Belohnung",
+		de = "XP-Belohnung",
 		en = "Награда опыта",
 		es = "Recompensa de XP",
 		fr = "Récompense d’EXP",
@@ -13301,7 +13496,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "El lugar donde te enterraron. Encontrarás montones de espíritus de no muertos con esquivas increíblemente altas.",
 		fr = "De retour là où vous avez été enterré ! Des dizaines d’esprits morts-vivants à peine corporels, présentant des valeurs d’esquive extrêmement élevées.",
 		ja = "前に埋められていた場所。 \nかろうじて実体を持っている不死の霊が多く、 \nそのような敵は回避率が非常に高い。 ",
-		ko = "그동안 묻혀있던 곳으로 다시 돌아왔습니다. 형체가 희미한, 높은 회피력을 지닌 수많은 언데드의 영혼들이 무리지어 다니고 있습니다.",
+		ko = "그동안 묻혀 있던 곳으로 다시 돌아왔습니다. 형체가 희미한, 높은 회피력을 지닌 수많은 언데드의 영혼들이 무리 지어 다니고 있습니다.",
 		pl = "Powróciłeś tam, gdzie cię pochowano. Roi się tu od nieumarłych dusz, bardzo wprawnych w wykonywaniu uników.",
 		ptBR = "De volta ao lugar onde você foi enterrado. Dezenas de espíritos dos mortos-vivos quase que incorpóreos com valores de esquiva extremamente altos.",
 		zhCN = "你曾经的葬身之所。 此地徘徊着大量没有实体的幽魂， 闪避值极高。 "
@@ -13323,7 +13518,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Te atrapa un campo de batalla eterno; luchas para divertir a unos espectadores invisibles y retorcidos. Te enfrentarás al embate de enemigos con mucha armadura.",
 		fr = "Prisonnier d’un champ de bataille éternel, vous combattez pour le divertissement pervers de spectateurs invisibles. Vous affronterez une horde d’ennemis lourdement blindés.",
 		ja = "姿の見えない観客を喜ばせるために、 \n永遠に戦いを強要される場所。 \n重武装の敵の猛攻にさらされるだろう。 ",
-		ko = "영겁의 전장에 갇힌채, 보이지 않는 관객들의 뒤틀린 즐거움을 위해 싸우고 있습니다. 플레이어는 중무장한 적들의 공격에 직면하게 됩니다.",
+		ko = "영겁의 전장에 갇힌 채, 보이지 않는 관객들의 뒤틀린 즐거움을 위해 싸우고 있습니다. 당신은 중무장한 적들의 공격에 직면하게 됩니다.",
 		pl = "Uwięziony na wiecznym polu bitwy, walczysz ku uciesze niewidocznej gawiedzi. Zmierzysz się z falami mocno opancerzonych wrogów.",
 		ptBR = "Trancafiado em um campo de batalhas eterno, lutando para o divertimento perverso dos espectadores invisíveis. Você enfrentará uma investida de inimigos muito blindados.",
 		zhCN = "禁锢于永恒的战场上， 为取悦无形的观众而战。 你将面对一波又一波全副武装的重甲敌人。 "
@@ -13345,7 +13540,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "El desenlace final donde se te pondrá a prueba.",
 		fr = "L’affrontement final. Vos capacités seront mises à rude épreuve.",
 		ja = "最終決戦だ。 \n力が試されるだろう。 ",
-		ko = "마지막 결전입니다. 심판을 받게 될것입니다.",
+		ko = "마지막 결전입니다. 심판을 받게 될 것입니다.",
 		pl = "Ostateczne starcie. Czeka cię moment próby.",
 		ptBR = "O confronto final. Você será testado.",
 		zhCN = "最终决战的时刻来了。 你将接受考验。 "
@@ -13554,7 +13749,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Bosque maldito",
 		fr = "Bois Hantés",
 		ja = "呪われた森",
-		ko = "유령의 숲",
+		ko = "귀신들린 숲",
 		pl = "Nawiedzony las",
 		ptBR = "Bosques Assombrados",
 		zhCN = "诅咒林地"
@@ -13604,7 +13799,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		zhCN = "无特殊效果。 "
 	},
 	difficulty_xp_multiplier = {
-		de = "EP-Multiplikator: <waveletters><color=good_green>xmultiplier_amount</color></waveletters>",
+		de = "XP-Multiplikator: <waveletters><color=good_green>xmultiplier_amount</color></waveletters>",
 		en = "Множитель XP: <waveletters><color=good_green>xmultiplier_amount</color></waveletters>",
 		es = "Multiplicador de XP: <waveletters><color=good_green>xmultiplier_amount</color></waveletters>",
 		fr = "Multiplicateur d’EXP : <waveletters><color=good_green>xmultiplier_amount</color></waveletters>",
@@ -13708,18 +13903,18 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Aparece la <color=highlight>campana de un ataúd</color>. Hasta que no se haga sonar, los espíritus continuarán aferrándose a las almas de tus tropas y <color=bad_red>los tiempos de reaparición serán 2 segundos más lentos</color>.",
 		fr = "Une <color=highlight>cloche du cimetière</color> apparaît. Tant qu’elle n’a pas été sonnée, des esprits s’agrippent aux âmes de vos troupes et <color=bad_red>les temps de réapparition sont augmentés de 2 secondes</color>.",
 		ja = "<color=highlight>墓地の鐘</color>が現れる。 鳴らされるまで霊が部隊に取り憑き、 <color=bad_red>リスポーン時間が2秒長くなる</color>。 ",
-		ko = "<color=highlight>묘지의 종</color> 이 나타납니다. 종이 울릴때까지, 정령이 플레이어의 부대원들의 영혼에 빙의되며 <color=bad_red>부활 시간이 2초 증가합니다</color>.",
+		ko = "<color=highlight>묘지의 종</color> 이 나타납니다. 종이 울릴 때까지, 정령이 플레이어의 분대원들의 영혼에 빙의되며 <color=bad_red>부활 시간이 2초 증가합니다</color>.",
 		pl = "Pojawia się <color=highlight>dzwon cmentarny</color>. Dopóki nie zadzwoni, duchy kurczowo trzymają się dusz twoich oddziałów, przez co <color=bad_red>czas odrodzenia jest o 2 sekundy dłuższy</color>.",
 		ptBR = "Um <color=highlight>sino do cemitério</color> aparece. Até que ele seja tocado, os espíritos se agarram às almas de suas tropas e <color=bad_red>os tempos de renascimento ficam 2 segundos mais longos</color>.",
 		zhCN = "出现了一口<color=highlight>墓园之钟</color>。 在这口钟敲响前， 幽魂将会死死纠缠你麾下士兵的灵魂， <color=bad_red>复活时间延长2秒</color>。 "
 	},
 	difficulty_performance = {
-		de = "Gegner erhalten pro Tötung 3 Stapel <color=TROUPE1>Darbietung</color> <img=stack_icons:performance,icon_size/>. Bei 20 Stapeln lösen sie ein <color=highlight>Crescendo</color> aus, bei dem Noten entfesselt werden, die herumspringen und deinen Einheiten Schaden zufügen.",
+		de = "Gegner erhalten pro Kill 3 Stapel <color=TROUPE1>Performance</color> <img=stack_icons:performance,icon_size/>. Bei 20 Stapeln lösen sie ein <color=highlight>Crescendo</color> aus, bei dem Noten entfesselt werden, die herumspringen und deinen Einheiten Schaden zufügen.",
 		en = "За каждое убийство враги получают 3 <color=TROUPE1>Performance</color> <img=stack_icons:performance,icon_size/>. На 20 уровнях они вызывают <color=highlight>Crescendo</color>, выпуская музыкальные ноты, которые отскакивают вокруг и наносят урон вашему отряду.",
 		es = "Los enemigos obtienen 3 de <color=TROUPE1>rendimiento</color> <img=stack_icons:performance,icon_size/> por asesinato. Con 20 acumulaciones, activan un <color=highlight>crescendo</color> que lanza notas musicales que rebotan e infligen daño a tu pelotón.",
 		fr = "Les ennemis obtiennent 3 cumuls de <color=TROUPE1>Performance</color> <img=stack_icons:performance,icon_size/> par élimination. À 20 cumuls, ils déclenchent un <color=highlight>Crescendo</color> : l’ennemi libère des notes de musique qui rebondissent et infligent des dégâts aux ennemis à proximité.",
 		ja = "敵がキルごとに<color=TROUPE1>演奏</color> <img=stack_icons:performance,icon_size/>を3スタック獲得する。 20スタックで<color=highlight>クレッシェンド</color>が発動。 敵が音符を放ち、 跳ね回りながら部隊にダメージを与える。 ",
-		ko = "적들은 상대를 처치할때마다 <color=TROUPE1>퍼포먼스</color> <img=stack_icons:performance,icon_size/>를 3스택 획득합니다. 스택이 20개가 쌓이면, <color=highlight>크레센도</color>가 발동합니다. 크레센도는 주변을 마구 튕겨다니는 음표를 방출해 플레이어의 부대에 대미지를 줍니다.",
+		ko = "적들은 상대를 처치할 때마다 <color=TROUPE1>퍼포먼스</color> <img=stack_icons:performance,icon_size/>를 3스택 획득합니다. 스택이 20개가 쌓이면, <color=highlight>크레센도</color>가 발동합니다. 크레센도는 주변을 마구 튕겨 다니는 음표를 방출해 플레이어의 분대에 대미지를 줍니다.",
 		pl = "Wrogowie zyskują 3 punkty <color=TROUPE1>Występu</color> <img=stack_icons:performance,icon_size/> za każdego zabitego wroga. Przy 20 punktach aktywują  <color=highlight>crescendo</color>, strzelając nutami, które odbijają się i zadają obrażenia twoim oddziałom.",
 		ptBR = "Os inimigos ganham 3 pontos acumulados de <color=TROUPE1>Performance</color> <img=stack_icons:performance,icon_size/> por cada abate. Com 20 pontos, eles ativam <color=highlight>Crescendo</color>, liberando notas musicais que quicam e causam dano à sua equipe.",
 		zhCN = "敌人每次击杀， 获得3层<color=TROUPE1>演出</color> <img=stack_icons:performance,icon_size/> 状态。 累计叠加到20层时， 触发<color=highlight>渐强</color>状态， 发射音符， 音符在周围弹跳， 对附近敌人造成伤害。 "
@@ -13741,7 +13936,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Puntos restantes: ",
 		fr = "Points restants : ",
 		ja = "残りポイント： ",
-		ko = "남은 포인트: ",
+		ko = "남은 포인트:",
 		pl = "Pozostałe punkty: ",
 		ptBR = "Pontos restantes: ",
 		zhCN = "剩余点数： "
@@ -13767,6 +13962,17 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		pl = "Zresetuj drzewko umiejętności",
 		ptBR = "Redefinir árvore de habilidades",
 		zhCN = "重置技能树"
+	},
+	skill_tree_reset_single_skill = {
+		de = "Diese Fertigkeit zurücksetzen",
+		en = "Сбросить этот навык",
+		es = "Restablecer esta habilidad",
+		fr = "Réinitialiser cette compétence",
+		ja = "このスキルをリセット",
+		ko = "이 스킬 초기화",
+		pl = "Zresetuj tę umiejętność",
+		ptBR = "Redefinir esta habilidade",
+		zhCN = "重置此技能"
 	},
 	skill_tree_exit = {
 		de = "Fertigkeitenbaum verlassen",
@@ -13888,6 +14094,72 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		pl = "Porażka",
 		ptBR = "Derrota",
 		zhCN = "失败"
+	},
+	run_end_stat_cost = {
+		de = "Eingesetzte Dukaten",
+		en = "Потрачено дукатов",
+		es = "Ducados gastados",
+		fr = "Ducats dépensés",
+		ja = "使用したダカット",
+		ko = "사용한 두카트",
+		pl = "Wydane dukaty",
+		ptBR = "Ducados gastos",
+		zhCN = "已花费达卡金币"
+	},
+	run_end_stat_damage_dealt = {
+		de = "Verursachter Schaden",
+		en = "Нанесённый урон",
+		es = "Daño infligido",
+		fr = "Dégâts infligés",
+		ja = "与えたダメージ",
+		ko = "가한 피해",
+		pl = "Zadane obrażenia",
+		ptBR = "Dano causado",
+		zhCN = "造成伤害"
+	},
+	run_end_stat_dps = {
+		de = "Schaden pro Sekunde",
+		en = "Урон в секунду",
+		es = "Daño por segundo",
+		fr = "Dégâts par seconde",
+		ja = "1秒あたりのダメージ",
+		ko = "초당 피해량",
+		pl = "Obrażenia na sekundę",
+		ptBR = "Dano por segundo",
+		zhCN = "每秒伤害"
+	},
+	run_end_stat_kills = {
+		de = "Kills",
+		en = "Убийства",
+		es = "Bajas",
+		fr = "Éliminations",
+		ja = "キル数",
+		ko = "처치 수",
+		pl = "Zabójstwa",
+		ptBR = "Abates",
+		zhCN = "击杀数"
+	},
+	run_end_stat_damage_received = {
+		de = "Erhaltener Schaden",
+		en = "Полученный урон",
+		es = "Daño recibido",
+		fr = "Dégâts reçus",
+		ja = "受到したダメージ",
+		ko = "받은 피해",
+		pl = "Otrzymane obrażenia",
+		ptBR = "Dano recebido",
+		zhCN = "受到伤害"
+	},
+	run_end_stat_deaths = {
+		de = "Tode",
+		en = "Смерти",
+		es = "Muertes",
+		fr = "Morts",
+		ja = "死亡回数",
+		ko = "사망 횟수",
+		pl = "Zgony",
+		ptBR = "Mortes",
+		zhCN = "死亡次数"
 	},
 	run_end_level_difficulty = {
 		de = "Level-Schwierigkeitsgrad",
@@ -14132,12 +14404,12 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		zhCN = "功绩"
 	},
 	achievement_reward_xp = {
-		de = "Erhalte replace_num EP.",
+		de = "Erhalte replace_num XP.",
 		en = "Получите replace_num опыта.",
 		es = "Obtienes replace_num XP.",
 		fr = "Accumuler replace_num EXP.",
 		ja = "replace_numXPを獲得する。 ",
-		ko = "replace_num xp를 획득했다.",
+		ko = "replace_num xp을(를) 획득했다.",
 		pl = "Zdobądź replace_num PD.",
 		ptBR = "Ganhe replace_num de EXP.",
 		zhCN = "获得replace_num点经验。 "
@@ -14148,7 +14420,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Desbloquea esto: replace_name.",
 		fr = "Débloquer replace_name.",
 		ja = "replace_nameをアンロックする。 ",
-		ko = "replace_name을 잠금해제했다.",
+		ko = "replace_name을(를) 잠금해제했다.",
 		pl = "Odblo­kuj: replace_name.",
 		ptBR = "Desbloqueia replace_name.",
 		zhCN = "解锁replace_name。 "
@@ -14280,7 +14552,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Recluta a 3 unidades de tropa distintas de mayor rango.",
 		fr = "Recruter trois unités de type Piétaille de niveau maximal différentes.",
 		ja = "異なる最大ティアの劇団員ユニットを3体雇用する。 ",
-		ko = "각기 다른 3 탑 티어 트룹 (극단) 유닛을 고용했다.",
+		ko = "각기 다른 3 탑 티어 트룹 유닛을 고용했다.",
 		pl = "Zwerbuj trzy różne jednostki trupy najwyższego poziomu.",
 		ptBR = "Recrute três unidades diferentes do tipo Trupe de nível máximo.",
 		zhCN = "招募3种不同的顶级剧团单位。 "
@@ -14429,10 +14701,10 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		zhCN = "普罗米修斯"
 	},
 	achievement_description_have_zombies = {
-		de = "Lasse drei >reanimierte Gegner gleichzeitig für dich kämpfen (mit Aas-Schlag und Psychoaktiver Fungus).",
+		de = "Lasse drei reanimierte Gegner gleichzeitig für dich kämpfen (mit Aas-Schlag und Psychoaktiver Fungus).",
 		en = "Заставьте трех оживленных врагов одновременно сражаться на вашей стороне (с помощью Carrion Strike и Psychoactive Fungus).",
 		es = "Ten 3 enemigos reanimados luchando para ti a la vez (usando Golpe carroñero y Moho psicoactivo).",
-		fr = "Faire combattre simultanément trois <color=rot>ennemis ranimés</color> pour vous (avec Frappe charognarde et Champignon psychoactif).",
+		fr = "Faire combattre simultanément trois ennemis ranimés pour vous (avec Frappe charognarde et Champignon psychoactif).",
 		ja = "同時に3体の再生した敵に、 味方として戦わせる（腐敗攻撃と幻覚キノコを使用）。 ",
 		ko = "부활시킨 적 3명이 동시에 플레이어 편에서 싸우도록 했다 (부패 공격 및 향정신성 균류 사용).",
 		pl = "Spraw, by jednocześnie walczyło dla ciebie trzech ożywionych wrogów (używając Uderzenia rozkładu i Psychoaktywnego grzyba).",
@@ -14544,7 +14816,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Obtén Cadenas de vid y Raíces de plaga.",
 		fr = "Obtenir Entraves végétales et Racines gangrenées.",
 		ja = "束縛するツルと枯れた根を入手する。 ",
-		ko = "구속된 덩굴과 말라붙은 뿌리를 손에 넣었다.",
+		ko = "덩굴족쇄와 말라죽은 뿌리를 손에 넣었다.",
 		pl = "Zdobądź Krępujące pnącza i Przeklęte korzenie.",
 		ptBR = "Obtenha Videiras Aprisionadoras e Raízes Frágeis.",
 		zhCN = "获得藤蔓镣铐和枯树根。 "
@@ -14896,7 +15168,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Derrota al jefe de las alcantarillas.",
 		fr = "Vaincre le boss des Égouts.",
 		ja = "下水道のボスを倒す。 ",
-		ko = "하수구 지역 보스를 물리쳤다.",
+		ko = "하수도 지역 보스를 물리쳤다.",
 		pl = "Pokonaj bossa Kanałów.",
 		ptBR = "Derrote o chefe dos Esgotos.",
 		zhCN = "击败下水道的首领。 "
@@ -14951,7 +15223,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "¡Leña!",
 		fr = "Ça va couper !",
 		ja = "倒れろ！ ",
-		ko = "거목!",
+		ko = "나무 넘어가유!",
 		pl = "Uwaga, drzewo leci!",
 		ptBR = "Madeeeeira!",
 		zhCN = "倒下！ "
@@ -15072,7 +15344,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Recluta a 1 francotirador de mayor rango.",
 		fr = "Recruter un Tireur d’élite de niveau maximal.",
 		ja = "最大ティアの狙撃兵を雇用する。 ",
-		ko = "탑 티어 샤프슈터를 고용했다.",
+		ko = "탑 티어 저격수를 고용했다.",
 		pl = "Zrekrutuj strzelca wyborowego najwyższego poziomu.",
 		ptBR = "Recrute um Atirador de Elite de alto nível.",
 		zhCN = "招募1个顶级神射手。 "
@@ -15215,7 +15487,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Marionetista",
 		fr = "Marionnettiste",
 		ja = "操り人形師",
-		ko = "퍼펫 마스터",
+		ko = "퍼펫 주인님",
 		pl = "Mistrz marionetek",
 		ptBR = "Mestre das Marionetes",
 		zhCN = "傀儡大师"
@@ -15292,7 +15564,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Forma parte de la secta de la cabra desollada.",
 		fr = "Accéder au Culte de la Chèvre écorchée.",
 		ja = "皮を剥がれた山羊の教団に入る。 ",
-		ko = "박피 염소 교단에 들어갔다.",
+		ko = "박피 염소 교단에 진입했다.",
 		pl = "Wkrocz do Wyznawców Oskórowanej Kozy.",
 		ptBR = "Entre no Culto da Cabra Esfolada",
 		zhCN = "加入剥皮山羊异教团。 "
@@ -15314,7 +15586,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Entra en la cámara del tesoro.",
 		fr = "Entrer dans la Chambre au trésor.",
 		ja = "宝物庫に入る。 ",
-		ko = "보물 창고에 들어갔다.",
+		ko = "보물 창고에 진입했다.",
 		pl = "Wejdź do Skarbca.",
 		ptBR = "Entre na Câmara do Tesouro.",
 		zhCN = "进入宝库。 "
@@ -15468,7 +15740,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Completa el cementerio con 3 unidades de arcano diferentes.",
 		fr = "Terminer le Cimetière avec trois unités de type Arcanes différentes.",
 		ja = "異なる神秘ユニット3体で墓地をクリアする。 ",
-		ko = "각기 다른 3가지 아케인 유닛으로 묘지를 완성했다.",
+		ko = "각기 다른 3가지 아케인 유닛으로 묘지를 완주했다.",
 		pl = "Ukończ Cmentarz, mając trzy różne jednostki tajemne.",
 		ptBR = "Complete o Cemitério com três unidades Arcanas diferentes.",
 		zhCN = "用3种不同的秘法单位打通墓地。 "
@@ -15534,7 +15806,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Obtén el juramento del púgil.",
 		fr = "Obtenir le Serment du Pugiliste.",
 		ja = "拳闘士の誓いを獲得する。 ",
-		ko = "권사의 맹세를 획득했다.",
+		ko = "권투사의 맹세를 획득했다.",
 		pl = "Zdobądź Przysięgę Pięściarza.",
 		ptBR = "Obtenha o Juramento do Pugilista.",
 		zhCN = "获得拳斗士之誓。 "
@@ -15677,7 +15949,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Venultor",
 		fr = "Venultor",
 		ja = "ヴェヌルトール",
-		ko = "악의에 가득찬",
+		ko = "악의로 가득찬 자,",
 		pl = "Venultor",
 		ptBR = "Mascate",
 		zhCN = "维努托"
@@ -15699,7 +15971,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Lo traicionaron y lo enterraron para que se pudriera con su resentimiento. Es atrevido, pero temerario, y se especializa en apoyar a las unidades de vanguardia <img=unit_icons:tag_vanguard,icon_size/>.",
 		fr = "Trahi et enseveli sous terre pour qu’il y pourrisse consumé par son ressentiment. Audacieux mais imprudent, il excelle dans le soutien des unités de type Avant-garde <img=unit_icons:tag_vanguard,icon_size/>.",
 		ja = "裏切られ、 地下に埋められて恨みを募らせてきた。 大胆だが無鉄砲で、 先鋒<img=unit_icons:tag_vanguard,icon_size/>ユニットを支援することに長けている。 ",
-		ko = "배신당한채 지하에 묻힌 그는 오래된 분노로 가득차 있습니다. 용맹하면서도 무모한 베눌토르는 선봉 <img=unit_icons:tag_vanguard,icon_size/> 유닛들을 지원하는데에 특화되어 있습니다.",
+		ko = "배신당한 채 지하에 묻힌 그는 오래된 분노로 가득 차 있습니다. 용맹하면서도 무모한 베눌토르는 뱅가드 <img=unit_icons:tag_vanguard,icon_size/> 유닛들을 지원하는 데에 특화되어 있습니다.",
 		pl = "Zdradzony i pogrzebany, pozostawiony, by toczyła go uraza. Śmiały, lecz lekkomyślny, specjalizuje się we wspieraniu jednostek straży przedniej <img=unit_icons:tag_vanguard,icon_size/>.",
 		ptBR = "Foi traído e enterrado vivo para apodrecer em ressentimento. Ousado, mas imprudente, é especialista em apoiar unidades de Vanguarda <img=unit_icons:tag_vanguard,icon_size/>.",
 		zhCN = "他遭到背叛并埋葬于地下， 在怨恨中日渐腐烂。 他性格大胆却又鲁莽， 擅长支援先锋 <img=unit_icons:tag_vanguard,icon_size/> 单位。 "
@@ -15721,7 +15993,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Lanza una <color=highlight>bola de fuego</color> al enemigo más cercano.",
 		fr = "Lance une <color=highlight>boule de feu</color> sur l’ennemi le plus proche.",
 		ja = "最も近い敵に<color=highlight>火球</color>を投げる。 ",
-		ko = "가장 가까이에 있는 적에게 <color=highlight>화염구</color>를 던집니다.",
+		ko = "가장 가까이에 있는 적에게 <color=highlight>파이어 볼</color>을 던집니다.",
 		pl = "Rzuca <color=highlight>kulą ognia</color> w najbliższego wroga.",
 		ptBR = "Lança uma <color=highlight>bola de fogo</color> no inimigo mais próximo.",
 		zhCN = "向最近的敌人投掷1颗<color=highlight>火球</color>。 "
@@ -15732,7 +16004,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "La Multitud",
 		fr = "La Multitude",
 		ja = "数多なる者",
-		ko = "매니",
+		ko = "만물을 이루는 자,",
 		pl = "Legion",
 		ptBR = "A Multidão",
 		zhCN = "大众"
@@ -15743,7 +16015,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "somos muchos",
 		fr = "Nous sommes légion",
 		ja = "我らは無数",
-		ko = "우리는 다차원적인 존재이다",
+		ko = "매니",
 		pl = "nie zliczysz nas",
 		ptBR = "nós somos o povo",
 		zhCN = "人多势众"
@@ -15754,7 +16026,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Una horda. La Multitud no puede <color=highlight>subir de rango</color> a las unidades del pelotón, así que siempre se añaden unidades de poca monta. Pero no hace falta calidad cuando la cantidad es espeluznante.",
 		fr = "Incarnation de la Horde, la Multitude ne peut pas <color=highlight>améliorer</color> les unités d’escouade et génère sans cesse des recrues de niveau inférieur. La qualité n’est pas nécessaire quand la quantité suffit pour tout écraser !",
 		ja = "群れの化身。 部隊ユニットを<color=highlight>アップグレード</color>できず、 低ランクの部隊員を追加しつづける。 数が圧倒的なら、 質はいらない。 ",
-		ko = "무리가 실체화되었습니다. 매니는 분대 유닛들의 <color=highlight>티어를 상승시키지</color> 못합니다, 계속해서 낮은 티어의 유닛만 고용할 수 있습니다. 머릿수가 압도적이라면 질은 중요하지 않습니다.",
+		ko = "군단이 실체화되었습니다. 매니는 분대 유닛들의 <color=highlight>티어를 상승시키지</color> 못합니다. 계속해서 낮은 티어의 유닛만 고용할 수 있습니다. 머릿수가 압도적이라면 질은 중요하지 않습니다.",
 		pl = "Legion nie może <color=highlight>zwiększyć poziomu</color> jednostek oddziału i dodaje wyłącznie słabe jednostki. Jakość nie ma znaczenia, gdy ilość jest przytłaczająca.",
 		ptBR = "A Horda incorporada. A Multidão não consegue <color=highlight>subir o nível</color> das unidades da equipe, adicionando recrutas inferiores infinitamente. É dispensada a qualidade quando a quantidade é absoluta.",
 		zhCN = "群体的化身。 大众无法<color=highlight>升级</color>战队单位， 只能一直招募低级兵种。 数量压倒性占优时， 质量无关紧要。 "
@@ -15787,7 +16059,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Adán",
 		fr = "Adam",
 		ja = "アダム",
-		ko = "흉물",
+		ko = "흉물의 존재,",
 		pl = "Adam",
 		ptBR = "Adam",
 		zhCN = "亚当"
@@ -15809,7 +16081,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Mitad hueso y mitad carne, y rechazado por todos. Las unidades tardan <color=bad_red>x5 más en reaparecer</color> y reclutarlas <color=bad_red>cuesta 10 ducados más <img=HUD:money_icon,icon_size/></color>, pero se pueden obtener otras tropas por otros medios...",
 		fr = "Mi-ossements, mi-chair, mais rejeté par tous. Les unités mettent <color=bad_red>5× plus de temps à réapparaître</color> et <color=bad_red>coûtent 10 ducats <img=HUD:money_icon,icon_size/> de plus à recruter</color>, mais d’autres moyens permettent d’obtenir des troupes supplémentaires…",
 		ja = "骨と肉が半分ずつの、 どちらにも受け入れられない存在。 ユニットの<color=bad_red>リスポーン時間が5倍長くなり</color>、 <color=bad_red>雇用コストが10ダカット<img=HUD:money_icon,icon_size/>増加する</color>が、 別の手段で追加の兵を得られる……",
-		ko = "반은 골격이고, 반은 살점이지만, 어느쪽으로부터도 받아들여지지 못했습니다. 유닛의 부활에 <color=bad_red>5 배의 시간이 걸리고</color> 또, 고용하는데에는 <color=bad_red>10 두카트 <img=HUD:money_icon,icon_size/> 가 추가로 필요합니다 </color>, 하지만, 추가 병력들은 또다른 방법을 통해 획득할 수 있습니다...",
+		ko = "반은 뼈이고, 반은 살점이지만, 어느쪽으로부터도 받아들여지지 못했습니다. 유닛의 부활에 <color=bad_red>5 배의 시간이 걸리고</color> 또, 고용하는데에는 <color=bad_red>10 두카트 <img=HUD:money_icon,icon_size/> 가 추가로 필요합니다 </color>, 하지만, 추가 병력들은 또다른 방법을 통해 획득할 수 있습니다…",
 		pl = "Jest trochę z kości, trochę z ciała, jednak żadna strona go nie akceptuje. Jednostki odradzają się <color=bad_red>5× dłużej</color> i <color=bad_red>kosztują o 10 dukatów<img=HUD:money_icon,icon_size/> więcej</color>, gdy je rekrutujesz, ale dodatkowych żołnierzy można zdobyć na inne sposoby...",
 		ptBR = "Metade osso, metade carne - sendo rejeitado pelos dois. As unidades levam <color=bad_red>5x a mais de tempo para renascerem</color> e <color=bad_red>custam 10 ducados <img=HUD:money_icon,icon_size/> a mais</color> para serem recrutadas, mas as tropas adicionais podem ser obtidas por outros meios...",
 		zhCN = "一半骨头一半肉， 两边不是人。 单位<color=bad_red>复活时间延长5倍</color>， 并且<color=bad_red>招募所需的达卡金币 <img=HUD:money_icon,icon_size/> 增加10倍</color>， 但还能通过其他方式来招募……"
@@ -15842,7 +16114,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Yorick",
 		fr = "Yorick",
 		ja = "ヨリック",
-		ko = "영겁의 바보",
+		ko = "영겁의 광대,",
 		pl = "Yorick",
 		ptBR = "Yorick",
 		zhCN = "约里克"
@@ -15864,7 +16136,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Ansía ser recordado para siempre. Es perfecto para dirigir un grupo de unidades de tropa <img=unit_icons:tag_troupe,icon_size/>.",
 		fr = "Aspire à rester à jamais dans les mémoires. Idéal pour diriger une troupe d’unités de type Piétaille <img=unit_icons:tag_troupe,icon_size/>.",
 		ja = "永遠に記憶されることを望む。 劇団員<img=unit_icons:tag_troupe,icon_size/>ユニットの合奏を指揮するのに最適。 ",
-		ko = "요릭은 영원토록 기억되길 갈망합니다. 극단 <img=unit_icons:tag_troupe,icon_size/> 유닛의 앙상블을 이끄는데에 놀라울정도로 최적입니다.",
+		ko = "요릭은 영원토록 기억되길 갈망합니다. 트룹 <img=unit_icons:tag_troupe,icon_size/> 유닛의 앙상블을 이끄는 데에 놀라울 정도로 최적입니다.",
 		pl = "Pragnie zostać zapamiętany na zawsze. Idealny przywódca jednostek trupy <img=unit_icons:tag_troupe,icon_size/>.",
 		ptBR = "Aspira por ser lembrado para a eternidade. É ideal para liderar um conjunto das unidades de Trupe <img=unit_icons:tag_troupe,icon_size/>.",
 		zhCN = "渴望流传千古， 非常适合带领一组剧团 <img=unit_icons:tag_troupe,icon_size/> 单位。 "
@@ -15897,7 +16169,7 @@ Você também poderá modificar o quão <color=highlight>rápido</color> a <colo
 		es = "Garg",
 		fr = "Garg",
 		ja = "ガルガ",
-		ko = "구속된",
+		ko = "구속된 자,",
 		pl = "Garg",
 		ptBR = "Garg",
 		zhCN = "迦尔各"
