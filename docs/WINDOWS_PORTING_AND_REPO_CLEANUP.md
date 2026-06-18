@@ -1,5 +1,7 @@
 # Windows Handoff
 
+Historical note: this file predates the confirmed Windows pass for game version `1.006` / Defold `1.12.4`. Use [WINDOWS_AGENT_HANDOFF.md](WINDOWS_AGENT_HANDOFF.md) for the current Windows workflow and verification status.
+
 ## Current State
 
 - The workspace is already cleaned for GitHub. Cleanup is done.

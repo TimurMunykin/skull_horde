@@ -32,6 +32,22 @@ sha1sum backups/steam-build-23607100/game.* > backups/steam-build-23607100/SHA1S
 
 `backups/` is ignored by git.
 
+## When Steam Updates The Game
+
+Treat every new Steam build as a new baseline. Do not copy old patched archives onto a new game build.
+
+Required steps:
+
+1. Let Steam update or verify the game.
+2. Confirm the clean game launches before patching.
+3. Back up the clean `game.arci`, `game.arcd`, `game.dmanifest`, and `game.projectc`.
+4. Rebuild the patch from that clean backup.
+5. Keep the replacement map minimal.
+6. Launch the patched game through Steam.
+7. Update `README.md` and this file with the verified Steam build, backup folder name, and any changed replacement resources.
+
+If the patched game crashes on a new build, restore the clean backup or run Steam integrity verification before trying another patch. Do not keep rebuilding from already-patched or mismatched archives.
+
 ## Dependencies
 
 Install Node dependencies:
@@ -131,6 +147,12 @@ Validation must be manual through Steam:
 5. Check a few unit/item descriptions and intro text.
 
 Only commit a workflow/build-map change after the launch test passes.
+
+## Windows Notes
+
+See [WINDOWS_AGENT_HANDOFF.md](WINDOWS_AGENT_HANDOFF.md) for the Windows workflow.
+
+Windows release builds should be rebuilt and verified on Windows. Linux-built archives are useful for development, but past testing showed that Windows can fail differently. Always back up the clean Windows game files before patching.
 
 ## Useful Tools
 

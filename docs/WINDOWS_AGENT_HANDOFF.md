@@ -4,7 +4,9 @@
 
 This document is for the next agent/session that will run on Windows.
 
-The Linux workspace is good for translation editing, archive inspection, and merge work after updates. However, past testing showed that a patch rebuilt on Linux could still fail on Windows, so the final public patch for Windows users should be rebuilt and verified on Windows.
+The Linux workspace is good for translation editing, archive inspection, and merge work after updates. However, past testing showed that a patch rebuilt on Linux could still fail on Windows, so public Windows patches should be rebuilt and verified on Windows.
+
+Current status: one Windows pass is confirmed for game version `1.006` / Defold `1.12.4` with SHA `96510847a863f52a7f75084e0ea7a934ca60899a`. The latest Linux-checked Steam build in this workspace is `23607100`; if the target Windows install differs from the confirmed version, treat it as unverified until it launches on Windows.
 
 ## Current Important Commits
 
@@ -60,8 +62,11 @@ You need these files from the game install:
 - `game.arci`
 - `game.arcd`
 - `game.dmanifest`
+- `game.projectc`
 
 Back them up before testing.
+
+If Steam has updated the game, first verify that the clean unpatched game launches. Do not reuse patched archives from Linux or from an older build as the Windows baseline.
 
 ### 2. Download the exact Defold bob.jar used by the current game version
 
@@ -153,6 +158,7 @@ Linux rebuilds are good for development, but the public patch for Windows users 
 - Avoid touching `settings.gui_scriptc` directly unless there is strong evidence it is necessary.
 - The safe path so far is still centered on `lang.luac`.
 - Keep the patch minimal: prefer language-layer changes over broad runtime resource edits.
+- If support for a new Steam build is confirmed on Windows, update `README.md`, `docs/WORKFLOW.md`, and this file with the verified build and any changed steps.
 
 ## Primary Files To Read First
 

@@ -44,6 +44,18 @@ Current safe replacement set:
 
 Do not add `settings.luac`, `.guic`, or `.gui_scriptc` to the default replacement map without a separate Steam launch test.
 
+## Game Updates
+
+Every new Steam build must be treated as a new baseline. Before generating a patch for a new build:
+
+1. Let Steam update or verify the game.
+2. Confirm the clean game launches.
+3. Back up clean `game.arci`, `game.arcd`, `game.dmanifest`, and `game.projectc`.
+4. Rebuild from that clean backup.
+5. Update `README.md` and `docs/WORKFLOW.md` with the verified build number and any workflow changes.
+
+If the patched game crashes, restore the clean backup or run Steam integrity verification before trying another patch. Do not keep rebuilding from already-patched archives.
+
 ## Build Summary
 
 Install Node dependencies:
@@ -107,6 +119,18 @@ cp work/patched-archive-local/game.arci \
 
 Launch through Steam and validate manually.
 
+## Windows
+
+Windows-specific notes live in [WINDOWS_AGENT_HANDOFF.md](WINDOWS_AGENT_HANDOFF.md).
+
+Current status: there is a confirmed Windows pass for game version `1.006` / Defold `1.12.4` with SHA `96510847a863f52a7f75084e0ea7a934ca60899a`. It is documented in [WINDOWS_AGENT_HANDOFF.md](WINDOWS_AGENT_HANDOFF.md) and uses the full language+font replacement set.
+
+The latest Linux-checked Steam build `23607100` was not separately verified on Windows in this session. If the target Windows install differs from the already verified version, rebuild on Windows and launch-test the game before publishing.
+
+Community help is welcome. If someone completes a Windows pass for a new build with an AI agent or manually, please open a pull request with updated `docs/WINDOWS_AGENT_HANDOFF.md`, replacement maps if needed, and exact validation notes.
+
+For public Windows releases, rebuild and verify on Windows. Linux-built archives are useful during development, but Windows may fail differently.
+
 ## AI Agent Context
 
 If an AI coding agent is working in this repository:
@@ -117,5 +141,6 @@ If an AI coding agent is working in this repository:
 - Keep the patch minimal.
 - Do not modify `settings.luac`, `.guic`, or `.gui_scriptc` by default.
 - After a build change, ask the human maintainer to launch the game through Steam before committing.
+- When a new Steam build is supported, update the documentation in the same change.
 
 See [WORKFLOW.md](WORKFLOW.md) for the longer workflow.
