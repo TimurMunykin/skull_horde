@@ -1,13 +1,15 @@
 import path from 'node:path';
 import fs from 'node:fs';
+import { fileURLToPath } from 'node:url';
 
 import protobuf from 'protobufjs';
 
-const protoPath = '/mnt/2ff8307b-9b5b-4fa5-8217-119c66b5f2ae/repo/skull_horde/proto/gameobject/lua_ddf.proto';
+const scriptDir = path.dirname(fileURLToPath(import.meta.url));
+const protoPath = path.join(scriptDir, '..', 'proto', 'gameobject', 'lua_ddf.proto');
 const [filePath] = process.argv.slice(2);
 
 if (!filePath) {
-  console.error('Usage: node tools/inspect-lua-module.js <gui_scriptc-file>');
+  console.error('Usage: node tools/inspect-lua-module.js <luac-or-scriptc-file>');
   process.exit(1);
 }
 

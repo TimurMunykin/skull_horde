@@ -1,10 +1,12 @@
 import path from 'node:path';
 import fs from 'node:fs';
+import { fileURLToPath } from 'node:url';
 
 import protobuf from 'protobufjs';
 
 async function loadGuiProto() {
-  const protoPath = '/mnt/2ff8307b-9b5b-4fa5-8217-119c66b5f2ae/repo/skull_horde/proto/gamesys/gui_ddf.proto';
+  const scriptDir = path.dirname(fileURLToPath(import.meta.url));
+  const protoPath = path.join(scriptDir, '..', 'proto', 'gamesys', 'gui_ddf.proto');
   const root = new protobuf.Root();
   const protoRoot = path.dirname(path.dirname(protoPath));
   root.resolvePath = (origin, target) => (path.isAbsolute(target) ? target : path.join(protoRoot, target));

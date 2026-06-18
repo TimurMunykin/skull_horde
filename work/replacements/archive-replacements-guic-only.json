@@ -1,4 +1,4 @@
 {
-  "/main_menu/reset_save/reset_save.guic": "/mnt/2ff8307b-9b5b-4fa5-8217-119c66b5f2ae/repo/skull_horde/work/patched-reset_save.guic",
-  "/main_menu/pick_language/pick_language.guic": "/mnt/2ff8307b-9b5b-4fa5-8217-119c66b5f2ae/repo/skull_horde/work/patched-pick_language.guic"
+  "/main_menu/reset_save/reset_save.guic": "../patched-reset_save.guic",
+  "/main_menu/pick_language/pick_language.guic": "../patched-pick_language.guic"
 }
